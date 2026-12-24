@@ -1,0 +1,8 @@
+{
+  "name": "每日情报早报",
+  "short_name": "每日早报",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#4f46e5"
+}

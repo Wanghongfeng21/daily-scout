@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="每日早报" />
+  <meta name="theme-color" content="#0f1117" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>每日情报早报</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #4f46e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --surface: #181b24;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #2a2f3d;
+        --accent: #818cf8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    header { margin-bottom: 22px; }
+    h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+    .sub { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
+    .hero {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(135deg, #4f46e5, #0f766e);
+      border-radius: 20px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+      box-shadow: 0 10px 30px rgba(79, 70, 229, 0.25);
+    }
+    .hero.empty { background: var(--surface); color: var(--text); border: 1px dashed var(--border); box-shadow: none; }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .hero h2 { margin: 0 0 8px; font-size: 21px; }
+    .hero p { margin: 0 0 12px; font-size: 14px; opacity: 0.92; }
+    .hero-meta { font-size: 12.5px; opacity: 0.85; }
+    .sec-title { font-size: 16px; margin: 0 0 12px; color: var(--muted); }
+    .archive-list { display: flex; flex-direction: column; gap: 12px; }
+    .archive-card {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px 16px;
+    }
+    .archive-card:active { transform: scale(0.99); }
+    .archive-date { font-weight: 700; font-size: 15px; margin-bottom: 4px; color: var(--accent); }
+    .archive-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .archive-meta { font-size: 12px; color: var(--muted); }
+    .tip {
+      margin-top: 28px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>📰 每日情报早报</h1>
+      <p class="sub">AI / 科技 · 财经 / 币圈 · 社会热点 · 开源玩法</p>
+    </header>
+
+    
+        <a class="hero" href="./daily_2026-12-22.html">
+          <div class="hero-tag">最新一期 · 2026-12-22</div>
+          <h2>打开今日情报早报 →</h2>
+          <p>今日（2026-12-22）热点集中在 Anthropic 新模型发布与安全护栏争议、AI 芯片出口管制法案引发股市波动、微软 CEO 批评 AI 实验室、以及币圈年度盘点与监管裁决。以下从 115 条动态中浓缩出最值得看懂的 8 件事。</p>
+          <div class="hero-meta">共 115 条动态 · 8 条中文精选</div>
+        </a>
+        
+
+    <h3 class="sec-title">往期归档</h3>
+    <div class="archive-list">
+      
+            <a class="archive-card" href="./daily_2026-12-22.html">
+              <div class="archive-date">📅 2026-12-22</div>
+              <div class="archive-desc">今日（2026-12-22）热点集中在 Anthropic 新模型发布与安全护栏争议、AI 芯片出口管制法案引发股市波动、微软 CEO 批评 AI 实验室、以及币圈年度盘点与监管裁决。以下从 115 条动态中浓缩出最值得看懂的 8 件事。</div>
+              <div class="archive-meta">115 条动态 · 8 条精选</div>
+            </a>
+            
+            <a class="archive-card" href="./daily_2026-12-21.html">
+              <div class="archive-date">📅 2026-12-21</div>
+              <div class="archive-desc">今日（2026-12-21）最大焦点集中在 AI 模型失控与封闭商业化、亚马逊首次向外部 AI 助手开放购物、以及币圈安全与监管大动作。以下从 115 条动态中浓缩出最值得花 1 分钟看完的 8 件事。</div>
+              <div class="archive-meta">115 条动态 · 8 条精选</div>
+            </a>
+            
+    </div>
+
+    <div class="tip">
+      <strong>📱 放手机桌面小技巧：</strong>在手机浏览器打开此页面，点击菜单里的「<strong>添加到主屏幕</strong>」，以后就像 App 一样一点即开。
+    </div>
+
+    <footer>最后更新：2026-12-24 22:33 · 由 Daily Web &amp; X Scout 自动生成</footer>
+  </div>
+</body>
+</html>
