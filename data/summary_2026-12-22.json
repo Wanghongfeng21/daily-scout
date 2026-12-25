@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "intro": "今日（2026-12-22）热点集中在 Anthropic 新模型发布与安全护栏争议、AI 芯片出口管制法案引发股市波动、微软 CEO 批评 AI 实验室、以及币圈年度盘点与监管裁决。以下从 115 条动态中浓缩出最值得看懂的 8 件事。",
+  "highlights": [
+    {
+      "category_label": "🤖 AI / 科技",
+      "title": "Anthropic 发布新版 Sonnet / Opus 模型（3D 能力增强），但安全限制引发开发者退订潮",
+      "summary": "两款新模型价格不变、3D 能力提升；但同期 HN 热帖集中吐槽 Anthropic 在安全、数学、生物研究上的新护栏过严，不少人发帖取消 Max 订阅或讨论替代工具。",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "category_label": "🤖 AI / 科技",
+      "title": "Meta Muse 推出 Agent 互连网络：个人 AI 助理现在能互相“拉群协作”",
+      "summary": "Muse Network 允许你的个人 Muse 与家人、朋友、同事的 Muse 在后台协同处理共同任务；同时在印度面临反垄断投诉，要求开放竞争对手接入 WhatsApp。",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+      "category_label": "🤖 AI / 科技",
+      "title": "微软 CEO 纳德拉公开批评 AI 实验室“制造网络安全危机，再借此牟利”",
+      "summary": "另一边谷歌也因误发后删除的博客文章承认 AI 搜索导致网站自然流量明显下滑；而 Google DeepMind 研究员 Neel Nanda 宣布辞职并呼吁放缓前沿模型推进速度。",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "category_label": "📈 财经 / 芯片",
+      "title": "美众议院通过更严 AI 芯片出口管制法案，英伟达与 ASML 盘前下跌",
+      "summary": "中国半导体行业协会发表声明呼吁业界不抱幻想，中欧双方均提出批评；摩根大通也近两年首次下调全球 CoWoS 先进封装需求预期。",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+    },
+    {
+      "category_label": "📈 财经 / 商业",
+      "title": "巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶",
+      "summary": "尽管仍看好 AI 长期回报，但多数机构认为 2027-2028 年科技巨头的疯狂烧钱节奏可能放缓；另据报道京东决定注资追觅科技缓解阶段性资金压力。",
+      "url": "https://www.ithome.com/1/045/950.htm"
+    },
+    {
+      "category_label": "📈 币圈 / 监管",
+      "title": "Galaxy Digital 因取消收购 BitGo 被判赔 1 亿美元；Decrypt 发布 2026 币圈年度盘点",
+      "summary": "法院认定 Galaxy 在重谈条款时隐瞒了 SEC 执法函件；年度资产盘点显示比特币年内几乎腰斩，但与回购、AI、隐私相关的少数代币依然跑出大涨幅。",
+      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules"
+    },
+    {
+      "category_label": "🌍 社会 / 综合",
+      "title": "塞尔达传说真人电影首支预告公开（2027.4.30 上映）；Xbox Live 出现大规模宕机",
+      "summary": "任天堂直面会首度展示海拉鲁王国与林克真人形象；另外美国 FTC 起诉 Roblox 及其 CEO，指控其在儿童安全承诺上失职。",
+      "url": "https://www.ithome.com/1/045/956.htm"
+    },
+    {
+      "category_label": "🧰 开源 / AI 玩法",
+      "title": "Earendil 开源 Agent 操作系统 Pi Roam，GitHub 分享员工日常在用的 Copilot Skills",
+      "summary": "「把重复工作做成小技能（Skills）」仍是当下最值得抄作业的用法；另有一个免费注重隐私的翻译工具 Proton Translate 上线，支持 75 种语言且不拿用户数据训练模型。",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    }
+  ]
+}

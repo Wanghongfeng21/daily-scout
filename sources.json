@@ -1,0 +1,128 @@
+{
+  "settings": {
+    "max_items_per_source": 12,
+    "request_timeout_seconds": 15,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "categories": [
+    {
+      "id": "ai_tech",
+      "name": "AI / 科技",
+      "emoji": "🤖",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "finance_crypto",
+      "name": "财经 / 币圈",
+      "emoji": "📈",
+      "color": "#d97706"
+    },
+    {
+      "id": "world_hot",
+      "name": "社会热点",
+      "emoji": "🌍",
+      "color": "#dc2626"
+    },
+    {
+      "id": "oss_ideas",
+      "name": "开源 / AI 玩法",
+      "emoji": "🧰",
+      "color": "#059669"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News 热门",
+      "category": "ai_tech",
+      "type": "rss",
+      "url": "https://hnrss.org/frontpage",
+      "enabled": true
+    },
+    {
+      "name": "TechCrunch AI",
+      "category": "ai_tech",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "enabled": true
+    },
+    {
+      "name": "The Verge 科技",
+      "category": "ai_tech",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "enabled": true
+    },
+    {
+      "name": "IT之家",
+      "category": "ai_tech",
+      "type": "rss",
+      "url": "https://www.ithome.com/rss/",
+      "enabled": true
+    },
+    {
+      "name": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "type": "rss",
+      "url": "https://decrypt.co/feed",
+      "enabled": true
+    },
+    {
+      "name": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "type": "rss",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "enabled": true
+    },
+    {
+      "name": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "type": "rss",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "enabled": true
+    },
+    {
+      "name": "BBC 国际新闻",
+      "category": "world_hot",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "enabled": true
+    },
+    {
+      "name": "联合早报",
+      "category": "world_hot",
+      "type": "rss",
+      "url": "https://www.zaobao.com.sg/realtime/china/rss",
+      "enabled": false
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "category": "oss_ideas",
+      "type": "rss",
+      "url": "https://www.ruanyifeng.com/blog/atom.xml",
+      "enabled": true
+    },
+    {
+      "name": "GitHub Blog",
+      "category": "oss_ideas",
+      "type": "rss",
+      "url": "https://github.blog/feed/",
+      "enabled": true
+    },
+    {
+      "name": "少数派 sspai",
+      "category": "oss_ideas",
+      "type": "rss",
+      "url": "https://sspai.com/feed",
+      "enabled": true
+    }
+  ],
+  "x_watchlist_todo": {
+    "note": "第二阶段接入本机已登录 Chrome/Edge 后，将自动巡检以下 X 搜索/列表页（遇到验证会暂停提醒你手动点击）",
+    "queries": [
+      "AI breaking news min_faves:500",
+      "open source tool min_faves:300",
+      "crypto BTC ETF macro min_faves:300"
+    ],
+    "accounts": []
+  }
+}

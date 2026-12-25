@@ -1,0 +1,1073 @@
+{
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22 22:40:06",
+  "categories": [
+    {
+      "id": "ai_tech",
+      "name": "AI / 科技",
+      "emoji": "🤖",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "finance_crypto",
+      "name": "财经 / 币圈",
+      "emoji": "📈",
+      "color": "#d97706"
+    },
+    {
+      "id": "world_hot",
+      "name": "社会热点",
+      "emoji": "🌍",
+      "color": "#dc2626"
+    },
+    {
+      "id": "oss_ideas",
+      "name": "开源 / AI 玩法",
+      "emoji": "🧰",
+      "color": "#059669"
+    }
+  ],
+  "stats": {
+    "sources_total": 11,
+    "sources_ok": 11,
+    "items_total": 115
+  },
+  "items": [
+    {
+      "id": "e84f2b7e911e",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 42 # Comments: 4",
+      "published": "Tue, 22 Dec 2026 14:08:25 +0000"
+    },
+    {
+      "id": "5a96d21023f0",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "summary": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 68 # Comments: 40",
+      "published": "Tue, 22 Dec 2026 13:38:26 +0000"
+    },
+    {
+      "id": "5ba4a11c8b29",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "url": "https://lwn.net/Articles/1115634/",
+      "summary": "Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 4 # Comments: 0",
+      "published": "Tue, 22 Dec 2026 13:37:05 +0000"
+    },
+    {
+      "id": "470f93a8b728",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "summary": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 42 # Comments: 12",
+      "published": "Tue, 22 Dec 2026 11:50:33 +0000"
+    },
+    {
+      "id": "dec781d92b55",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "summary": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 163 # Comments: 79",
+      "published": "Tue, 22 Dec 2026 11:36:06 +0000"
+    },
+    {
+      "id": "bfd14c908348",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "A Little Gift: Inboxctl",
+      "url": "https://xlii.space/eng/little-gift-inboxctl/",
+      "summary": "Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 55 # Comments: 24",
+      "published": "Tue, 22 Dec 2026 10:27:33 +0000"
+    },
+    {
+      "id": "983511149bc0",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Astra Refuses to Write Code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "summary": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded…",
+      "published": "Tue, 22 Dec 2026 09:46:26 +0000"
+    },
+    {
+      "id": "d456525f46ea",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 752 # Comments: 336",
+      "published": "Tue, 22 Dec 2026 09:36:14 +0000"
+    },
+    {
+      "id": "5b5177dab887",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 806 # Comments: 197",
+      "published": "Tue, 22 Dec 2026 07:34:38 +0000"
+    },
+    {
+      "id": "c51a4df73ddd",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Zotero 11",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "summary": "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 92 # Comments: 10",
+      "published": "Tue, 22 Dec 2026 07:32:58 +0000"
+    },
+    {
+      "id": "76165359b4c9",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What h…",
+      "published": "Tue, 22 Dec 2026 07:21:28 +0000"
+    },
+    {
+      "id": "d2f279252f32",
+      "source": "Hacker News 热门",
+      "category": "ai_tech",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1151 # Comments: 315",
+      "published": "Tue, 22 Dec 2026 06:05:14 +0000"
+    },
+    {
+      "id": "1b2d3f35a524",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想",
+      "url": "https://www.ithome.com/1/045/957.htm",
+      "summary": "IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。 IT之家附声明原文如下： 中国半导体行业协会 声明 今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（S.6088）。 它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击 。 协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，我们代表行业恳请政府： 一、在相关极端法案严重损害我国企…",
+      "published": "Tue, 22 Dec 2026 14:19:26 GMT"
+    },
+    {
+      "id": "2a76742aabbf",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "索尼 & 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映",
+      "url": "https://www.ithome.com/1/045/956.htm",
+      "summary": "IT之家 12 月 22 日消息，任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。 影片已定档 2027 年 4 月 30 日全球上映。宫本茂在直面会上确认，电影目前已经进入最后剪辑阶段。 预告片展现了海拉鲁王国的广阔场景、战斗画面以及系列游戏中的经典元素，包括三角力量、鼓隆族等。系列标志性的背景音乐也出现在预告片中。 预告片确认了此前公布的演员阵容与角色对应关系： 本杰明 · 埃文 · 安斯沃思（Benjamin Evan Ainsworth）饰演林克，…",
+      "published": "Tue, 22 Dec 2026 14:18:16 GMT"
+    },
+    {
+      "id": "e580bd11ce78",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "谷歌又要做迷你主机？ Google Lime 曝光",
+      "url": "https://www.ithome.com/1/045/955.htm",
+      "summary": "IT之家 12 月 22 日消息，外媒 Chrome Unboxed 昨日发文，称其在 Chromium 源代码中发现一款代号为“Google Lime”的设备， 可能是搭载 Googlebook OS 的迷你主机 。 代码显示，Google Lime 不带显示屏、电池，而是直接使用 USB-C 接口将画面输出至显示设备， 该机采用 USB-C 接口供电 ，取代传统的 DC 圆口。 不过这些代码并没有披露 Google Lime 的具体规格，我们无法得知其处理器架构，以及谷歌究竟是自行推出相应产品，还是交由第三方厂商开发。 此外，这款迷你主机将可以和安…",
+      "published": "Tue, 22 Dec 2026 14:16:47 GMT"
+    },
+    {
+      "id": "17526c21d978",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露",
+      "url": "https://www.ithome.com/1/045/954.htm",
+      "summary": "IT之家 12 月 22 日消息，外媒 VideoCardz 注意到，迷你主机制造商 MINISFORUM（铭凡）在其 CES 2027 专题页中预览了 搭载第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake H\" 的紧凑型游戏迷你主机 M3 。 ▲ M3 (Nova_Lake-H-PC) 而根据进一步的分析， 该专题页使用的部分图片的文件名包含 \"Medusa_Series\" ，很显然这些新品将采用 AMD 锐龙 (AI) 500 \"Medusa Point\" 处理器。 ▲ Medusa_Series-X2-PC 搭载 \"Medusa P…",
+      "published": "Tue, 22 Dec 2026 14:16:44 GMT"
+    },
+    {
+      "id": "023cb9723a1b",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "英特尔为 Xe3P 显卡架构加入原生 FP8 支持，覆盖 Nova Lake-P 和 Crescent Island",
+      "url": "https://www.ithome.com/1/045/953.htm",
+      "summary": "IT之家 12 月 22 日消息，英特尔正在为下一代 X e 3P 图形架构完善 Linux 开源图形驱动支持。 据 Phoronix 报道，相关代码已经合并至 Mesa 27.0 开发分支，涉及英特尔 Iris OpenGL 驱动和 ANV Vulkan 驱动。此次更新还将 HF8、BF8 浮点类型接入英特尔着色器编译器，为新架构提供相应的软件支持。 英特尔最新合并至 Mesa 27.0 的代码已经加入原生 FP8 浮点运算支持，同时扩展了 HF8 和 BF8 两种低精度浮点格式。这也是英特尔首次在 Mesa 图形驱动栈中公开启用 X e 3P 架构…",
+      "published": "Tue, 22 Dec 2026 14:09:32 GMT"
+    },
+    {
+      "id": "d41e6b4d468e",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
+      "url": "https://www.ithome.com/1/045/952.htm",
+      "summary": "IT之家 12 月 22 日消息，索尼 PSN 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，IT之家附游戏促销活动页（ https://store.playstation.com/zh-hans-hk/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/df5c14f5-e4cd-11f1-acfb-7aaf57713233 ）。 首次打折 《羊蹄山之魂》完整版：原价 568 港币 （IT之家注：现汇率约合 486.8 元人民币） ，现 7.1 折后 403.28 港币 （现汇率约合 345…",
+      "published": "Tue, 22 Dec 2026 14:05:19 GMT"
+    },
+    {
+      "id": "68bc1d462e56",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "OpenWrt 25.12.7 发布：修复 CVSS 9.8 分严重漏洞，无需登录即可尝试获取 root 权限",
+      "url": "https://www.ithome.com/1/045/951.htm",
+      "summary": "IT之家 12 月 22 日消息，OpenWrt 项目于当地时间 12 月 21 日发布了最新的 25.12.7 版本，这也是 25.12 稳定版的第七个维护更新。 本次更新重点修复了 Web 管理服务 uhttpd 中一个严重安全漏洞，其漏洞评分（CVSS）高达 9.8 分。 借助该漏洞，攻击者无需身份验证，只要能够访问路由器的 Web 管理界面，就有可能以 root 权限执行系统命令。 根据 OpenWrt 官方发布说明，该漏洞源于 uhttpd Web 服务器中 ubus JSON-RPC 接口（ /ubus ）的 list 方法存在堆内存损坏问…",
+      "published": "Tue, 22 Dec 2026 13:57:04 GMT"
+    },
+    {
+      "id": "7010dcffe7b3",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶",
+      "url": "https://www.ithome.com/1/045/950.htm",
+      "summary": "IT之家 12 月 22 日消息，据彭博社今天报道，巴克莱近日对 288 名投资者进行调查，结果显示 73% 受访者预计 AI 资本支出将在未来两年内达到峰值，约四分之一预计峰值将在 2029 年或更晚出现。 分析师目前预测，Alphabet、亚马逊、微软、Meta、甲骨文和 SpaceX 在 2027 年的合计资本支出约为 1.4 万亿美元 （IT之家注：现汇率约合 9.4 万亿元人民币） ，2028 年预计为 1.6 万亿美元 （现汇率约合 10.74 万亿元人民币） 。 超半数受访者认为 2027 年实际支出低于预测 ， 70% 的人认为 202…",
+      "published": "Tue, 22 Dec 2026 13:56:43 GMT"
+    },
+    {
+      "id": "3ffa237d0d24",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "万维网联盟 (W3C) 遭遇攻击者未经授权访问，已重置所有账户密码",
+      "url": "https://www.ithome.com/1/045/949.htm",
+      "summary": "IT之家 12 月 22 日消息，万维网联盟 (W3C) 是一个各方共同合作制定 web 标准的国际性公益非营利组织。该组织当地时间 21 日发布公告，指出 自身部分内部基础设施于 19~20 日遭遇攻击者未经授权访问 。 恶意行为方 利用了公共网络服务 Nu HTML Checker 中的一个漏洞 ，该服务为 W3C 的 HTML 验证器提供支持。 攻击者本月 19 日利用该漏洞在托管服务的服务器上执行了指令，并在后续的 32 个小时中利用找到的 SSH 密钥、系统密码、配置 / 备份凭据入侵了其它内部系统，获得了对 W3C 服务器、配置管理系统、源…",
+      "published": "Tue, 22 Dec 2026 13:55:09 GMT"
+    },
+    {
+      "id": "2f2968dfabf0",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "今日宜休王腾谈“京东声明注资追觅”：雪中送炭相比锦上添花要难一万倍，创业后才深知资金、现金流的重要性",
+      "url": "https://www.ithome.com/1/045/947.htm",
+      "summary": "IT之家 12 月 22 日消息，今日早些时候， 京东集团发布声明称，决定向追觅科技注资 ，帮助其缓解阶段性资金压力、恢复经营连续性。 今日宜休科技公司创始人王腾今日发文，谈及了“京东声明注资追觅”一事， 称雪中送炭相比锦上添花要难一万倍 。 他表示， 创业之后才深知资金、现金流的重要性 ，昨天跟一位创业者交流，前期融资不够，产品定义想做的又比较复杂，遇到资金的困难。 据IT之家今日早些时候报道，追觅创始人兼 CEO 俞浩今晚通过微信朋友圈发文，回应了京东注资一事。俞浩称“感谢东哥和京东在追觅最困难的时候给予的信任和支持”， 并表示过去一段时间对自己的…",
+      "published": "Tue, 22 Dec 2026 13:48:37 GMT"
+    },
+    {
+      "id": "31e94e7cb626",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "摩根大通近两年来首次下调全球 CoWoS 需求预期，英伟达 Rubin 芯片放量不及预期",
+      "url": "https://www.ithome.com/1/045/946.htm",
+      "summary": "IT之家 12 月 22 日消息，近年来，市场对 AI 和 HPC（高性能计算）芯片的需求激增，使得市场对台积电的 CoWoS 先进封装产能的需求也越来越高，一度成为芯片生产中的瓶颈，迫使台积电不断扩大产能。 摩根大通近日（12 月 18 日）发布报告， 自 2025 年第一季度以来首次下调全球 CoWoS 先进封装需求预测 ，将 2026 年至 2028 年的需求预期分别下调 4%、5% 和 6%。此次下调主要受英伟达 Rubin 系列 AI 芯片放量不及预期、亚马逊 Trainium 3 放量放缓等因素影响。 摩根大通预计，2026 年全球 CoW…",
+      "published": "Tue, 22 Dec 2026 13:42:16 GMT"
+    },
+    {
+      "id": "ccd18c1e05db",
+      "source": "IT之家",
+      "category": "ai_tech",
+      "title": "赛力斯正申请问界 E9 / E8 / E7 商标，有望归属全新轿车系列",
+      "url": "https://www.ithome.com/1/045/945.htm",
+      "summary": "IT之家 12 月 22 日消息，国家知识产权局商标局最新信息显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标， 目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段 。 三枚商标国际分类为 12，商品 / 服务包括陆、空、水或铁路用机动运载工具；遥控运载工具（非玩具）；电动运载工具；陆地车辆用电动机；自动驾驶送货机器人；汽车底盘； 小汽车 ；汽车；等。 目前赛力斯官方暂未公开三枚商标具体所属。但从博主 @爱叨叨的Steven 和博主 @电盒校长 讨论来看， 预计问界 E 是轿车系列车型 。 据IT之家此前报道…",
+      "published": "Tue, 22 Dec 2026 13:41:17 GMT"
+    },
+    {
+      "id": "f2e91e6727d1",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "published": "Tue, 22 Dec 2026 13:33:18 +0000"
+    },
+    {
+      "id": "f8e324bd50dc",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "published": "Mon, 21 Dec 2026 21:55:48 +0000"
+    },
+    {
+      "id": "828ea773da2c",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "published": "Mon, 21 Dec 2026 21:35:40 +0000"
+    },
+    {
+      "id": "a00115c84af1",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "published": "Mon, 21 Dec 2026 20:14:47 +0000"
+    },
+    {
+      "id": "0745274a544c",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Pricing will remain the same for both models.",
+      "published": "Mon, 21 Dec 2026 19:30:00 +0000"
+    },
+    {
+      "id": "dec6ce0f176f",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "published": "Mon, 21 Dec 2026 18:13:37 +0000"
+    },
+    {
+      "id": "d44409ca30d8",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "published": "Mon, 21 Dec 2026 18:05:35 +0000"
+    },
+    {
+      "id": "11a14344f830",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "published": "Mon, 21 Dec 2026 17:42:29 +0000"
+    },
+    {
+      "id": "2f341f6a8aef",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "2806c9a52aa7",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000"
+    },
+    {
+      "id": "272906da6bb4",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "published": "Mon, 21 Dec 2026 14:52:36 +0000"
+    },
+    {
+      "id": "df63c452868e",
+      "source": "TechCrunch AI",
+      "category": "ai_tech",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "Mon, 21 Dec 2026 14:34:10 +0000"
+    },
+    {
+      "id": "3424653735bc",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda 's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda…",
+      "published": "2026-12-22T09:17:49-05:00"
+    },
+    {
+      "id": "c907dd3b5332",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vi…",
+      "published": "2026-12-22T08:41:39-05:00"
+    },
+    {
+      "id": "8e36d264545b",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page , with reports on Downdetector suggesting the issue is impacting use…",
+      "published": "2026-12-22T08:07:33-05:00"
+    },
+    {
+      "id": "ca14d4edeac4",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at…",
+      "published": "2026-12-21T21:38:09-05:00"
+    },
+    {
+      "id": "a87db950e9c5",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "The danger in Surprise",
+      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Depart…",
+      "published": "2026-12-21T16:44:39-05:00"
+    },
+    {
+      "id": "3007e217ab62",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "The smart home in 2026 was all talk",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image o…",
+      "published": "2026-12-22T06:17:05-05:00"
+    },
+    {
+      "id": "c6a2c8c05b94",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background an…",
+      "published": "2026-12-22T05:41:22-05:00"
+    },
+    {
+      "id": "b4c3c554b5f5",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
+      "published": "2026-12-21T18:05:26-05:00"
+    },
+    {
+      "id": "cadcbb422797",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. T…",
+      "published": "2026-12-21T17:41:50-05:00"
+    },
+    {
+      "id": "b531c284df96",
+      "source": "The Verge 科技",
+      "category": "ai_tech",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link t…",
+      "published": "2026-12-21T16:42:20-05:00"
+    },
+    {
+      "id": "9f77392e89a8",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+      "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+      "published": "Tue, 22 Dec 2026 13:12:44 GMT"
+    },
+    {
+      "id": "f44b89763454",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "published": "Tue, 22 Dec 2026 14:38:33 GMT"
+    },
+    {
+      "id": "f178ebc30e4c",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+      "published": "Tue, 22 Dec 2026 04:04:18 GMT"
+    },
+    {
+      "id": "69604716d927",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
+      "published": "Tue, 22 Dec 2026 09:23:27 GMT"
+    },
+    {
+      "id": "574d00c2b91f",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+      "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+      "published": "Tue, 22 Dec 2026 12:54:40 GMT"
+    },
+    {
+      "id": "f4f418e0e81a",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "published": "Tue, 22 Dec 2026 14:08:55 GMT"
+    },
+    {
+      "id": "e4615dccbcf6",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "published": "Mon, 21 Dec 2026 21:05:55 GMT"
+    },
+    {
+      "id": "427e3493f042",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+      "published": "Mon, 21 Dec 2026 21:04:44 GMT"
+    },
+    {
+      "id": "7b47bc05dd54",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "published": "Tue, 22 Dec 2026 03:10:35 GMT"
+    },
+    {
+      "id": "5422de794c56",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "published": "Tue, 22 Dec 2026 13:02:22 GMT"
+    },
+    {
+      "id": "8f0c4f03a5ab",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+      "published": "Mon, 21 Dec 2026 20:09:14 GMT"
+    },
+    {
+      "id": "9849f201baa6",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+      "published": "Tue, 22 Dec 2026 08:03:00 GMT"
+    },
+    {
+      "id": "c9e832df8d80",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+      "published": "Tue, 22 Dec 2026 13:06:49 +0000"
+    },
+    {
+      "id": "3d12bb6e3060",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+      "published": "Tue, 22 Dec 2026 12:56:57 +0000"
+    },
+    {
+      "id": "2958b40706f7",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+      "published": "Tue, 22 Dec 2026 10:05:07 +0000"
+    },
+    {
+      "id": "4511fc6383ae",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+      "published": "Mon, 21 Dec 2026 19:01:03 +0000"
+    },
+    {
+      "id": "2d1bf2b48637",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+      "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
+      "published": "Mon, 21 Dec 2026 17:01:03 +0000"
+    },
+    {
+      "id": "a9c851e676e7",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
+      "published": "Mon, 21 Dec 2026 14:28:41 +0000"
+    },
+    {
+      "id": "3be9fcb364ab",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+      "published": "Mon, 21 Dec 2026 13:35:36 +0000"
+    },
+    {
+      "id": "2367079ace9f",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+      "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+      "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+      "published": "Mon, 21 Dec 2026 13:27:48 +0000"
+    },
+    {
+      "id": "354e9549d5fc",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+      "published": "Mon, 21 Dec 2026 12:48:18 +0000"
+    },
+    {
+      "id": "be911ab11aaf",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+      "published": "Mon, 21 Dec 2026 10:37:09 +0000"
+    },
+    {
+      "id": "68b02a2313a0",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+      "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+      "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+      "published": "Mon, 21 Dec 2026 09:50:01 +0000"
+    },
+    {
+      "id": "a7dc45889efd",
+      "source": "Decrypt 币圈",
+      "category": "finance_crypto",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+      "published": "Sun, 20 Dec 2026 15:01:04 +0000"
+    },
+    {
+      "id": "96533f8d9430",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
+      "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+      "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
+      "published": "Tue, 22 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "id": "bd2c00db5b1e",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "published": "Tue, 22 Dec 2026 13:55:00 GMT"
+    },
+    {
+      "id": "1389efa2b64f",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "published": "Tue, 22 Dec 2026 13:54:00 GMT"
+    },
+    {
+      "id": "f825635e2b73",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "summary": "More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.",
+      "published": "Tue, 22 Dec 2026 13:27:00 GMT"
+    },
+    {
+      "id": "dfe4f732c821",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
+      "published": "Tue, 22 Dec 2026 13:11:00 GMT"
+    },
+    {
+      "id": "dbd12b2b2a68",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
+      "url": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+      "summary": "Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.",
+      "published": "Tue, 22 Dec 2026 13:03:00 GMT"
+    },
+    {
+      "id": "e067cc11c1d1",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+      "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+      "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors",
+      "published": "Tue, 22 Dec 2026 13:01:00 GMT"
+    },
+    {
+      "id": "1d9d7a7dc69e",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+      "url": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+      "summary": "Fundstrat’s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic’s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.",
+      "published": "Tue, 22 Dec 2026 12:37:00 GMT"
+    },
+    {
+      "id": "cb96811b8ae2",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+      "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "summary": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
+      "published": "Tue, 22 Dec 2026 12:31:00 GMT"
+    },
+    {
+      "id": "cb0317917734",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+      "url": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+      "summary": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
+      "published": "Tue, 22 Dec 2026 12:10:00 GMT"
+    },
+    {
+      "id": "f14dc10f3026",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "published": "Tue, 22 Dec 2026 12:57:35 GMT"
+    },
+    {
+      "id": "3f01c3a6d0bb",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "published": "Tue, 22 Dec 2026 14:38:28 GMT"
+    },
+    {
+      "id": "e2ed4779be44",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "published": "Tue, 22 Dec 2026 06:00:17 GMT"
+    },
+    {
+      "id": "b19024d05075",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "published": "Tue, 22 Dec 2026 14:07:48 GMT"
+    },
+    {
+      "id": "e5b4047ccb30",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "published": "Tue, 22 Dec 2026 11:56:42 GMT"
+    },
+    {
+      "id": "b483b4764d86",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "published": "Tue, 22 Dec 2026 12:47:13 GMT"
+    },
+    {
+      "id": "ca939a7a855a",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "published": "Tue, 22 Dec 2026 14:22:21 GMT"
+    },
+    {
+      "id": "7db5e8b78469",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "published": "Tue, 22 Dec 2026 07:46:08 GMT"
+    },
+    {
+      "id": "c85d956d44f0",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "published": "Tue, 22 Dec 2026 12:42:34 GMT"
+    },
+    {
+      "id": "b5217f576997",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "published": "Tue, 22 Dec 2026 11:40:09 GMT"
+    },
+    {
+      "id": "40077fd283d0",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "published": "Tue, 22 Dec 2026 09:11:43 GMT"
+    },
+    {
+      "id": "c2cd37d8e60b",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+      "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+      "published": "Mon, 21 Dec 2026 17:38:19 GMT"
+    },
+    {
+      "id": "165d7c984bd4",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "summary": "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance re…",
+      "published": "Mon, 21 Dec 2026 17:30:16 +0000"
+    },
+    {
+      "id": "25f83f20f5bb",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "summary": "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find a…",
+      "published": "Mon, 21 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "id": "93c1a0213514",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "summary": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be bene…",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "id": "d09bcb2ff22c",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "summary": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each…",
+      "published": "Thu, 17 Dec 2026 23:34:10 +0000"
+    },
+    {
+      "id": "bd9bf8e2db03",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "summary": "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you expect. In this wal…",
+      "published": "Wed, 16 Dec 2026 17:31:44 +0000"
+    },
+    {
+      "id": "34c444c5991c",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Here's what we found and how we measured it. GitHub Copilot Fusion delivers frontier-level coding performance at a lower cos…",
+      "published": "Tue, 15 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "id": "39fe7c2fe0dc",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "summary": "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. We are…",
+      "published": "Thu, 10 Dec 2026 22:01:44 +0000"
+    },
+    {
+      "id": "9775329857de",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "summary": "We continue to share monthly updates on the work behind GitHub's availability and reliability. The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-Novemb…",
+      "published": "Thu, 10 Dec 2026 01:36:41 +0000"
+    },
+    {
+      "id": "67f2093dfc23",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "summary": "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authe…",
+      "published": "Wed, 09 Dec 2026 18:29:37 +0000"
+    },
+    {
+      "id": "ba079c62d271",
+      "source": "GitHub Blog",
+      "category": "oss_ideas",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "summary": "Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks 12 years of the GitHub Security Bug Bounty program , and it was one of our most eventful yet. Th…",
+      "published": "Wed, 09 Dec 2026 17:01:50 +0000"
+    },
+    {
+      "id": "d1260c0f176e",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "url": "https://sspai.com/post/121233",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+      "published": "Tue, 22 Dec 2026 17:03:00 +0800"
+    },
+    {
+      "id": "a986c7b9f701",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "url": "https://sspai.com/post/120416",
+      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+      "published": "Tue, 22 Dec 2026 14:31:23 +0800"
+    },
+    {
+      "id": "54f5fd3defdc",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "url": "https://sspai.com/post/121051",
+      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+      "published": "Tue, 22 Dec 2026 11:04:09 +0800"
+    },
+    {
+      "id": "d98c797d999e",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "url": "https://sspai.com/post/121210",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+      "published": "Tue, 22 Dec 2026 08:17:49 +0800"
+    },
+    {
+      "id": "c43a6a3a44e1",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121178",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "published": "Mon, 21 Dec 2026 17:29:33 +0800"
+    },
+    {
+      "id": "d51aee672e84",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "url": "https://sspai.com/post/120733",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "published": "Mon, 21 Dec 2026 14:57:33 +0800"
+    },
+    {
+      "id": "755fcaff615b",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "一起盘算盘算，2026 到底哪家盘划算？",
+      "url": "https://sspai.com/post/121117",
+      "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
+      "published": "Mon, 21 Dec 2026 11:30:00 +0800"
+    },
+    {
+      "id": "544c2d41017e",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "url": "https://sspai.com/post/121121",
+      "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "published": "Mon, 21 Dec 2026 07:11:40 +0800"
+    },
+    {
+      "id": "d954132dae48",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "url": "https://sspai.com/post/121048",
+      "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+      "published": "Sat, 19 Dec 2026 21:00:00 +0800"
+    },
+    {
+      "id": "7123c839ea5e",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "装了啥：少数派编辑部的年度应用",
+      "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "published": "Sat, 19 Dec 2026 15:59:23 +0800"
+    },
+    {
+      "id": "2f72f26d0fbc",
+      "source": "阮一峰的网络日志",
+      "category": "oss_ideas",
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做\"Awesome xxx\"，比如 Awesome Java、Awesome Python、Awesome Ru…",
+      "published": "2026-12-18T00:12:18Z"
+    },
+    {
+      "id": "5b3146a182ce",
+      "source": "阮一峰的网络日志",
+      "category": "oss_ideas",
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的…",
+      "published": "2026-12-10T23:55:00Z"
+    },
+    {
+      "id": "092e81ff6839",
+      "source": "阮一峰的网络日志",
+      "category": "oss_ideas",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 YouTube ，长达一个小时。我让 AI 整理出了全部 访谈文本 ，翻译成中文，方便查看。 网上很少 Tao Lin 的…",
+      "published": "2026-12-04T00:08:05Z"
+    }
+  ],
+  "errors": []
+}

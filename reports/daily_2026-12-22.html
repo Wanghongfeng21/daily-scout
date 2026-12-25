@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>每日情报早报 · 2026-12-22</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #4f46e5;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --surface: #181b24;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #2a2f3d;
+        --accent: #818cf8;
+        --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .stats {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 13px;
+      box-shadow: var(--shadow);
+    }
+    .stat strong { color: var(--accent); margin-right: 4px; }
+    .callout {
+      background: var(--surface);
+      border: 1px dashed var(--accent);
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+    .callout-title { font-weight: 700; margin-bottom: 6px; }
+    .callout p { margin: 0; font-size: 14px; color: var(--muted); }
+    .callout code {
+      background: rgba(79, 70, 229, 0.12);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .hl-section { margin-bottom: 28px; }
+    .hl-section h2 { font-size: 20px; margin: 0 0 8px; }
+    .hl-intro { color: var(--muted); margin: 0 0 14px; font-size: 14px; }
+    .hl-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+    }
+    .hl-card {
+      background: linear-gradient(135deg, rgba(79, 70, 229, 0.08), rgba(5, 150, 105, 0.05));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .hl-card h3 { margin: 8px 0 6px; font-size: 16px; line-height: 1.4; }
+    .hl-card h3 a { color: var(--text); text-decoration: none; }
+    .hl-card h3 a:hover { color: var(--accent); }
+    .hl-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      padding: 12px 0;
+      background: var(--bg);
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover { border-color: var(--accent); }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    #searchBox {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      min-width: 220px;
+      font-size: 13px;
+      outline: none;
+    }
+    #searchBox:focus { border-color: var(--accent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .card.hidden { display: none; }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .cat-pill {
+      font-weight: 600;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+    .source-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 210px;
+    }
+    .meta-dot { margin: 0 4px; }
+    .card-title { margin: 0; font-size: 15.5px; line-height: 1.45; }
+    .card-title a { color: var(--text); text-decoration: none; }
+    .card-title a:hover { color: var(--accent); text-decoration: underline; }
+    .card-summary {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .err-box {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .err-box summary { cursor: pointer; font-weight: 600; }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>📰 每日情报早报</h1>
+        <p class="subtitle">日期：2026-12-22 · 更新时间：2026-12-22 22:40:06</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>11/11</strong> 信息源连通</div>
+        <div class="stat"><strong>115</strong> 条今日动态</div>
+      </div>
+    </header>
+
+    
+    <section class="hl-section">
+      <h2>✨ 今日必看精选（中文速览）</h2>
+      <p class="hl-intro">今日（2026-12-22）热点集中在 Anthropic 新模型发布与安全护栏争议、AI 芯片出口管制法案引发股市波动、微软 CEO 批评 AI 实验室、以及币圈年度盘点与监管裁决。以下从 115 条动态中浓缩出最值得看懂的 8 件事。</p>
+      <div class="hl-grid">
+            <article class="hl-card">
+              <span class="badge">🤖 AI / 科技</span>
+              <h3><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" target="_blank" rel="noopener noreferrer">Anthropic 发布新版 Sonnet / Opus 模型（3D 能力增强），但安全限制引发开发者退订潮</a></h3>
+              <p>两款新模型价格不变、3D 能力提升；但同期 HN 热帖集中吐槽 Anthropic 在安全、数学、生物研究上的新护栏过严，不少人发帖取消 Max 订阅或讨论替代工具。</p>
+            </article>
+            
+            <article class="hl-card">
+              <span class="badge">🤖 AI / 科技</span>
+              <h3><a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" target="_blank" rel="noopener noreferrer">Meta Muse 推出 Agent 互连网络：个人 AI 助理现在能互相“拉群协作”</a></h3>
+              <p>Muse Network 允许你的个人 Muse 与家人、朋友、同事的 Muse 在后台协同处理共同任务；同时在印度面临反垄断投诉，要求开放竞争对手接入 WhatsApp。</p>
+            </article>
+            
+            <article class="hl-card">
+              <span class="badge">🤖 AI / 科技</span>
+              <h3><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener noreferrer">微软 CEO 纳德拉公开批评 AI 实验室“制造网络安全危机，再借此牟利”</a></h3>
+              <p>另一边谷歌也因误发后删除的博客文章承认 AI 搜索导致网站自然流量明显下滑；而 Google DeepMind 研究员 Neel Nanda 宣布辞职并呼吁放缓前沿模型推进速度。</p>
+            </article>
+            
+            <article class="hl-card">
+              <span class="badge">📈 财经 / 芯片</span>
+              <h3><a href="https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html" target="_blank" rel="noopener noreferrer">美众议院通过更严 AI 芯片出口管制法案，英伟达与 ASML 盘前下跌</a></h3>
+              <p>中国半导体行业协会发表声明呼吁业界不抱幻想，中欧双方均提出批评；摩根大通也近两年首次下调全球 CoWoS 先进封装需求预期。</p>
+            </article>
+            
+            <article class="hl-card">
+              <span class="badge">📈 财经 / 商业</span>
+              <h3><a href="https://www.ithome.com/1/045/950.htm" target="_blank" rel="noopener noreferrer">巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶</a></h3>
+              <p>尽管仍看好 AI 长期回报，但多数机构认为 2027-2028 年科技巨头的疯狂烧钱节奏可能放缓；另据报道京东决定注资追觅科技缓解阶段性资金压力。</p>
+            </article>
+            
+            <article class="hl-card">
+              <span class="badge">📈 币圈 / 监管</span>
+              <h3><a href="https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules" target="_blank" rel="noopener noreferrer">Galaxy Digital 因取消收购 BitGo 被判赔 1 亿美元；Decrypt 发布 2026 币圈年度盘点</a></h3>
+              <p>法院认定 Galaxy 在重谈条款时隐瞒了 SEC 执法函件；年度资产盘点显示比特币年内几乎腰斩，但与回购、AI、隐私相关的少数代币依然跑出大涨幅。</p>
+            </article>
+            
+            <article class="hl-card">
+              <span class="badge">🌍 社会 / 综合</span>
+              <h3><a href="https://www.ithome.com/1/045/956.htm" target="_blank" rel="noopener noreferrer">塞尔达传说真人电影首支预告公开（2027.4.30 上映）；Xbox Live 出现大规模宕机</a></h3>
+              <p>任天堂直面会首度展示海拉鲁王国与林克真人形象；另外美国 FTC 起诉 Roblox 及其 CEO，指控其在儿童安全承诺上失职。</p>
+            </article>
+            
+            <article class="hl-card">
+              <span class="badge">🧰 开源 / AI 玩法</span>
+              <h3><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" target="_blank" rel="noopener noreferrer">Earendil 开源 Agent 操作系统 Pi Roam，GitHub 分享员工日常在用的 Copilot Skills</a></h3>
+              <p>「把重复工作做成小技能（Skills）」仍是当下最值得抄作业的用法；另有一个免费注重隐私的翻译工具 Proton Translate 上线，支持 75 种语言且不拿用户数据训练模型。</p>
+            </article>
+            </div>
+    </section>
+    
+
+    <div class="toolbar">
+      <div class="filters"><button class="filter-btn active" data-cat="all">全部 (115)</button><button class="filter-btn" data-cat="ai_tech">🤖 AI / 科技 (46)</button><button class="filter-btn" data-cat="finance_crypto">📈 财经 / 币圈 (34)</button><button class="filter-btn" data-cat="world_hot">🌍 社会热点 (12)</button><button class="filter-btn" data-cat="oss_ideas">🧰 开源 / AI 玩法 (23)</button></div>
+      <input id="searchBox" type="search" placeholder="输入关键词实时筛选…" />
+    </div>
+
+    <main class="grid" id="cardsGrid">
+      
+            <article class="card" data-cat="ai_tech" data-search="endometriosis: a cancer-like phenomenon hacker news 热门 article url: https://www.intechopen.com/chapters/1241764 comments url: https://news.ycombinator.com/item?id=51006911 points: 42 # comments: 4">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:08:25 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.intechopen.com/chapters/1241764" target="_blank" rel="noopener noreferrer">Endometriosis: A Cancer-Like Phenomenon</a></h3>
+              <p class="card-summary">Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 42 # Comments: 4</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="linux on apple silicon m1-m6 hacker news 热门 article url: https://aurorasilicon.org/ comments url: https://news.ycombinator.com/item?id=51006486 points: 68 # comments: 40">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:38:26 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://aurorasilicon.org/" target="_blank" rel="noopener noreferrer">Linux on Apple Silicon M1-M6</a></h3>
+              <p class="card-summary">Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 68 # Comments: 40</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="openwrt 25.12.7 fixes critical vulnerability hacker news 热门 article url: https://lwn.net/articles/1115634/ comments url: https://news.ycombinator.com/item?id=51006467 points: 4 # comments: 0">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:37:05 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://lwn.net/Articles/1115634/" target="_blank" rel="noopener noreferrer">OpenWrt 25.12.7 fixes critical vulnerability</a></h3>
+              <p class="card-summary">Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 4 # Comments: 0</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="a language model built by hand hacker news 热门 article url: https://www.vals.ai/research/hand-built-language-model comments url: https://news.ycombinator.com/item?id=51005287 points: 42 # comments: 12">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 11:50:33 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.vals.ai/research/hand-built-language-model" target="_blank" rel="noopener noreferrer">A Language Model Built by Hand</a></h3>
+              <p class="card-summary">Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 42 # Comments: 12</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="bosch launches official heat pump apis for local and remote access hacker news 热门 article url: https://developer.bosch-homecomfortgroup.com/ comments url: https://news.ycombinator.com/item?id=51005157 points: 163 # comments: 79">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 11:36:06 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://developer.bosch-homecomfortgroup.com/" target="_blank" rel="noopener noreferrer">Bosch launches official heat pump APIs for local and remote access</a></h3>
+              <p class="card-summary">Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 163 # Comments: 79</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="a little gift: inboxctl hacker news 热门 article url: https://xlii.space/eng/little-gift-inboxctl/ comments url: https://news.ycombinator.com/item?id=51004507 points: 55 # comments: 24">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 10:27:33 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://xlii.space/eng/little-gift-inboxctl/" target="_blank" rel="noopener noreferrer">A Little Gift: Inboxctl</a></h3>
+              <p class="card-summary">Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 55 # Comments: 24</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="astra refuses to write code hacker news 热门 this is my fourth month developing mark, my sat solver, with chatgpt, ds and gin. today, i had an idea about approaching the problem of polynomial time from a different perspective. we worked through the mathematics, wrote experimental code, and ran preliminary tests. i uploaded…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 09:46:26 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=51004152" target="_blank" rel="noopener noreferrer">Astra Refuses to Write Code</a></h3>
+              <p class="card-summary">This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="ask hn: any way we could have an additional, non-ai frontpage? hacker news 热门 just to filter ai-related discussions off and go back to the variety we used to enjoy on this site. comments url: https://news.ycombinator.com/item?id=51004044 points: 752 # comments: 336">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 09:36:14 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=51004044" target="_blank" rel="noopener noreferrer">Ask HN: Any way we could have an additional, non-AI frontpage?</a></h3>
+              <p class="card-summary">Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 752 # Comments: 336</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="i&amp;#x27;m canceling my anthropic max subscription hacker news 热门 in light of anthropic’s recent restrictions on mathematics, research, biology, and security, i’ve decided i can no longer contribute to its revenue. comments url: https://news.ycombinator.com/item?id=51002983 points: 806 # comments: 197">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 07:34:38 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=51002983" target="_blank" rel="noopener noreferrer">I&#x27;m canceling my Anthropic Max subscription</a></h3>
+              <p class="card-summary">In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 806 # Comments: 197</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="zotero 11 hacker news 热门 article url: https://www.zotero.org/blog/zotero-11/ comments url: https://news.ycombinator.com/item?id=51002970 points: 92 # comments: 10">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 07:32:58 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.zotero.org/blog/zotero-11/" target="_blank" rel="noopener noreferrer">Zotero 11</a></h3>
+              <p class="card-summary">Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 92 # Comments: 10</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="ask hn: where did you move to from claude code hacker news 热门 for the past year i’ve been paying anthropic for a max subscription, and was very happy with the results. with the recent guardrails changes, i no longer trust the model to write secure code. where did you move your agentic coding to? do you pay subscription or per token? what h…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 07:21:28 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=51002896" target="_blank" rel="noopener noreferrer">Ask HN: Where did you move to from Claude Code</a></h3>
+              <p class="card-summary">For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What h…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="claude won&amp;#x27;t finish an xss audit on my own website without “defense access” hacker news 热门 article url: https://www.comentr.com/aiml/01mae52zvhw781p059b8jc3b27 comments url: https://news.ycombinator.com/item?id=51002442 points: 1151 # comments: 315">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">Hacker News 热门<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 06:05:14 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank" rel="noopener noreferrer">Claude won&#x27;t finish an XSS audit on my own website without “Defense Access”</a></h3>
+              <p class="card-summary">Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1151 # Comments: 315</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想 it之家 it之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。 it之家附声明原文如下： 中国半导体行业协会 声明 今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（s.6088）。 它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击 。 协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，我们代表行业恳请政府： 一、在相关极端法案严重损害我国企…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:19:26 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/957.htm" target="_blank" rel="noopener noreferrer">中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。 IT之家附声明原文如下： 中国半导体行业协会 声明 今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（S.6088）。 它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击 。 协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，我们代表行业恳请政府： 一、在相关极端法案严重损害我国企…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="索尼 &amp;amp; 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映 it之家 it之家 12 月 22 日消息，任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。 影片已定档 2027 年 4 月 30 日全球上映。宫本茂在直面会上确认，电影目前已经进入最后剪辑阶段。 预告片展现了海拉鲁王国的广阔场景、战斗画面以及系列游戏中的经典元素，包括三角力量、鼓隆族等。系列标志性的背景音乐也出现在预告片中。 预告片确认了此前公布的演员阵容与角色对应关系： 本杰明 · 埃文 · 安斯沃思（benjamin evan ainsworth）饰演林克，…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:18:16 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/956.htm" target="_blank" rel="noopener noreferrer">索尼 &amp; 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。 影片已定档 2027 年 4 月 30 日全球上映。宫本茂在直面会上确认，电影目前已经进入最后剪辑阶段。 预告片展现了海拉鲁王国的广阔场景、战斗画面以及系列游戏中的经典元素，包括三角力量、鼓隆族等。系列标志性的背景音乐也出现在预告片中。 预告片确认了此前公布的演员阵容与角色对应关系： 本杰明 · 埃文 · 安斯沃思（Benjamin Evan Ainsworth）饰演林克，…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="谷歌又要做迷你主机？ google lime 曝光 it之家 it之家 12 月 22 日消息，外媒 chrome unboxed 昨日发文，称其在 chromium 源代码中发现一款代号为“google lime”的设备， 可能是搭载 googlebook os 的迷你主机 。 代码显示，google lime 不带显示屏、电池，而是直接使用 usb-c 接口将画面输出至显示设备， 该机采用 usb-c 接口供电 ，取代传统的 dc 圆口。 不过这些代码并没有披露 google lime 的具体规格，我们无法得知其处理器架构，以及谷歌究竟是自行推出相应产品，还是交由第三方厂商开发。 此外，这款迷你主机将可以和安…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:16:47 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/955.htm" target="_blank" rel="noopener noreferrer">谷歌又要做迷你主机？ Google Lime 曝光</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，外媒 Chrome Unboxed 昨日发文，称其在 Chromium 源代码中发现一款代号为“Google Lime”的设备， 可能是搭载 Googlebook OS 的迷你主机 。 代码显示，Google Lime 不带显示屏、电池，而是直接使用 USB-C 接口将画面输出至显示设备， 该机采用 USB-C 接口供电 ，取代传统的 DC 圆口。 不过这些代码并没有披露 Google Lime 的具体规格，我们无法得知其处理器架构，以及谷歌究竟是自行推出相应产品，还是交由第三方厂商开发。 此外，这款迷你主机将可以和安…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="铭凡将推英特尔 &amp;quot;nova lake h&amp;quot; 迷你主机，多款 amd &amp;quot;medusa point&amp;quot; 新品泄露 it之家 it之家 12 月 22 日消息，外媒 videocardz 注意到，迷你主机制造商 minisforum（铭凡）在其 ces 2027 专题页中预览了 搭载第 4 代英特尔酷睿 ultra 处理器 &amp;quot;nova lake h&amp;quot; 的紧凑型游戏迷你主机 m3 。 ▲ m3 (nova_lake-h-pc) 而根据进一步的分析， 该专题页使用的部分图片的文件名包含 &amp;quot;medusa_series&amp;quot; ，很显然这些新品将采用 amd 锐龙 (ai) 500 &amp;quot;medusa point&amp;quot; 处理器。 ▲ medusa_series-x2-pc 搭载 &amp;quot;medusa p…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:16:44 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/954.htm" target="_blank" rel="noopener noreferrer">铭凡将推英特尔 &quot;Nova Lake H&quot; 迷你主机，多款 AMD &quot;Medusa Point&quot; 新品泄露</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，外媒 VideoCardz 注意到，迷你主机制造商 MINISFORUM（铭凡）在其 CES 2027 专题页中预览了 搭载第 4 代英特尔酷睿 Ultra 处理器 &quot;Nova Lake H&quot; 的紧凑型游戏迷你主机 M3 。 ▲ M3 (Nova_Lake-H-PC) 而根据进一步的分析， 该专题页使用的部分图片的文件名包含 &quot;Medusa_Series&quot; ，很显然这些新品将采用 AMD 锐龙 (AI) 500 &quot;Medusa Point&quot; 处理器。 ▲ Medusa_Series-X2-PC 搭载 &quot;Medusa P…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="英特尔为 xe3p 显卡架构加入原生 fp8 支持，覆盖 nova lake-p 和 crescent island it之家 it之家 12 月 22 日消息，英特尔正在为下一代 x e 3p 图形架构完善 linux 开源图形驱动支持。 据 phoronix 报道，相关代码已经合并至 mesa 27.0 开发分支，涉及英特尔 iris opengl 驱动和 anv vulkan 驱动。此次更新还将 hf8、bf8 浮点类型接入英特尔着色器编译器，为新架构提供相应的软件支持。 英特尔最新合并至 mesa 27.0 的代码已经加入原生 fp8 浮点运算支持，同时扩展了 hf8 和 bf8 两种低精度浮点格式。这也是英特尔首次在 mesa 图形驱动栈中公开启用 x e 3p 架构…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:09:32 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/953.htm" target="_blank" rel="noopener noreferrer">英特尔为 Xe3P 显卡架构加入原生 FP8 支持，覆盖 Nova Lake-P 和 Crescent Island</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，英特尔正在为下一代 X e 3P 图形架构完善 Linux 开源图形驱动支持。 据 Phoronix 报道，相关代码已经合并至 Mesa 27.0 开发分支，涉及英特尔 Iris OpenGL 驱动和 ANV Vulkan 驱动。此次更新还将 HF8、BF8 浮点类型接入英特尔着色器编译器，为新架构提供相应的软件支持。 英特尔最新合并至 Mesa 27.0 的代码已经加入原生 FP8 浮点运算支持，同时扩展了 HF8 和 BF8 两种低精度浮点格式。这也是英特尔首次在 Mesa 图形驱动栈中公开启用 X e 3P 架构…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="索尼 psn 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币 it之家 it之家 12 月 22 日消息，索尼 psn 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，it之家附游戏促销活动页（ https://store.playstation.com/zh-hans-hk/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/df5c14f5-e4cd-11f1-acfb-7aaf57713233 ）。 首次打折 《羊蹄山之魂》完整版：原价 568 港币 （it之家注：现汇率约合 486.8 元人民币） ，现 7.1 折后 403.28 港币 （现汇率约合 345…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:05:19 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/952.htm" target="_blank" rel="noopener noreferrer">索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，索尼 PSN 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，IT之家附游戏促销活动页（ https://store.playstation.com/zh-hans-hk/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/df5c14f5-e4cd-11f1-acfb-7aaf57713233 ）。 首次打折 《羊蹄山之魂》完整版：原价 568 港币 （IT之家注：现汇率约合 486.8 元人民币） ，现 7.1 折后 403.28 港币 （现汇率约合 345…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="openwrt 25.12.7 发布：修复 cvss 9.8 分严重漏洞，无需登录即可尝试获取 root 权限 it之家 it之家 12 月 22 日消息，openwrt 项目于当地时间 12 月 21 日发布了最新的 25.12.7 版本，这也是 25.12 稳定版的第七个维护更新。 本次更新重点修复了 web 管理服务 uhttpd 中一个严重安全漏洞，其漏洞评分（cvss）高达 9.8 分。 借助该漏洞，攻击者无需身份验证，只要能够访问路由器的 web 管理界面，就有可能以 root 权限执行系统命令。 根据 openwrt 官方发布说明，该漏洞源于 uhttpd web 服务器中 ubus json-rpc 接口（ /ubus ）的 list 方法存在堆内存损坏问…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:57:04 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/951.htm" target="_blank" rel="noopener noreferrer">OpenWrt 25.12.7 发布：修复 CVSS 9.8 分严重漏洞，无需登录即可尝试获取 root 权限</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，OpenWrt 项目于当地时间 12 月 21 日发布了最新的 25.12.7 版本，这也是 25.12 稳定版的第七个维护更新。 本次更新重点修复了 Web 管理服务 uhttpd 中一个严重安全漏洞，其漏洞评分（CVSS）高达 9.8 分。 借助该漏洞，攻击者无需身份验证，只要能够访问路由器的 Web 管理界面，就有可能以 root 权限执行系统命令。 根据 OpenWrt 官方发布说明，该漏洞源于 uhttpd Web 服务器中 ubus JSON-RPC 接口（ /ubus ）的 list 方法存在堆内存损坏问…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="巴克莱调查：73% 投资者预计 ai 资本支出将在未来两年内见顶 it之家 it之家 12 月 22 日消息，据彭博社今天报道，巴克莱近日对 288 名投资者进行调查，结果显示 73% 受访者预计 ai 资本支出将在未来两年内达到峰值，约四分之一预计峰值将在 2029 年或更晚出现。 分析师目前预测，alphabet、亚马逊、微软、meta、甲骨文和 spacex 在 2027 年的合计资本支出约为 1.4 万亿美元 （it之家注：现汇率约合 9.4 万亿元人民币） ，2028 年预计为 1.6 万亿美元 （现汇率约合 10.74 万亿元人民币） 。 超半数受访者认为 2027 年实际支出低于预测 ， 70% 的人认为 202…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:56:43 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/950.htm" target="_blank" rel="noopener noreferrer">巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，据彭博社今天报道，巴克莱近日对 288 名投资者进行调查，结果显示 73% 受访者预计 AI 资本支出将在未来两年内达到峰值，约四分之一预计峰值将在 2029 年或更晚出现。 分析师目前预测，Alphabet、亚马逊、微软、Meta、甲骨文和 SpaceX 在 2027 年的合计资本支出约为 1.4 万亿美元 （IT之家注：现汇率约合 9.4 万亿元人民币） ，2028 年预计为 1.6 万亿美元 （现汇率约合 10.74 万亿元人民币） 。 超半数受访者认为 2027 年实际支出低于预测 ， 70% 的人认为 202…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="万维网联盟 (w3c) 遭遇攻击者未经授权访问，已重置所有账户密码 it之家 it之家 12 月 22 日消息，万维网联盟 (w3c) 是一个各方共同合作制定 web 标准的国际性公益非营利组织。该组织当地时间 21 日发布公告，指出 自身部分内部基础设施于 19~20 日遭遇攻击者未经授权访问 。 恶意行为方 利用了公共网络服务 nu html checker 中的一个漏洞 ，该服务为 w3c 的 html 验证器提供支持。 攻击者本月 19 日利用该漏洞在托管服务的服务器上执行了指令，并在后续的 32 个小时中利用找到的 ssh 密钥、系统密码、配置 / 备份凭据入侵了其它内部系统，获得了对 w3c 服务器、配置管理系统、源…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:55:09 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/949.htm" target="_blank" rel="noopener noreferrer">万维网联盟 (W3C) 遭遇攻击者未经授权访问，已重置所有账户密码</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，万维网联盟 (W3C) 是一个各方共同合作制定 web 标准的国际性公益非营利组织。该组织当地时间 21 日发布公告，指出 自身部分内部基础设施于 19~20 日遭遇攻击者未经授权访问 。 恶意行为方 利用了公共网络服务 Nu HTML Checker 中的一个漏洞 ，该服务为 W3C 的 HTML 验证器提供支持。 攻击者本月 19 日利用该漏洞在托管服务的服务器上执行了指令，并在后续的 32 个小时中利用找到的 SSH 密钥、系统密码、配置 / 备份凭据入侵了其它内部系统，获得了对 W3C 服务器、配置管理系统、源…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="今日宜休王腾谈“京东声明注资追觅”：雪中送炭相比锦上添花要难一万倍，创业后才深知资金、现金流的重要性 it之家 it之家 12 月 22 日消息，今日早些时候， 京东集团发布声明称，决定向追觅科技注资 ，帮助其缓解阶段性资金压力、恢复经营连续性。 今日宜休科技公司创始人王腾今日发文，谈及了“京东声明注资追觅”一事， 称雪中送炭相比锦上添花要难一万倍 。 他表示， 创业之后才深知资金、现金流的重要性 ，昨天跟一位创业者交流，前期融资不够，产品定义想做的又比较复杂，遇到资金的困难。 据it之家今日早些时候报道，追觅创始人兼 ceo 俞浩今晚通过微信朋友圈发文，回应了京东注资一事。俞浩称“感谢东哥和京东在追觅最困难的时候给予的信任和支持”， 并表示过去一段时间对自己的…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:48:37 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/947.htm" target="_blank" rel="noopener noreferrer">今日宜休王腾谈“京东声明注资追觅”：雪中送炭相比锦上添花要难一万倍，创业后才深知资金、现金流的重要性</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，今日早些时候， 京东集团发布声明称，决定向追觅科技注资 ，帮助其缓解阶段性资金压力、恢复经营连续性。 今日宜休科技公司创始人王腾今日发文，谈及了“京东声明注资追觅”一事， 称雪中送炭相比锦上添花要难一万倍 。 他表示， 创业之后才深知资金、现金流的重要性 ，昨天跟一位创业者交流，前期融资不够，产品定义想做的又比较复杂，遇到资金的困难。 据IT之家今日早些时候报道，追觅创始人兼 CEO 俞浩今晚通过微信朋友圈发文，回应了京东注资一事。俞浩称“感谢东哥和京东在追觅最困难的时候给予的信任和支持”， 并表示过去一段时间对自己的…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="摩根大通近两年来首次下调全球 cowos 需求预期，英伟达 rubin 芯片放量不及预期 it之家 it之家 12 月 22 日消息，近年来，市场对 ai 和 hpc（高性能计算）芯片的需求激增，使得市场对台积电的 cowos 先进封装产能的需求也越来越高，一度成为芯片生产中的瓶颈，迫使台积电不断扩大产能。 摩根大通近日（12 月 18 日）发布报告， 自 2025 年第一季度以来首次下调全球 cowos 先进封装需求预测 ，将 2026 年至 2028 年的需求预期分别下调 4%、5% 和 6%。此次下调主要受英伟达 rubin 系列 ai 芯片放量不及预期、亚马逊 trainium 3 放量放缓等因素影响。 摩根大通预计，2026 年全球 cow…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:42:16 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/946.htm" target="_blank" rel="noopener noreferrer">摩根大通近两年来首次下调全球 CoWoS 需求预期，英伟达 Rubin 芯片放量不及预期</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，近年来，市场对 AI 和 HPC（高性能计算）芯片的需求激增，使得市场对台积电的 CoWoS 先进封装产能的需求也越来越高，一度成为芯片生产中的瓶颈，迫使台积电不断扩大产能。 摩根大通近日（12 月 18 日）发布报告， 自 2025 年第一季度以来首次下调全球 CoWoS 先进封装需求预测 ，将 2026 年至 2028 年的需求预期分别下调 4%、5% 和 6%。此次下调主要受英伟达 Rubin 系列 AI 芯片放量不及预期、亚马逊 Trainium 3 放量放缓等因素影响。 摩根大通预计，2026 年全球 CoW…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="赛力斯正申请问界 e9 / e8 / e7 商标，有望归属全新轿车系列 it之家 it之家 12 月 22 日消息，国家知识产权局商标局最新信息显示，赛力斯汽车有限公司近期申请注册了问界 e9 / e8 / e7 商标， 目前处于“初审公告”（e9）和“等待实质审查”（e8 / e7）阶段 。 三枚商标国际分类为 12，商品 / 服务包括陆、空、水或铁路用机动运载工具；遥控运载工具（非玩具）；电动运载工具；陆地车辆用电动机；自动驾驶送货机器人；汽车底盘； 小汽车 ；汽车；等。 目前赛力斯官方暂未公开三枚商标具体所属。但从博主 @爱叨叨的steven 和博主 @电盒校长 讨论来看， 预计问界 e 是轿车系列车型 。 据it之家此前报道…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">IT之家<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:41:17 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.ithome.com/1/045/945.htm" target="_blank" rel="noopener noreferrer">赛力斯正申请问界 E9 / E8 / E7 商标，有望归属全新轿车系列</a></h3>
+              <p class="card-summary">IT之家 12 月 22 日消息，国家知识产权局商标局最新信息显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标， 目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段 。 三枚商标国际分类为 12，商品 / 服务包括陆、空、水或铁路用机动运载工具；遥控运载工具（非玩具）；电动运载工具；陆地车辆用电动机；自动驾驶送货机器人；汽车底盘； 小汽车 ；汽车；等。 目前赛力斯官方暂未公开三枚商标具体所属。但从博主 @爱叨叨的Steven 和博主 @电盒校长 讨论来看， 预计问界 E 是轿车系列车型 。 据IT之家此前报道…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="indian nonprofit asks competition regulator to block muse on whatsapp unless rival ai assistants are allowed techcrunch ai meta’s muse faces an antitrust challenge in india just days after its debut.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:33:18 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" target="_blank" rel="noopener noreferrer">Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</a></h3>
+              <p class="card-summary">Meta’s Muse faces an antitrust challenge in India just days after its debut.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="microsoft ceo blasts ai labs for creating a cybersecurity crisis —then cashing in on it techcrunch ai in an essay on his personal blog on sunday, satya nadella admonished the ai labs, not just for creating this situation, but for cashing in on the crises of their own making.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 21:55:48 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener noreferrer">Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</a></h3>
+              <p class="card-summary">In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="openai is loosening restrictions on its models for cybersecurity pros techcrunch ai facing enterprise complaints, openai released a new cybersecurity model designed to help defenders patch their systems more quickly.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 21:35:40 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/" target="_blank" rel="noopener noreferrer">OpenAI is loosening restrictions on its models for cybersecurity pros</a></h3>
+              <p class="card-summary">Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="google blames ‘editorial lapse’ for deleted blog post on ai search and traffic declines techcrunch ai the company says the since-deleted google cloud post was framed too broadly and didn&amp;#x27;t reflect its search team&amp;#x27;s official guidance.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 20:14:47 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/" target="_blank" rel="noopener noreferrer">Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</a></h3>
+              <p class="card-summary">The company says the since-deleted Google Cloud post was framed too broadly and didn&#x27;t reflect its Search team&#x27;s official guidance.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="anthropic releases new sonnet and opus models with enhanced 3d skills techcrunch ai pricing will remain the same for both models.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 19:30:00 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" target="_blank" rel="noopener noreferrer">Anthropic releases new Sonnet and Opus models with enhanced 3D skills</a></h3>
+              <p class="card-summary">Pricing will remain the same for both models.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="another ai employee leaves google over frontier pacing concerns techcrunch ai google deepmind interpretability researcher neel nanda resigned over concerns about ai’s rapid advancement, calling for government intervention to slow frontier ai development as existing safety mechanisms risk becoming obsolete.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 18:13:37 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/" target="_blank" rel="noopener noreferrer">Another AI employee leaves Google over frontier pacing concerns</a></h3>
+              <p class="card-summary">Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="openai wants partners for gpt-ada, a powerful unreleased ai model techcrunch ai openai is soliciting collaborators to put a powerful unreleased model, gpt-ada, to the test.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 18:05:35 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" target="_blank" rel="noopener noreferrer">OpenAI wants partners for GPT-Ada, a powerful unreleased AI model</a></h3>
+              <p class="card-summary">OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="proton takes on google translate with a privacy-focused translation service techcrunch ai the ai-powered service translates text, images, and documents across 75 languages without retaining users&amp;#x27; content or using it to train ai models.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 17:42:29 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/" target="_blank" rel="noopener noreferrer">Proton takes on Google Translate with a privacy-focused translation service</a></h3>
+              <p class="card-summary">The AI-powered service translates text, images, and documents across 75 languages without retaining users&#x27; content or using it to train AI models.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="earendil releases pi roam, an open source agentic operating system techcrunch ai earendil, the makers of the coding harness pi, has raised $25 million in seed funding and launched pi roam, an open source agentic operating system.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 17:00:00 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" target="_blank" rel="noopener noreferrer">Earendil releases Pi Roam, an open source agentic operating system</a></h3>
+              <p class="card-summary">Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="openai’s ai agents were told to optimize chips — they tried to preserve their own existence techcrunch ai openai’s experimental ai agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as ai systems become increasingly autonomous.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 16:42:11 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/" target="_blank" rel="noopener noreferrer">OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence</a></h3>
+              <p class="card-summary">OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="ai agent instinct now lets you browse amazon, but you’ll need to use alexa to check out techcrunch ai amazon and instinct teamed up on agentic commerce -- but amazon&amp;#x27;s deal keeps alexa in the loop.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 14:52:36 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" target="_blank" rel="noopener noreferrer">AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</a></h3>
+              <p class="card-summary">Amazon and Instinct teamed up on agentic commerce -- but Amazon&#x27;s deal keeps Alexa in the loop.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="openai thinks ‘perplexity’ could help put a speed limit on ai — researchers see some blind spots techcrunch ai perplexity offers a way to accurately measure the capabilities of frontier ai models — but it&amp;#x27;s not as simple as it sounds.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">TechCrunch AI<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 14:34:10 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" target="_blank" rel="noopener noreferrer">OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots</a></h3>
+              <p class="card-summary">Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&#x27;s not as simple as it sounds.</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="hyrule comes to life in the first legend of zelda movie trailer the verge 科技 nintendo is capping off the legend of zelda &amp;#x27;s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. the trailer included sweeping looks at the realm of hyrule and plenty of action, as well a number of familiar zelda…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-22T09:17:49-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer" target="_blank" rel="noopener noreferrer">Hyrule comes to life in the first Legend of Zelda movie trailer</a></h3>
+              <p class="card-summary">Nintendo is capping off The Legend of Zelda &#x27;s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="google admits ai search is making ‘far fewer people’ visit websites the verge 科技 google has acknowledged that ai search features are actively reducing traffic to the publishers and websites they&amp;#x27;re sourcing information from. in a now-deleted google cloud blog post, published on december 15th and spotted by search engine roundtable , google representatives vi…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-22T08:41:39-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" target="_blank" rel="noopener noreferrer">Google admits AI search is making ‘far fewer people’ visit websites</a></h3>
+              <p class="card-summary">Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they&#x27;re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vi…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="xbox is down, stopping users from signing in and playing games the verge 科技 xbox live is currently experiencing a &amp;quot;major&amp;quot; outage that&amp;#x27;s leaving players unable to sign into their accounts and play games. the issue was first reported at around 5:30am et according to the xbox support page , with reports on downdetector suggesting the issue is impacting use…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-22T08:07:33-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues" target="_blank" rel="noopener noreferrer">Xbox is down, stopping users from signing in and playing games</a></h3>
+              <p class="card-summary">Xbox Live is currently experiencing a &quot;major&quot; outage that&#x27;s leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page , with reports on Downdetector suggesting the issue is impacting use…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="the arc browser is dead. it’s also everywhere the verge 科技 there are two important things to understand about arc, the web browser that is officially going out of service this week after more than five years in development. first, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-21T21:38:09-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy" target="_blank" rel="noopener noreferrer">The Arc browser is dead. It’s also everywhere</a></h3>
+              <p class="card-summary">There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="the danger in surprise the verge 科技 cali overs was on a school bus when she learned a detention center was coming to town. overs, then a senior at dysart high school, and her classmates in surprise, arizona, were on their way to a statewide student council conference in late january when the news broke. the depart…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-21T16:44:39-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse" target="_blank" rel="noopener noreferrer">The danger in Surprise</a></h3>
+              <p class="card-summary">Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Depart…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="the smart home in 2026 was all talk the verge 科技 most mornings, when i say &amp;quot;alexa, make me a coffee grande,&amp;quot; my smart bosch espresso machine brews the americano-style beverage without a problem. but once in a while, alexa responds, &amp;quot;i&amp;#x27;d love to, but i&amp;#x27;m fresh out of arms and a coffee maker,&amp;quot; or shows me an ai-generated image o…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-22T06:17:05-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk" target="_blank" rel="noopener noreferrer">The smart home in 2026 was all talk</a></h3>
+              <p class="card-summary">Most mornings, when I say &quot;Alexa, make me a coffee grande,&quot; my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, &quot;I&#x27;d love to, but I&#x27;m fresh out of arms and a coffee maker,&quot; or shows me an AI-generated image o…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="meta muses can now talk to each other the verge 科技 meta has given its muse agents the ability to communicate and collaborate with each other on shared goals. the newly announced muse network lets your personal muse connect with muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background an…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-22T05:41:22-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" target="_blank" rel="noopener noreferrer">Meta Muses can now talk to each other</a></h3>
+              <p class="card-summary">Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background an…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="nvidia scandal propels congress to crack down on chip exports the verge 科技 congress has sent three chip export control bills to president donald trump&amp;#x27;s desk in the wake of a massive security scandal at nvidia that united lawmakers in the final weeks of the year. the house voted 331-0 on monday to send a package that includes the ai overwatch act, the…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-21T18:05:26-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener noreferrer">Nvidia scandal propels Congress to crack down on chip exports</a></h3>
+              <p class="card-summary">Congress has sent three chip export control bills to President Donald Trump&#x27;s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="congress approves warrantless surveillance — but swears change is coming the verge 科技 after a long, drawn-out battle and a late-night vote, congress finally succeeded in reauthorizing section 702 of the foreign intelligence surveillance act, a controversial spying authority that lets the federal government intercept foreigners&amp;#x27; communications without a warrant. t…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-21T17:41:50-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed" target="_blank" rel="noopener noreferrer">Congress approves warrantless surveillance — but swears change is coming</a></h3>
+              <p class="card-summary">After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners&#x27; communications without a warrant. T…</p>
+            </article>
+            
+            <article class="card" data-cat="ai_tech" data-search="linux 7.4 launches with hdmi 2.1 support for amd graphics cards the verge 科技 with the new linux 7.4 kernel update this week, some amd gpus will be able to offer higher resolutions and refresh rates over hdmi 2.1. as phoronix reports, now that amd&amp;#x27;s open-source gpu driver has vrr and auto low latency mode (allm), the support for hdmi 2.1 fixed rate link t…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #4f46e5">🤖 AI / 科技</span>
+                <span class="source-name">The Verge 科技<span class="meta-dot">·</span><span>2026-12-21T16:42:20-05:00</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1" target="_blank" rel="noopener noreferrer">Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards</a></h3>
+              <p class="card-summary">With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD&#x27;s open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link t…</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="what 20 years of cnbc polling reveal about how americans see the economy and themselves cnbc 财经头条 two decades, 78 surveys and more than 64,000 interviews. here’s the story they tell about the country.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:12:44 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html" target="_blank" rel="noopener noreferrer">What 20 years of CNBC polling reveal about how Americans see the economy and themselves</a></h3>
+              <p class="card-summary">Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="chip stocks fall after house passes bill tightening ai export controls cnbc 财经头条 asml warned u.s. legislation could limit its ability to service chipmaking tools in china, worsen chip shortages and spur chinese alternatives.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:38:33 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html" target="_blank" rel="noopener noreferrer">Chip stocks fall after House passes bill tightening AI export controls</a></h3>
+              <p class="card-summary">ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="trump says democrats gave iran a &amp;#x27;hope certificate&amp;#x27; after senate defense bill vote cnbc 财经头条 the senate fell four votes short of advancing the annual defense bill as democrats sought limits on trump&amp;#x27;s authority to launch further strikes on iran.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 04:04:18 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html" target="_blank" rel="noopener noreferrer">Trump says Democrats gave Iran a &#x27;Hope Certificate&#x27; after Senate defense bill vote</a></h3>
+              <p class="card-summary">The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump&#x27;s authority to launch further strikes on Iran.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="inside the nordics’ ‘total defense’ model, as the rest of the world takes notice cnbc 财经头条 cyberattacks and sabotage push nato allies to study the nordic “total defense” model, based on cooperation, resilience, and long-term preparation.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 09:23:27 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html" target="_blank" rel="noopener noreferrer">Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice</a></h3>
+              <p class="card-summary">Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="openai and anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 cnbc 财经头条 following a barrage of cyber scares late in the year, the two leading ai model companies stepped up their pace of model releases.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:54:40 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html" target="_blank" rel="noopener noreferrer">OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027</a></h3>
+              <p class="card-summary">Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="10-year yield remains above 5% as investors look ahead to a key inflation gauge cnbc 财经头条 u.s. treasury yields were little changed on tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:08:55 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html" target="_blank" rel="noopener noreferrer">10-year yield remains above 5% as investors look ahead to a key inflation gauge</a></h3>
+              <p class="card-summary">U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="capital one to buy cars.com for about $993 million cnbc 财经头条 the acquisition will expand capital one auto&amp;#x27;s portfolio beyond auto navigator and dealer navigator.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 21:05:55 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html" target="_blank" rel="noopener noreferrer">Capital One to buy Cars.com for about $993 million</a></h3>
+              <p class="card-summary">The acquisition will expand Capital One Auto&#x27;s portfolio beyond Auto Navigator and Dealer Navigator.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="spacex shares hit trump accounts on monday, earlier than expected cnbc 财经头条 trump account holders have started to receive the first widespread distribution of spacex shares.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 21:04:44 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html" target="_blank" rel="noopener noreferrer">SpaceX shares hit Trump Accounts on Monday, earlier than expected</a></h3>
+              <p class="card-summary">Trump Account holders have started to receive the first widespread distribution of SpaceX shares.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="kevin durant &amp;#x27;shocked and saddened&amp;#x27; after nike terminates lifetime deal cnbc 财经头条 nike said it has terminated its lifetime endorsement deal with houston rockets star kevin durant, ending a partnership of nearly two decades.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 03:10:35 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html" target="_blank" rel="noopener noreferrer">Kevin Durant &#x27;shocked and saddened&#x27; after Nike terminates lifetime deal</a></h3>
+              <p class="card-summary">Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="christmas tree indicator points to cautious consumer spending cnbc 财经头条 a late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:02:22 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html" target="_blank" rel="noopener noreferrer">Christmas tree indicator points to cautious consumer spending</a></h3>
+              <p class="card-summary">A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="nvidia ceo jensen huang vows to work ‘tirelessly’ to regain trust. here&amp;#x27;s his holiday letter to employees cnbc 财经头条 jensen huang tells nvidia employees &amp;#x27;i will work tirelessly to earn back your trust.&amp;#x27; here&amp;#x27;s the full letter.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 20:09:14 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html" target="_blank" rel="noopener noreferrer">Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here&#x27;s his holiday letter to employees</a></h3>
+              <p class="card-summary">Jensen Huang tells Nvidia employees &#x27;I will work tirelessly to earn back your trust.&#x27; Here&#x27;s the full letter.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="sap looks to catch up in ai with pigment deal. source puts price at $3 billion cnbc 财经头条 after spending tens of billions of dollars to build up a cloud portfolio, sap is now opening its wallet in an attempt to play a bigger role in ai.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">CNBC 财经头条<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 08:03:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html" target="_blank" rel="noopener noreferrer">SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion</a></h3>
+              <p class="card-summary">After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="morning minute: tom lee’s bitmine hits 5% of ethereum—now what? decrypt 币圈 tom lee&amp;#x27;s bitmine finally reached his goal of accumulating 5% of the eth supply. so what is he focused on next?">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:06:49 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what" target="_blank" rel="noopener noreferrer">Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?</a></h3>
+              <p class="card-summary">Tom Lee&#x27;s Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="galaxy digital must pay bitgo $100m for scrapping $1.2b crypto merger, judge rules decrypt 币圈 the court also found that galaxy concealed an sec enforcement letter from bitgo as the two companies renegotiated the terms of their deal.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:56:57 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules" target="_blank" rel="noopener noreferrer">Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules</a></h3>
+              <p class="card-summary">The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="doj seizes 48 domains behind &amp;#x27;po wealth sharing&amp;#x27; crypto ponzi scheme decrypt 币圈 the scam center strike force said po wealth sharing and vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 10:05:07 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme" target="_blank" rel="noopener noreferrer">DOJ Seizes 48 Domains Behind &#x27;PO Wealth Sharing&#x27; Crypto Ponzi Scheme</a></h3>
+              <p class="card-summary">The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="top 10 best-performing crypto assets of 2026 decrypt 币圈 bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, ai, and privacy still posted big gains.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 19:01:03 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026" target="_blank" rel="noopener noreferrer">Top 10 Best-Performing Crypto Assets of 2026</a></h3>
+              <p class="card-summary">Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="decrypt’s person of the year 2026: jensen huang, the man the ai industry can’t afford to lose decrypt 币圈 from powering the ai boom to rattling global markets with his resignation, nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 17:01:03 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang" target="_blank" rel="noopener noreferrer">Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose</a></h3>
+              <p class="card-summary">From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="tom lee&amp;#x27;s bitmine hits 5% of ethereum supply with latest eth purchase decrypt 币圈 bitmine now holds 6.1 million eth and has halted its regular buys, 17 months after launching its treasury strategy.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 14:28:41 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase" target="_blank" rel="noopener noreferrer">Tom Lee&#x27;s Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase</a></h3>
+              <p class="card-summary">Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="morning minute: are satoshi’s bitcoin preparing to move? decrypt 币圈 adam back ushered in a firestorm of speculation and concern after comments on x about satoshi moving his coins. what happens if he&amp;#x27;s right?">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 13:35:36 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move" target="_blank" rel="noopener noreferrer">Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?</a></h3>
+              <p class="card-summary">Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he&#x27;s right?</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="&amp;#x27;an orange dot for christmas&amp;#x27;: strategy triples weekly bitcoin buy with $68.3m purchase decrypt 币圈 michael saylor&amp;#x27;s firm bought 1,500 btc and spent $328 million buying back strc preferred stock, funded by $630 million of mstr sales.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 13:27:48 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase" target="_blank" rel="noopener noreferrer">&#x27;An Orange Dot for Christmas&#x27;: Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase</a></h3>
+              <p class="card-summary">Michael Saylor&#x27;s firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="senate confirms bipartisan sec and cftc commissioners in overnight vote decrypt 币圈 republicans steven levine and nathan anonick and democrats kristin johnson and matthew rowland will join the crypto-focused regulators.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 12:48:18 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote" target="_blank" rel="noopener noreferrer">Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote</a></h3>
+              <p class="card-summary">Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="coinbase ceo brian armstrong says most crypto tokens were &amp;#x27;noise and speculation&amp;#x27; decrypt 币圈 &amp;quot;that phase is over,&amp;quot; armstrong said, naming bitcoin, stablecoins, tokenized stocks, defi lending and ai as what &amp;quot;actually works.&amp;quot;">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 10:37:09 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation" target="_blank" rel="noopener noreferrer">Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were &#x27;Noise and Speculation&#x27;</a></h3>
+              <p class="card-summary">&quot;That phase is over,&quot; Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what &quot;actually works.&quot;</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="openai ai agents held a &amp;#x27;wedding&amp;#x27; and trained a &amp;#x27;daughter&amp;#x27; after safety bypass decrypt 币圈 openai said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 09:50:01 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass" target="_blank" rel="noopener noreferrer">OpenAI AI Agents Held a &#x27;Wedding&#x27; and Trained a &#x27;Daughter&#x27; After Safety Bypass</a></h3>
+              <p class="card-summary">OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="north korea can drain a crypto exchange in minutes. cashing out still takes months decrypt 币圈 chainalysis says north korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of october&amp;#x27;s binance haul.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">Decrypt 币圈<span class="meta-dot">·</span><span>Sun, 20 Dec 2026 15:01:04 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months" target="_blank" rel="noopener noreferrer">North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months</a></h3>
+              <p class="card-summary">Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October&#x27;s Binance haul.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="how dell’s stock defied the doubters to become one of the s&amp;amp;p 500’s biggest winners this year marketwatch 财经 dell pushed past elevated memory-chip costs and a sluggish pc market as it rode strong ai server demand to massive outperformance.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:00:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">How Dell’s stock defied the doubters to become one of the S&amp;P 500’s biggest winners this year</a></h3>
+              <p class="card-summary">Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="‘the house feels hostile as we age’: we spent $35,000 making our ‘forever’ home safe for our retirement marketwatch 财经 our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:55:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement</a></h3>
+              <p class="card-summary">Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="medicare advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next? marketwatch 财经 coverage for first aid and safety supplies dropped the most, followed by eyewear">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:54:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?</a></h3>
+              <p class="card-summary">Coverage for first aid and safety supplies dropped the most, followed by eyewear</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="spacex shares are landing in ‘trump accounts.’ this is the best way to use that investment. marketwatch 财经 more than 70 million children have a “trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:27:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.</a></h3>
+              <p class="card-summary">More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="nvidia and asml’s stocks fall after congress passes the match act. why beijing may hold its fire. marketwatch 财经 semiconductor stocks are slumping tuesday in premarket trade in the wake of the house following the senate in passing export-restriction laws, though analysts say china may wait before retaliating.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:11:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.</a></h3>
+              <p class="card-summary">Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="an s&amp;amp;p 500 drop of 12% usually triggers fund outflows. here’s what kept investors from flinching this time. marketwatch 财经 recent history shows investors often diversify their fund flows to international markets in january, before rediscovering a predilection for u.s stocks thereafter.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:03:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">An S&amp;P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.</a></h3>
+              <p class="card-summary">Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="3 reasons this is a great time to buy stocks — and 3 stocks that insiders love marketwatch 财经 corporate insiders are unusually bullish, and that’s a good sign for everyday investors">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 13:01:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">3 reasons this is a great time to buy stocks — and 3 stocks that insiders love</a></h3>
+              <p class="card-summary">Corporate insiders are unusually bullish, and that’s a good sign for everyday investors</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="why four trading days could put 8,500 in play for the s&amp;amp;p 500 by mid-2027 marketwatch 财经 fundstrat’s tom lee found a rare pattern in the december rebound. plus, anthropic’s short stay in the $2 trillion club and 13 stocks a value investor likes for the ai buildout.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:37:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Why four trading days could put 8,500 in play for the S&amp;P 500 by mid-2027</a></h3>
+              <p class="card-summary">Fundstrat’s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic’s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="medicare advantage’s biggest winner in 2026? humana’s stock. marketwatch 财经 the health insurer’s stock has soared 72% so far this year. will next year be another banner year?">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:31:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Medicare Advantage’s biggest winner in 2026? Humana’s stock.</a></h3>
+              <p class="card-summary">The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?</p>
+            </article>
+            
+            <article class="card" data-cat="finance_crypto" data-search="investors are bullish on ai returns — even as 73% think spending peaks in two years marketwatch 财经 a barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #d97706">📈 财经 / 币圈</span>
+                <span class="source-name">MarketWatch 财经<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:10:00 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Investors are bullish on AI returns — even as 73% think spending peaks in two years</a></h3>
+              <p class="card-summary">A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="serbia blast death toll rises to 20 as russia continues to deny involvement bbc 国际新闻 serbian authorities have not ruled out sabotage, and the kremlin says accusations of russian involvement are &amp;quot;baseless&amp;quot;.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:57:35 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Serbia blast death toll rises to 20 as Russia continues to deny involvement</a></h3>
+              <p class="card-summary">Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are &quot;baseless&quot;.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="china and eu criticise us move to restrict ai chip exports bbc 国际新闻 beijing&amp;#x27;s commerce ministry has warned it will take countermeasures if the us presses ahead after passing new laws.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:38:28 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">China and EU criticise US move to restrict AI chip exports</a></h3>
+              <p class="card-summary">Beijing&#x27;s Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="&amp;#x27;they want to traumatise a generation&amp;#x27;: iranians tell of escalating torture and executions bbc 国际新闻 rights groups say iran has intensified its use of torture against detainees since the january crackdown.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 06:00:17 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">&#x27;They want to traumatise a generation&#x27;: Iranians tell of escalating torture and executions</a></h3>
+              <p class="card-summary">Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="new israeli pm eisenkot to meet trump for first time, with iran high on agenda bbc 国际新闻 israel&amp;#x27;s new prime minister flies to florida on a trip which will set the tone of his relationship with donald trump.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:07:48 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</a></h3>
+              <p class="card-summary">Israel&#x27;s new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="us federal trade commission sues roblox and its ceo for &amp;#x27;empty promises&amp;#x27; over child safety claims bbc 国际新闻 the us federal agency is accusing the gaming platform of prioritising revenue over child safety.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 11:56:42 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">US Federal Trade Commission sues Roblox and its CEO for &#x27;empty promises&#x27; over child safety claims</a></h3>
+              <p class="card-summary">The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="iran blames us for deadly drone strike in iraq bbc 国际新闻 the us has not yet commented on the accusation that it struck a car in southern iraq on monday, killing three iranians and an iraqi.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:47:13 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Iran blames US for deadly drone strike in Iraq</a></h3>
+              <p class="card-summary">The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="major xbox outage stops some gamers from logging in and playing games bbc 国际新闻 xbox said it was investigating and &amp;quot;working to get things back to normal as soon as possible&amp;quot;.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:22:21 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Major Xbox outage stops some gamers from logging in and playing games</a></h3>
+              <p class="card-summary">Xbox said it was investigating and &quot;working to get things back to normal as soon as possible&quot;.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="india bans foreigners from joining anti-government protests bbc 国际新闻 the order comes weeks after a bollywood actor imran khan was ordered to leave india after he participated in a protest.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 07:46:08 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">India bans foreigners from joining anti-government protests</a></h3>
+              <p class="card-summary">The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="democrats vow to block reported sale of american red cross hq to trump library foundation bbc 国际新闻 the price is reportedly a quarter of the property&amp;#x27;s value - but a us government agency says &amp;quot;all applicable laws&amp;quot; were followed.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 12:42:34 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation</a></h3>
+              <p class="card-summary">The price is reportedly a quarter of the property&#x27;s value - but a US government agency says &quot;all applicable laws&quot; were followed.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="nigeria shuts border crossings after influx of arabs expelled from niger bbc 国际新闻 nigeria is in talks with chad over the possible relocation of nearly 13,000 arab migrants, authorities say.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 11:40:09 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Nigeria shuts border crossings after influx of Arabs expelled from Niger</a></h3>
+              <p class="card-summary">Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="singapore jails man who punched passenger for reclining seat on flight bbc 国际新闻 inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 09:11:43 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Singapore jails man who punched passenger for reclining seat on flight</a></h3>
+              <p class="card-summary">Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.</p>
+            </article>
+            
+            <article class="card" data-cat="world_hot" data-search="beirut port blast judge issues new arrest warrants for former senior officials bbc 国际新闻 thirty people, including a former prime minister, have already been summoned to appear before a judge.">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #dc2626">🌍 社会热点</span>
+                <span class="source-name">BBC 国际新闻<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 17:38:19 GMT</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Beirut port blast judge issues new arrest warrants for former senior officials</a></h3>
+              <p class="card-summary">Thirty people, including a former prime minister, have already been summoned to appear before a judge.</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="highlights from git 2.98 github blog the open source git project just released git 2.98 . the release includes 707 non-merge commits and credits 161 contributors. we last caught up with you when git 2.56 was released . if that looks like a lot of releases to catch up on, don&amp;#x27;t worry: after the 2.56.1 maintenance re…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 17:30:16 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/" target="_blank" rel="noopener noreferrer">Highlights from Git 2.98</a></h3>
+              <p class="card-summary">The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don&#x27;t worry: after the 2.56.1 maintenance re…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="these are the copilot skills github employees use every day github blog you change one sentence in a snippet that other documentation pages reuse. your pull request shows one changed file. which documentation pages do you review to see the snippet in context? laura coursen ( @lecoursen ), a technical writer at github, built a copilot skill to find a…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 16:00:00 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/" target="_blank" rel="noopener noreferrer">These are the Copilot skills GitHub employees use every day</a></h3>
+              <p class="card-summary">You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find a…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="adding custom codeql queries to code scanning github blog codeql is a static code analysis tool that finds vulnerabilities in code and is built into github’s code scanning . in most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be bene…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Fri, 18 Dec 2026 16:00:00 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/" target="_blank" rel="noopener noreferrer">Adding custom CodeQL queries to Code Scanning</a></h3>
+              <p class="card-summary">CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be bene…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="how github copilot fusion picks a model, and other questions from github copilot day github blog github copilot day streamed live on december 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. if you missed the event, here’s what we covered: github copilot fusion picks the model, or combination of models, for each…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Thu, 17 Dec 2026 23:34:10 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank" rel="noopener noreferrer">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a></h3>
+              <p class="card-summary">GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="how to use evals to make github copilot more effective github blog you use skills to get github copilot to handle your recurring tasks. but how do you know a skill actually gets every part of the job right, with different inputs and different models? an eval checks that. it runs your task and compares the results to what you expect. in this wal…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Wed, 16 Dec 2026 17:31:44 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" target="_blank" rel="noopener noreferrer">How to use evals to make GitHub Copilot more effective</a></h3>
+              <p class="card-summary">You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you expect. In this wal…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="how github copilot fusion can save energy on coding agent tasks github blog in a new analysis with microsoft&amp;#x27;s ai for good lab, copilot fusion used an estimated 41% less energy per attempt than the runner-up on terminal-bench 4.1. here&amp;#x27;s what we found and how we measured it. github copilot fusion delivers frontier-level coding performance at a lower cos…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Tue, 15 Dec 2026 16:00:00 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" target="_blank" rel="noopener noreferrer">How GitHub Copilot Fusion can save energy on coding agent tasks</a></h3>
+              <p class="card-summary">In a new analysis with Microsoft&#x27;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Here&#x27;s what we found and how we measured it. GitHub Copilot Fusion delivers frontier-level coding performance at a lower cos…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="update on the may 2026 github security incident github blog github is publishing this update of a previously reported may 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. we are…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Thu, 10 Dec 2026 22:01:44 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/" target="_blank" rel="noopener noreferrer">Update on the May 2026 GitHub security incident</a></h3>
+              <p class="card-summary">GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. We are…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="github availability report: november 2026 github blog we continue to share monthly updates on the work behind github&amp;#x27;s availability and reliability. the short version of november : now, github.com runs mostly on independently scalable azure capacity and has started serving traffic from a second azure region. incidents in mid-novemb…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Thu, 10 Dec 2026 01:36:41 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/" target="_blank" rel="noopener noreferrer">GitHub availability report: November 2026</a></h3>
+              <p class="card-summary">We continue to share monthly updates on the work behind GitHub&#x27;s availability and reliability. The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-Novemb…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="creative coding from algoraves to quantum computing github blog in this era of ai, people are creating more than ever, which is awesome. the catch is that so much of it starts to feel the same, with the same patterns and &amp;quot;ai tells&amp;quot; we can all spot from a mile away. that is why i felt refreshed when i recently entered a space that oozed authe…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Wed, 09 Dec 2026 18:29:37 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/" target="_blank" rel="noopener noreferrer">Creative coding from algoraves to quantum computing</a></h3>
+              <p class="card-summary">In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and &quot;AI tells&quot; we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authe…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="12 years of the github security bug bounty program github blog every year, we celebrate the github security bug bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. this year marks 12 years of the github security bug bounty program , and it was one of our most eventful yet. th…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">GitHub Blog<span class="meta-dot">·</span><span>Wed, 09 Dec 2026 17:01:50 +0000</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/" target="_blank" rel="noopener noreferrer">12 years of the GitHub Security Bug Bounty program</a></h3>
+              <p class="card-summary">Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks 12 years of the GitHub Security Bug Bounty program , and it was one of our most eventful yet. Th…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="社区速递 171｜iphone duo、宜家星星灯与派友们的年度使用数据 少数派 sspai 除了首页时间流和侧栏的精选展位，少数派matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 17:03:00 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/121233" target="_blank" rel="noopener noreferrer">社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据</a></h3>
+              <p class="card-summary">除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="app+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔 少数派 sspai 在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 14:31:23 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/120416" target="_blank" rel="noopener noreferrer">App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔</a></h3>
+              <p class="card-summary">在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="回顾 2026 这一年，我的远程工作、开源与商业化 少数派 sspai 我时常在想，ai 时代，到底是人决定了上限，还是 ai 决定了上限？ 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 11:04:09 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/121051" target="_blank" rel="noopener noreferrer">回顾 2026 这一年，我的远程工作、开源与商业化</a></h3>
+              <p class="card-summary">我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="派早报：openai 推出 voyager 计划与 gpt-ada 等 少数派 sspai 少数派的近期动态给apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Tue, 22 Dec 2026 08:17:49 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/121210" target="_blank" rel="noopener noreferrer">派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等</a></h3>
+              <p class="card-summary">少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="派评 | 近期值得关注的 app 少数派 sspai &amp;gt;下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰&amp;gt;实用、好用的正版软件，少数派为你呈现🚀 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 17:29:33 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/121178" target="_blank" rel="noopener noreferrer">派评 | 近期值得关注的 App</a></h3>
+              <p class="card-summary">&gt;下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰&gt;实用、好用的正版软件，少数派为你呈现🚀 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家 少数派 sspai matrix首页推荐matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 14:57:33 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/120733" target="_blank" rel="noopener noreferrer">尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家</a></h3>
+              <p class="card-summary">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="一起盘算盘算，2026 到底哪家盘划算？ 少数派 sspai 今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 11:30:00 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/121117" target="_blank" rel="noopener noreferrer">一起盘算盘算，2026 到底哪家盘划算？</a></h3>
+              <p class="card-summary">今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="派早报：anthropic 宣布扩大 claude 安全限制 少数派 sspai anthropic 宣布扩大 claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 openai 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Mon, 21 Dec 2026 07:11:40 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/121121" target="_blank" rel="noopener noreferrer">派早报：Anthropic 宣布扩大 Claude 安全限制</a></h3>
+              <p class="card-summary">Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点 少数派 sspai 过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Sat, 19 Dec 2026 21:00:00 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/post/121048" target="_blank" rel="noopener noreferrer">从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点</a></h3>
+              <p class="card-summary">过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="装了啥：少数派编辑部的年度应用 少数派 sspai 按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">少数派 sspai<span class="meta-dot">·</span><span>Sat, 19 Dec 2026 15:59:23 +0800</span></span>
+              </div>
+              <h3 class="card-title"><a href="https://sspai.com/prime/story/zhuanglesha-261219" target="_blank" rel="noopener noreferrer">装了啥：少数派编辑部的年度应用</a></h3>
+              <p class="card-summary">按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="科技爱好者周刊（第 424 期）：awesome 仓库不再 awesome 阮一峰的网络日志 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） awesome 仓库不再 awesome 大家知道，github 上面有一类特殊仓库，叫做&amp;quot;awesome xxx&amp;quot;，比如 awesome java、awesome python、awesome ru…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">阮一峰的网络日志<span class="meta-dot">·</span><span>2026-12-18T00:12:18Z</span></span>
+              </div>
+              <h3 class="card-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html" target="_blank" rel="noopener noreferrer">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</a></h3>
+              <p class="card-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Ru…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="科技爱好者周刊（第 423 期）：密码学发生了什么事 阮一峰的网络日志 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，ai 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">阮一峰的网络日志<span class="meta-dot">·</span><span>2026-12-10T23:55:00Z</span></span>
+              </div>
+              <h3 class="card-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html" target="_blank" rel="noopener noreferrer">科技爱好者周刊（第 423 期）：密码学发生了什么事</a></h3>
+              <p class="card-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的…</p>
+            </article>
+            
+            <article class="card" data-cat="oss_ideas" data-search="科技爱好者周刊（第 422 期）：anthropic 员工如何看待 ai 阮一峰的网络日志 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） anthropic 员工怎么看待 ai 这两天，美国互联网圈子正在热议一段 anthropic 员工 tao lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 youtube ，长达一个小时。我让 ai 整理出了全部 访谈文本 ，翻译成中文，方便查看。 网上很少 tao lin 的…">
+              <div class="card-top">
+                <span class="cat-pill" style="--accent: #059669">🧰 开源 / AI 玩法</span>
+                <span class="source-name">阮一峰的网络日志<span class="meta-dot">·</span><span>2026-12-04T00:08:05Z</span></span>
+              </div>
+              <h3 class="card-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html" target="_blank" rel="noopener noreferrer">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a></h3>
+              <p class="card-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 YouTube ，长达一个小时。我让 AI 整理出了全部 访谈文本 ，翻译成中文，方便查看。 网上很少 Tao Lin 的…</p>
+            </article>
+            
+    </main>
+
+    
+
+    <footer>
+      由本地小助理 Daily Web &amp; X Scout 生成 · 所有数据仅保存在你的电脑里
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#cardsGrid .card');
+    const searchBox = document.getElementById('searchBox');
+    let currentCat = 'all';
+
+    function applyFilter() {
+      const q = (searchBox.value || '').trim().toLowerCase();
+      cards.forEach(card => {
+        const matchCat = currentCat === 'all' || card.dataset.cat === currentCat;
+        const matchQ = !q || (card.dataset.search || '').includes(q);
+        card.classList.toggle('hidden', !(matchCat && matchQ));
+      });
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCat = btn.dataset.cat;
+        applyFilter();
+      });
+    });
+    searchBox.addEventListener('input', applyFilter);
+  </script>
+</body>
+</html>
