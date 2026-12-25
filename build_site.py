@@ -43,11 +43,18 @@ def extract_date(filename: str) -> str:
 
 def inject_back_bar(page_html: str) -> str:
     bar = """
-    <div style="position:sticky;top:0;z-index:99;background:rgba(15,17,23,0.92);backdrop-filter:blur(8px);padding:10px 16px;border-bottom:1px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:space-between;">
-      <a href="./index.html" style="color:#a5b4fc;text-decoration:none;font-weight:600;font-size:14px;">← 返回全部早报</a>
-      <span style="color:#9ca3af;font-size:12px;">每日情报早报</span>
+    <div style="position:sticky;top:0;z-index:99;background:rgba(15,17,23,0.92);backdrop-filter:blur(8px);padding:10px 16px;border-bottom:1px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+      <a href="./index.html" onclick="this.href='./index.html?t='+Date.now()" style="color:#a5b4fc;text-decoration:none;font-weight:600;font-size:14px;">← 返回全部早报</a>
+      <button type="button" onclick="location.replace(location.pathname+'?t='+Date.now())" style="background:rgba(129,140,248,0.18);color:#e0e7ff;border:1px solid rgba(129,140,248,0.45);border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600;cursor:pointer;">🔄 刷新</button>
     </div>
     """
+    cache_meta = (
+        '  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />\n'
+        '  <meta http-equiv="Pragma" content="no-cache" />\n'
+        '  <meta http-equiv="Expires" content="0" />\n'
+    )
+    if "<head>" in page_html and "Cache-Control" not in page_html:
+        page_html = page_html.replace("<head>", "<head>\n" + cache_meta, 1)
     if "<body>" in page_html:
         return page_html.replace("<body>", "<body>\n" + bar, 1)
     return bar + page_html
@@ -91,6 +98,9 @@ def build_index_html(entries: list[dict[str, str]]) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="每日早报" />
   <meta name="theme-color" content="#0f1117" />
@@ -128,9 +138,27 @@ def build_index_html(entries: list[dict[str, str]]) -> str:
       margin: 0 auto;
       padding: 28px 18px 56px;
     }}
-    header {{ margin-bottom: 22px; }}
+    header {{
+      margin-bottom: 22px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }}
     h1 {{ margin: 0; font-size: 26px; letter-spacing: -0.02em; }}
     .sub {{ margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }}
+    .refresh-btn {{
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }}
+    .refresh-btn:active {{ transform: scale(0.96); }}
     .hero {{
       display: block;
       text-decoration: none;
@@ -197,8 +225,11 @@ def build_index_html(entries: list[dict[str, str]]) -> str:
 <body>
   <div class="wrap">
     <header>
-      <h1>📰 每日情报早报</h1>
-      <p class="sub">AI / 科技 · 财经 / 币圈 · 社会热点 · 开源玩法</p>
+      <div>
+        <h1>📰 每日情报早报</h1>
+        <p class="sub">AI / 科技 · 财经 / 币圈 · 社会热点 · 开源玩法</p>
+      </div>
+      <button type="button" class="refresh-btn" onclick="location.replace(location.pathname+'?t='+Date.now())">🔄 刷新</button>
     </header>
 
     {latest_card}
@@ -214,6 +245,20 @@ def build_index_html(entries: list[dict[str, str]]) -> str:
 
     <footer>最后更新：{now_str} · 由 Daily Web &amp; X Scout 自动生成</footer>
   </div>
+  <script>
+    // 主屏幕 App 模式下，自动把点开的链接加上时间戳参数，绕过浏览器旧缓存
+    document.querySelectorAll('a[href^="./daily_"]').forEach(a => {{
+      const base = a.getAttribute('href').split('?')[0];
+      a.setAttribute('href', base + '?t=' + Date.now());
+    }});
+    // 从后台切回 App 时，如果距离上次打开超过 10 分钟，自动强刷一次
+    const loadedAt = Date.now();
+    document.addEventListener('visibilitychange', () => {{
+      if (document.visibilityState === 'visible' && Date.now() - loadedAt > 600000) {{
+        location.replace(location.pathname + '?t=' + Date.now());
+      }}
+    }});
+  </script>
 </body>
 </html>
 """

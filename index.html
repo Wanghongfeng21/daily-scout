@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="每日早报" />
   <meta name="theme-color" content="#0f1117" />
@@ -40,9 +43,27 @@
       margin: 0 auto;
       padding: 28px 18px 56px;
     }
-    header { margin-bottom: 22px; }
+    header {
+      margin-bottom: 22px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
     h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
     .sub { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
+    .refresh-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .refresh-btn:active { transform: scale(0.96); }
     .hero {
       display: block;
       text-decoration: none;
@@ -109,8 +130,11 @@
 <body>
   <div class="wrap">
     <header>
-      <h1>📰 每日情报早报</h1>
-      <p class="sub">AI / 科技 · 财经 / 币圈 · 社会热点 · 开源玩法</p>
+      <div>
+        <h1>📰 每日情报早报</h1>
+        <p class="sub">AI / 科技 · 财经 / 币圈 · 社会热点 · 开源玩法</p>
+      </div>
+      <button type="button" class="refresh-btn" onclick="location.replace(location.pathname+'?t='+Date.now())">🔄 刷新</button>
     </header>
 
     
@@ -149,7 +173,21 @@
       <strong>📱 放手机桌面小技巧：</strong>在手机浏览器打开此页面，点击菜单里的「<strong>添加到主屏幕</strong>」，以后就像 App 一样一点即开。
     </div>
 
-    <footer>最后更新：2026-12-25 11:02 · 由 Daily Web &amp; X Scout 自动生成</footer>
+    <footer>最后更新：2026-12-25 11:05 · 由 Daily Web &amp; X Scout 自动生成</footer>
   </div>
+  <script>
+    // 主屏幕 App 模式下，自动把点开的链接加上时间戳参数，绕过浏览器旧缓存
+    document.querySelectorAll('a[href^="./daily_"]').forEach(a => {
+      const base = a.getAttribute('href').split('?')[0];
+      a.setAttribute('href', base + '?t=' + Date.now());
+    });
+    // 从后台切回 App 时，如果距离上次打开超过 10 分钟，自动强刷一次
+    const loadedAt = Date.now();
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && Date.now() - loadedAt > 600000) {
+        location.replace(location.pathname + '?t=' + Date.now());
+      }
+    });
+  </script>
 </body>
 </html>
