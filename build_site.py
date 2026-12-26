@@ -275,6 +275,7 @@ def main() -> int:
         "README.md",
         ".gitignore",
         "scout.py",
+        "summarize.py",
         "build_report.py",
         "build_site.py",
         "sources.json",
