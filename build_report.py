@@ -40,8 +40,8 @@ def render_highlights_html(summary_data: dict[str, Any] | None) -> str:
     if not summary_data or not summary_data.get("highlights"):
         return """
         <section class="callout">
-          <div class="callout-title">⚡ 自动更新版早报已就绪</div>
-          <p>今天的最新动态已自动从关注源抓取完成，直接用下方按钮按栏目筛选或搜索关键词就能速览。如需顶部「AI 中文精选卡片」，在 <strong>Antigravity</strong> 里说一句 <code>帮我出今天的日报精选</code> 即可补充（零成本，无需 API Key）。</p>
+          <div class="callout-title">⚡ 自动更新版早报已就绪（当前为原文模式）</div>
+          <p>今天的最新动态已自动抓好。想每天早上自动变成<strong>全中文总结</strong>？只要把免费的 <strong>Gemini API Key</strong>（或 DeepSeek Key）填进 GitHub 仓库 Secrets（名称 <code>SCOUT_LLM_API_KEY</code>），云端就会每天自动翻译并精选中文卡片。</p>
         </section>
         """
     cards = []
@@ -79,6 +79,7 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
     errors = payload.get("errors", [])
 
     cat_map = {c["id"]: c for c in categories}
+    items_zh = (summary_data or {}).get("items_zh", {}) or {}
 
     # 筛选按钮
     filter_btns = [f'<button class="filter-btn active" data-cat="all">全部 ({len(items)})</button>']
@@ -89,21 +90,32 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
         cid = html.escape(c["id"])
         filter_btns.append(f'<button class="filter-btn" data-cat="{cid}">{emoji} {name} ({cnt})</button>')
 
-    # 资讯卡片
+    # 资讯卡片（优先展示中文翻译与总结，原文放小字备查）
     item_cards = []
     for it in items:
         c = cat_map.get(it["category"], {"name": it["category"], "emoji": "📰", "color": "#64748b"})
         cid = html.escape(it["category"])
         cname = html.escape(f"{c.get('emoji', '')} {c['name']}".strip())
         color = html.escape(c.get("color", "#4f46e5"))
-        title = html.escape(it.get("title", ""))
+        raw_title = it.get("title", "")
+        raw_summary = it.get("summary", "")
+        zh = items_zh.get(it.get("id", "")) or {}
+        zh_title = (zh.get("title") or "").strip()
+        zh_summary = (zh.get("summary") or "").strip()
+
+        display_title = html.escape(zh_title or raw_title)
+        display_summary = html.escape(zh_summary or raw_summary)
+        orig_html = (
+            f'<div class="orig-title">原文：{html.escape(raw_title)}</div>'
+            if zh_title and zh_title != raw_title
+            else ""
+        )
         url = html.escape(it.get("url", "#"))
         source = html.escape(it.get("source", ""))
-        summary = html.escape(it.get("summary", ""))
         published = html.escape(it.get("published", ""))
         pub_html = f'<span class="meta-dot">·</span><span>{published}</span>' if published else ""
-        sum_html = f'<p class="card-summary">{summary}</p>' if summary else ""
-        search_blob = html.escape((title + " " + source + " " + summary).lower())
+        sum_html = f'<p class="card-summary">{display_summary}</p>' if display_summary else ""
+        search_blob = html.escape((zh_title + " " + zh_summary + " " + raw_title + " " + source + " " + raw_summary).lower())
 
         item_cards.append(
             f"""
@@ -112,8 +124,9 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
                 <span class="cat-pill" style="--accent: {color}">{cname}</span>
                 <span class="source-name">{source}{pub_html}</span>
               </div>
-              <h3 class="card-title"><a href="{url}" target="_blank" rel="noopener noreferrer">{title}</a></h3>
+              <h3 class="card-title"><a href="{url}" target="_blank" rel="noopener noreferrer">{display_title}</a></h3>
               {sum_html}
+              {orig_html}
             </article>
             """
         )
@@ -337,9 +350,18 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
       font-size: 13.5px;
       color: var(--muted);
       display: -webkit-box;
-      -webkit-line-clamp: 3;
+      -webkit-line-clamp: 4;
       -webkit-box-orient: vertical;
       overflow: hidden;
+    }}
+    .orig-title {{
+      font-size: 11.5px;
+      color: var(--muted);
+      opacity: 0.72;
+      line-height: 1.35;
+      margin-top: auto;
+      padding-top: 4px;
+      border-top: 1px dashed var(--border);
     }}
     .err-box {{
       margin-top: 28px;

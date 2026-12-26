@@ -24,9 +24,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Fetch latest news and build report
+      - name: Fetch news, summarize in Chinese, and build site
+        env:
+          SCOUT_LLM_API_KEY: ${{ secrets.SCOUT_LLM_API_KEY }}
+          SCOUT_LLM_BASE_URL: ${{ secrets.SCOUT_LLM_BASE_URL }}
+          SCOUT_LLM_MODEL: ${{ secrets.SCOUT_LLM_MODEL }}
         run: |
           python scout.py
+          python summarize.py
           python build_report.py
           python build_site.py
 
