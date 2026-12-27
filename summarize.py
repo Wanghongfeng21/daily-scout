@@ -144,10 +144,10 @@ def main() -> int:
         "请严格输出合法 JSON，不要输出多余文字。"
     )
     hl_user = (
-        f"以下是 {date_str} 抓到的全部新闻（共 {len(items)} 条）。请挑出最值得关注的 10 件大事，覆盖 AI/科技、财经/币圈、社会热点、开源/AI 玩法四个方向。\n"
+        f"以下是 {date_str} 抓到的全部新闻（共 {len(items)} 条）。请挑出最值得关注的 10 件大事，覆盖 X 热点、AI/科技、财经/币圈、社会热点、开源/AI 玩法五个方向。\n"
         "返回 JSON 格式：\n"
-        '{"intro": "用2句大白话概括今天全球大事焦点", "highlights": [{"category_label": "🤖 AI / 科技", "title": "精炼吸睛中文标题", "summary": "2句大白话讲清发生了什么+为什么值得关注", "url": "必须原样复制对应原文URL"}]}\n\n'
-        + "\n".join(digest_lines[:120])
+        '{"intro": "用2句大白话概括今天全球大事焦点", "highlights": [{"category_label": "𝕏 X 热点", "title": "精炼吸睛中文标题", "summary": "2句大白话讲清发生了什么+为什么值得关注", "url": "必须原样复制对应原文URL"}]}\n\n'
+        + "\n".join(digest_lines[:150])
     )
     hl_result = call_chat_json(base_url, model, api_key, hl_sys, hl_user)
 

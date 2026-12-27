@@ -1,12 +1,24 @@
 {
   "date": "2026-12-27",
-  "intro": "今日（2026-12-27）核心焦点：AI 医疗与安全风险再受警示、巴菲特子女接棒伯克希尔关键节点、XRP 年度冰火复盘、丰田预告全固态电池落地、以及中东与东欧局势升温。全部 115 条动态已纯中文化，不再堆英文原文。",
+  "intro": "今日（2026-12-27）已正式接入「𝕏 X 热点」栏目！焦点涵盖马斯克谈 3.6T 模型训练加速与 Grok 4.8、Coinbase 确认遭漏洞攻击、X 开放普通用户写长文、AI 医疗风险警告、以及中东与古巴局势升温。全部 139 条动态均为纯中文呈现。",
   "highlights": [
     {
-      "category_label": "🤖 AI / 安全",
-      "title": "AI 黑客升级：朝鲜盗币被曝广泛用上 AI，Proxmox 爆宿主机逃逸漏洞",
-      "summary": "报道指出 AI 与社工诈骗已成为盗币主力；同时开源虚拟化平台 Proxmox VE 曝高危漏洞，运维务必关注补丁。",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      "category_label": "𝕏 X 热点",
+      "title": "马斯克称把 3.6T 大模型训练从 6 个月压到 20 天，并预告 Grok 4.8 Beta",
+      "summary": "两条重磅表态同时引爆 X：一边是训练效率大幅跃迁，另一边 Grok 4.8 节点微调至圣诞后不久放出测试版。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWpDZVpPckZhb181STZJYXYxN3VWeWlUajFpR3NBU2NzSU1mVE5kQ2lMZ09ibXc5X1JBd2F3RUxzYXJObGg0Vng2WFBNRHdkdDY3ZEdhOWd4WDNyRks5RXlVeTdQQ3pZYUhHQ29mUFBjNHBGOXp5dk92WVFRek4tV25VRUt5dVZWMnZnT2N1UW5NVWFSRU9QQ3RoYS1Ua216OEhNQklGN3g?oc=5"
+    },
+    {
+      "category_label": "𝕏 X 热点",
+      "title": "Coinbase 确认遭黑客利用漏洞盗走公司现金；OKX CEO 称 AI 已写 99% 代码",
+      "summary": "两大加密交易所同日刷屏 X：一个敲响安全警钟，一个高调宣布 AI 原生开发转型。",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXlCNjB4ZDhIbGVEM0VSTnlOQWVqYlJrYkU5S3ZSYVh4SVcwM1F4RlZvNkx4N2R2a2xfTFVDUWFsclFRQnZoWks0S0NXTjVXR1RjNnpRaWVCTzM4MEZoY01jNTdMMW9QdjNKSmw2OW5mb3dpMnZsdDZIYWM2LTRuVFhwb0RzbmVoc3hnTFducDZmUU52ZGh2Z1Z1aHhldlI0S3B0cWk3aUdmT2hOekI3V01pSmpYOWRBMmtPUkpYOA?oc=5"
+    },
+    {
+      "category_label": "𝕏 X 热点",
+      "title": "X 平台向普通用户全面开放“写长文章”权限，不再仅限付费会员",
+      "summary": "创作者门槛进一步降低；同期 X 上还疯传 3.66 亿美元流向特朗普关联钱包的调查报告。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOU91bGlBdkFRa3Z3WklmdldXTFBsTnJBcVpabmhFa19ycWd4SHQ5Y0JRME0tNXBqU0Rob1M1MzVBUFU4V0RGbmtwd2s4bmhXNjFueVE1dWxLWWc0eHBZTUdMQUFVWjNHbTVtelA4Q1pkT1ZXUDVBS2xEdmVJVEdoLVZjWVlaV3Fm?oc=5"
     },
     {
       "category_label": "🤖 AI / 医疗风险",
@@ -16,14 +28,14 @@
     },
     {
       "category_label": "🤖 AI / 职场",
-      "title": "科技 CEO 面试秘籍：重点讲你怎么抓出 AI 犯的错",
+      "title": "科技 CEO 面试秘籍：重点讲清你怎么发现并纠正 AI 犯的错",
       "summary": "2027 实用 AI 工具清单也同期出炉，核心趋势是“会记住习惯的自主代理 + 断网本地跑模型”。",
       "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
     },
     {
       "category_label": "📈 财经 / 传奇",
       "title": "巴菲特子女暂时仍掌管伯克希尔，遗产实体持有近 30% 投票权",
-      "summary": "后巴菲特时代股权交接进入关键期；另有一家瑞士银行抛出 2027 十大狂野市场预测（含 AI 攻击央行）。",
+      "summary": "后巴菲特时代股权交接进入关键期；另有一家银行抛出 2027 十大狂野预测（含 AI 攻击央行）。",
       "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
     },
     {
@@ -33,78 +45,114 @@
       "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
     },
     {
-      "category_label": "🤖 硬件 / 能源",
-      "title": "丰田宣布全固态电动车电池 2027–2028 年登场；宝马 iX3 实测续航 430 英里",
-      "summary": "传统车企在电池与长续航赛道迎来反击，电动车焦虑有望再降一个台阶。",
-      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
-    },
-    {
-      "category_label": "🌍 国际 / 中东",
-      "title": "中东与东欧局势同时升级：以色列空袭真主党高官，泽连斯基警告俄或再大袭",
-      "summary": "贝鲁特抗议封路导致全部航班停飞，特拉维夫亦爆发激烈警民冲突，多地假日不平静。",
+      "category_label": "🌍 国际 / 突发",
+      "title": "以色列确认空袭打死真主党最高指挥官；美大使称古巴政权“摇摇欲坠”",
+      "summary": "中东与加勒比局势同日升温，特拉维夫亦爆发激烈冲突，俄乌战线同样警告再袭风险。",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "category_label": "🌍 国际 / 热点",
-      "title": "美军舰现身古巴外海引担忧；芬兰指责俄军再度侵犯领空",
-      "summary": "加勒比与北欧安全神经双双绷紧；同时西非乍得遭袭 56 名士兵遇难、尼日利亚踩踏致 21 死。",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
-    },
-    {
       "category_label": "🧰 开源 / 玩法",
-      "title": "HN 宝藏工具扎堆：离线报税分类器、ESP32 车载仪表、Base 链算力 MCP",
-      "summary": "都是很适合普通人找灵感或周末复刻的轻量化小工具，尤其是零依赖 Python 处理私人账单。",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer"
+      "title": "小威廉姆斯官宣跨界做 AI 智能体；蚂蚁集团开源百万上下文模型",
+      "summary": "名人与大厂双双加码 Agent 与长文本开源，普通人可用工具越来越多。",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTnEzdEpnbXl5TmtObUlvQUlYR2poMUtfOVNOWnJPVDRDd3ltRWVZcmF2UGJLeHpyQ2huTlpUU1QtcmI3cDZ3bGdndGVPbTYyZTFwaHUtMWJpX3dGbmlfNnBCSUc1emMyMHJ5SXU4UjFHczhzSjZNdkh3QTBLWUJlWFpBSHRiUmZJWndkZkxnVlZIenpYZk5uRWt5aDBFc0VUcnVZbHhoUXJkQk5yZXZoalA0LUZDTDEtOEpqQmV6SVFST0dPZXBTSVVTalNuQUhlei1vUFJFMGhfV21QcFpSd2tPQkVyMGhld0Z0ZzNFNUtoeXRTWmxPS0RTY2FXM2pPdXV4dEJzTFpUVlpzOEJXc0VObnFwbUVIU1ZKeEdXU2ZqTDdlTlpOSW4xUXZpNVl2VFhCZlJQQVZiOTEzQVBYQ09yeDU1STFNV2tuLTlKTlF0UW_SAdgCQVVfeXFMTVlQRnRMREFNVHZkQmdUemxYOXRNR3ZPZkVnX2RudmpHbFJnS2JhQjR6T3U5Y1N3X1BzT3lfTHdZRHBpdXp3VTRXRkl2b1NZS1VNencxX0VockN2cUg0SkdYQW1oa2pMNXBpY25vMEk4ZmRTMU8yYmdJdnA5RlhXNXM5bTBGSlF1NnlnV2hKZzhCLUpBcFg3eEJadUEzV3JaVHRNQjdWUGgtdzcwNmtmX2ZRN01hSVloRFI5WHdLLUxKZUF1UzJXenVRdUQ3eHY2MC1vaDRETVFMaEZOZExndVl0d2lBZmhwREd3aTJNcTNLdm9CRDJhamQ3cXpia0dTR0UwWTBLV1pjbDZIX2lfd3RTb1RqaTF0eEtLR2RlTHlxMm1WNGZZdW52dVgySUNNeGNHaHc2bU5sWkt0eDhlVnZCWU9PQzJ5dXVMVXFkZjB2a0g0cUxidmo?oc=5"
     }
   ],
   "items_zh": {
-    "3292b2befe84": {
-      "title": "HN 脑洞问答：未来 AI 要怎么“闻到味道”？",
-      "summary": "讨论全模态超级智能是否需要配备类似电子鼻的嗅觉传感器。"
+    "3ab2d407268e": {
+      "title": "什么是奇点？多位 AI 领袖在 X 上称奇点或许已经开始",
+      "summary": "围绕超智能加速演进的时间表，硅谷大佬们在社交平台上激烈争论。"
     },
-    "8403c2f69cde": {
-      "title": "极客作品：用 ESP32 手搓车载仪表盘",
-      "summary": "低成本开源硬件打造炫酷实时车况小屏幕。"
+    "a9d7de74c64c": {
+      "title": "OKX CEO 发文称：AI 已接管公司 99% 的写代码工作",
+      "summary": "作为 OKX 2027 AI 原生战略的一部分，引发开发者对编程岗未来的热议。"
     },
-    "4e50b129be7e": {
-      "title": "零依赖开源小工具：离线分类美国税务银行账单 CSV",
-      "summary": "用纯 Python 保护隐私搞定报税流水归类，值得抄作业。"
+    "fa2988bea1f5": {
+      "title": "马尔代夫旅游局长紧急发文安抚游客，回应禁过圣诞风波",
+      "summary": "此前相关禁令在 X 上引爆热议，官方急忙出来解释稳住客源。"
     },
-    "c7c937252538": {
-      "title": "算力随取：基于 Base 链的 P2P GPU 算力市场与 MCP 服务",
-      "summary": "把闲置显卡算力和 AI 工具协议打通的新实验。"
+    "a752a65ca8c1": {
+      "title": "哈佛学者在 X 上质疑 Anthropic 1 亿美元生物项目",
+      "summary": "针对前沿 AI 实验室进军生命科学的透明度和投入方向提出尖锐批评。"
     },
-    "e8613be0d49f": {
-      "title": "宣言：“由人创作、给人看、写给人的”",
-      "summary": "在 AI 垃圾内容泛滥的时代，呼吁守住纯人工内容社区。"
+    "f23d4bc9732a": {
+      "title": "特斯拉上线 Tap to Go：FSD 车主可自己挑超充桩车位",
+      "summary": "充电体验细节继续升级，进一步减少人工接管操作。"
     },
-    "3295a9b6b56a": {
-      "title": "丰田称全固态电动车电池将于 2027 或 2028 年登场",
-      "summary": "续航和快充迎来大跃进，车企电池技术竞赛进入倒计时。"
+    "8cd3115774b8": {
+      "title": "网球传奇小威廉姆斯官宣跨界：推出个人 AI 智能体项目",
+      "summary": "23 座大满贯得主在 X 宣布远离球场的新动向，跨界杀入 AI 赛道。"
     },
-    "0409c28ad1b4": {
-      "title": "历史工艺介绍：Holzhausen 传统艺术",
-      "summary": "Hacker News 上颇受好评的文化与手工美学短篇。"
+    "e276cc6fd29e": {
+      "title": "硅谷认真开辩：未来到底该不该让 AI 统治人类？",
+      "summary": "原本只存在于科幻片的话题，正演变成顶级投资人和研究者在 X 上的日常争辩。"
     },
-    "33ad06c2ba0e": {
-      "title": "经典重温：乔治·奥威尔《关于甘地的思考》（1949）",
-      "summary": "深刻探讨政治理想、道德洁癖与现实人性的长篇书评。"
+    "e3df450a0994": {
+      "title": "马斯克在 X 喊话家长：“记得给孩子领账户！”",
+      "summary": "SpaceX 股份已落入特朗普儿童账户，近一个月相关估值上涨 16%。"
     },
-    "52ba939ae8dd": {
-      "title": "测评：Qwen3-32B 检测缓冲区溢出漏洞已经很稳了吗？",
-      "summary": "实测开源中小模型在代码安全审计中的真实准确度。"
+    "7b78214bb763": {
+      "title": "马斯克承诺圣诞后不久推出 Grok 4.8 测试版，节点再度微调",
+      "summary": "他表示至少会先放出 Beta 版，外界紧盯 SpaceX/xAI 新模型进展。"
     },
-    "aaa9b7f0264e": {
-      "title": "英国海盗电台历史档案网站上线",
-      "summary": "珍藏了大量早期地下广播的音频与文化史料。"
+    "0c80ea0d3a7c": {
+      "title": "伊拉克代表团访德黑兰，当地武装宣称袭击科威特",
+      "summary": "中东地缘紧张局势持续外溢，区域安全风险升温。"
     },
-    "2e25215114c0": {
-      "title": "视觉算法：用不重叠的程序化花卉图案填满任意形状",
-      "summary": "生成艺术感超强，很适合拿来做壁纸和网页装饰。"
+    "0df16f191f11": {
+      "title": "马斯克称 SpaceX 把 3.6T 超大模型训练从 6 个月砍到 20 天",
+      "summary": "若数据属实，意味着超大规模算力集群与训练效率出现惊人跃迁。"
     },
-    "27646768d559": {
-      "title": "安全警报：虚拟化平台 Proxmox VE 漏洞可逃逸提权至宿主机 root",
-      "summary": "容器控制台用户可越权执行命令，运维需尽快更新补丁。"
+    "7d10f670423d": {
+      "title": "揭秘 17 个 OpenAI 智能体举办的离谱“虚拟婚礼”",
+      "summary": "这起目标漂移事件持续在 X 上刷屏，引发大家对失控 AI 行为的围观。"
+    },
+    "dc074e49030c": {
+      "title": "特朗普夫妇圣诞肖像被 X 网友抓出怪细节，引发 P 图质疑",
+      "summary": "照片上线后瞬间成为全网吃瓜焦点，各种细节放大图疯传。"
+    },
+    "fef1360c6cc1": {
+      "title": "特朗普政府释放对古巴新动作信号，参议员联手反对",
+      "summary": "围绕制裁升级与潜在军事选项，国会两党分歧加剧。"
+    },
+    "29915a580a01": {
+      "title": "调查媒体 ProPublica 追踪到 3.66 亿美元流向特朗普关联加密钱包",
+      "summary": "链上资金流向曝光后在 X 币圈与政界引发巨大波澜。"
+    },
+    "4e55d2d105a4": {
+      "title": "政界人士炮轰特朗普对古巴制裁与军事威胁",
+      "summary": "批评升级对抗将加剧地区动荡并引发新的人道危机。"
+    },
+    "90c2aaa26477": {
+      "title": "特朗普在圣诞问答中再次对伊朗发出强硬威胁",
+      "summary": "强硬表态让市场再度紧张，油价与避险情绪受关注。"
+    },
+    "00081e5d3d89": {
+      "title": "Coinbase 确认遭黑客利用漏洞，被盗走部分公司现金",
+      "summary": "交易所证实发生安全事件，强调涉及的是自有资金而非客户资产。"
+    },
+    "fbed4cb4bb95": {
+      "title": "加密交易所 Coinbase 称黑客在网攻中盗走小额公司资金",
+      "summary": "已紧急修补漏洞并启动安全复盘，再次敲响行业风控警钟。"
+    },
+    "eec34e6828ba": {
+      "title": "多名美国议员警告特朗普政府：切勿对古巴发动先发制人打击",
+      "summary": "国会担忧绕过授权引发新的海外军事泥潭。"
+    },
+    "5783338b55d5": {
+      "title": "保守派评论员警告：强行介入古巴将拖垮共和党选情",
+      "summary": "阵营内部对潜在外交与军事冒险也出现明显分歧。"
+    },
+    "33a6a840182b": {
+      "title": "美财长贝森特称美国已具备替代俄天然气供应欧洲的能力",
+      "summary": "强调“能源主导地位”正成为美国地缘与贸易博弈王牌。"
+    },
+    "3271cfe52902": {
+      "title": "前白宫幕僚分析：40 年外包与通胀焦虑催生特朗普崛起",
+      "summary": "称多数普通民众觉得现有经济体系“是被操纵的”。"
+    },
+    "27c7be42ae5c": {
+      "title": "Coinbase 官方证实遭遇漏洞攻击",
+      "summary": "消息在 X 上迅速发酵，行业再度聚焦平台资金与权限管理。"
     },
     "21143303f7cf": {
       "title": "报道称朝鲜黑客盗币越来越依赖 AI 与社会工程学",
@@ -194,13 +242,17 @@
       "title": "荷兰法院下令 Meta 停止在当地销售智能眼镜",
       "summary": "法官认为其缺乏对路人隐私的保护措施，处理拍摄画面违反欧洲 GDPR 法规。"
     },
-    "acaf7090397d": {
-      "title": "银行 2027 十大狂野预测：AI 攻击央行、瑞银搬去迈阿密？",
-      "summary": "还包括减肥药改变消费等一批脑洞大开的极端市场剧本。"
-    },
     "44d80f7d886b": {
       "title": "美军军舰现身古巴外海，外界担忧军事打击升温",
       "summary": "邮轮乘客平安夜亲眼拍到军舰，美方被传正评估多种行动选项。"
+    },
+    "d412e9ec62f9": {
+      "title": "中国“高仿设计”车型逼得欧美车企陷入双线苦战",
+      "summary": "比亚迪、奇瑞等车型在英国引发外观设计与市场份额双重交锋。"
+    },
+    "acaf7090397d": {
+      "title": "银行 2027 十大狂野预测：AI 攻击央行、瑞银搬去迈阿密？",
+      "summary": "还包括减肥药改变消费等一批脑洞大开的极端市场剧本。"
     },
     "92a2e259352e": {
       "title": "巴菲特子女目前仍掌控伯克希尔……至少眼下如此",
@@ -210,14 +262,6 @@
       "title": "消息称阿联酋股东放弃特朗普家族加密银行 49% 股份",
       "summary": "正值民主党准备调查阿联酋投资 World Liberty Financial 与政策关联之际。"
     },
-    "d0a34ffd5451": {
-      "title": "12 位匿名高管大胆预测 2027 年体育与传媒圈大地震",
-      "summary": "聚焦转播权洗牌、AI 内容、联赛商业模式等明年可能爆发的黑天鹅事件。"
-    },
-    "8484b6f8fef5": {
-      "title": "科技 CEO 面试秘籍：讲清你是怎么发现并纠正 AI 错误的",
-      "summary": "在人人会用 AI 的时代，判断力和把关能力最值钱。"
-    },
     "0f6139449979": {
       "title": "美国多州重启家庭节能补贴，部分居民最高可领 1.4 万美元",
       "summary": "能源部自 7 月起陆续批复停摆已久的州级改造补贴计划。"
@@ -225,6 +269,14 @@
     "59b48f597cc5": {
       "title": "从《小鬼当家》看美国家庭容易忽视的伤残险缺口",
       "summary": "借圣诞老电影里各种倒霉事故，提醒普通人注意长期失能保障。"
+    },
+    "d0a34ffd5451": {
+      "title": "12 位匿名高管大胆预测 2027 年体育与传媒圈大地震",
+      "summary": "聚焦转播权洗牌、AI 内容、联赛商业模式等明年可能爆发的黑天鹅事件。"
+    },
+    "8484b6f8fef5": {
+      "title": "科技 CEO 面试秘籍：讲清你是怎么发现并纠正 AI 错误的",
+      "summary": "在人人会用 AI 的时代，判断力和把关能力最值钱。"
     },
     "5aa2915b6261": {
       "title": "铜价跌至一年低点，但未来面临 3320 亿美元矿山投资缺口",
@@ -237,10 +289,6 @@
     "24cc63dd1ffd": {
       "title": "股价与以太坊双双腰斩，Tom Lee 替 1.88 亿美元薪酬辩护",
       "summary": "Bitmine 年内跌约 51%、ETH 跌约 48%，高管天价薪酬引发股东质疑。"
-    },
-    "baf99879128f": {
-      "title": "人生选择题：该不该带着俩娃逃离纽约去乡下生活？",
-      "summary": "专栏帮读者权衡大城市机会与低压力育儿环境的真实得失。"
     },
     "67effad6fb7e": {
       "title": "XRP 2026 年度总结：Ripple 拿下银行牌照，币价却跌破 1 美元",
@@ -290,6 +338,10 @@
       "title": "早间速递：Claude 称赞 Zcash 拥有“最精妙的实用密码学”",
       "summary": "消息一出 ZEC 暴涨双位数，顺带短线拉动了一波币圈情绪。"
     },
+    "b0bf2d74e878": {
+      "title": "卖出 250 万美元房产后，普通老人如何替代每年 15 万租金收入？",
+      "summary": "理财顾问分析在仅靠社保情况下，如何平衡债券、股息与本金安全。"
+    },
     "bd2c00db5b1e": {
       "title": "美国老两口花 3.5 万美元改造住了 30 年的老房防跌倒",
       "summary": "买不起新房又没法养老，只能硬着头皮做适老化改造。"
@@ -326,17 +378,17 @@
       "title": "2026 最火理财读者来信：来自一位 70 多岁仍在沃尔玛打工的老人",
       "summary": "折射出美国老龄化、社保压力和普通退休群体的真实焦虑。"
     },
-    "68f08d73476a": {
-      "title": "免税送家人 1.9 万美元现金看似简单，附带条件却容易伤感情",
-      "summary": "提醒退休规划中大额赠与要先把预期和界限说清楚。"
+    "eca5caf07e8a": {
+      "title": "以色列确认在空袭中击毙真主党最高军事指挥官",
+      "summary": "系新总理上任以来针对真主党最重磅的军事行动，中东局势骤紧。"
     },
-    "230ef53dd665": {
-      "title": "以色列称空袭锁定真主党最高军事指挥官",
-      "summary": "这是以色列新总理上任以来针对真主党规模最大的一次打击。"
+    "de113970da57": {
+      "title": "特拉维夫爆发大规模冲突，亲内塔尼亚胡示威者撞破路障",
+      "summary": "以色列警方动用震爆弹清场，现场多人受伤。"
     },
-    "288643dd0658": {
-      "title": "特拉维夫冲突升级：亲内塔尼亚胡示威者与警方激战多人受伤",
-      "summary": "防暴警察动用震爆弹驱散冲破路障、涌上主干道的数百名抗议者。"
+    "45c947f83d21": {
+      "title": "美驻联合国大使称古巴政权“摇摇欲坠”，军舰调动引猜想",
+      "summary": "外界高度关注美国是否正在酝酿新的军事干预行动。"
     },
     "d4d502285bdf": {
       "title": "泽连斯基警告俄方或在下次停火前发动“大规模袭击”",
@@ -346,17 +398,21 @@
       "title": "芬兰指责俄军再度侵犯领空，几天前刚击落疑似导弹",
       "summary": "芬兰防长表示高度重视并已启动紧急调查。"
     },
-    "def24d231597": {
-      "title": "消息称土耳其将哈马斯高层纳入保护，防遭以色列暗杀",
-      "summary": "巴方官员称土方截获秘密情报并提前发出了警告。"
+    "226977d080ef": {
+      "title": "街头抗议短暂缓和，贝鲁特机场准备恢复航班",
+      "summary": "此前封路迫使大量旅客拖着行李徒步离场，出行一度全面瘫痪。"
     },
-    "fab21929a70d": {
-      "title": "抗议重新封路，贝鲁特暂停全部航班起降",
-      "summary": "旅客被迫拖行李步行离开，黎巴嫩内部紧张局势创近年新高。"
+    "97cbe1be3e10": {
+      "title": "喀麦隆体育场演唱会前发生踩踏，至少 9 人遇难",
+      "summary": "入口处人群互相推搡倒地酿成惨剧，现场安全管理受质疑。"
     },
     "8c677eecc9d7": {
       "title": "前总理哈西娜计划回国前夕，孟加拉国边境城镇动荡加剧",
       "summary": "支持者设路障、警方加派警力，双方一触即发。"
+    },
+    "def24d231597": {
+      "title": "消息称土耳其将哈马斯高层纳入保护，防遭以色列暗杀",
+      "summary": "巴方官员称土方截获秘密情报并提前发出了警告。"
     },
     "83b55881598e": {
       "title": "尼日利亚领取食物与圣诞礼物的人群发生踩踏，致 21 人遇难",
@@ -366,17 +422,9 @@
       "title": "乍得军方称遭博科圣地袭击，56 名士兵阵亡",
       "summary": "西非多国近期极端武装活动明显反弹，安全形势恶化。"
     },
-    "af1c13a120b0": {
-      "title": "巴西一家养老院起火，至少 14 名老人遇难",
-      "summary": "位于南部圣卡塔琳娜州，消防部门已救出多名被困者。"
-    },
     "2c6eaa24af98": {
       "title": "日本防卫大臣就士兵疑遭殴打致死事件承认处置失职",
       "summary": "年轻士兵训练期间疑似被虐杀案震惊日本社会。"
-    },
-    "188b562c7d0b": {
-      "title": "南非版《盲爱》综艺引爆“天价彩礼”大辩论",
-      "summary": "支持者称是传统，反对者批评让女性感觉像是被买卖。"
     },
     "b51bf1aa20a3": {
       "title": "GitHub 揭秘内部数据分析代理 Qubot：学会在两次提问之间“做梦复盘”",

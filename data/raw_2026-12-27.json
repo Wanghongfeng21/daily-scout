@@ -1,7 +1,13 @@
 {
   "date": "2026-12-27",
-  "fetched_at": "2026-12-27 11:42:57",
+  "fetched_at": "2026-12-27 17:30:12",
   "categories": [
+    {
+      "id": "x_hot",
+      "name": "X 热点",
+      "emoji": "𝕏",
+      "color": "#0ea5e9"
+    },
     {
       "id": "ai_tech",
       "name": "AI / 科技",
@@ -28,226 +34,442 @@
     }
   ],
   "stats": {
-    "sources_total": 11,
-    "sources_ok": 11,
-    "items_total": 115
+    "sources_total": 14,
+    "sources_ok": 13,
+    "items_total": 139
   },
   "items": [
     {
-      "id": "3292b2befe84",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 8 # Comments:…",
-      "published": "Sun, 27 Dec 2026 02:48:26 +0000"
+      "id": "27e4c987793d",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "蔡磊发文称不愿被当成励志符号 实干与数据才是关键 - 中华网新闻",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lTWdHM2pJXzl1MUdUTUpUT3hFekNocjUwZ0Z3Y2hXZUNUMlpMdWluU2U3al9YTVZlRDdLcVpqQlBEWmU2UkpHZ3lCVnJwOENzWEs0RUpDUlNwY0xPcVVfNUc3WmJWRGVkY0JBWHl6dEM?oc=5",
+      "summary": "蔡磊发文称不愿被当成励志符号 实干与数据才是关键 中华网新闻",
+      "published": "Sun, 27 Dec 2026 00:17:17 GMT"
     },
     {
-      "id": "8403c2f69cde",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "summary": "Article URL: https://github.com/zhengnanli/round-gauge Comments URL: https://news.ycombinator.com/item?id=51069573 Points: 15 # Comments: 2",
-      "published": "Sun, 27 Dec 2026 02:35:48 +0000"
+      "id": "790256387bd3",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "昨夜今晨重要资讯（12月26日-12月27日） - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6OEdCSUptNlNvLXF1WUFhNTk0VXVMWm1wVmYxLXpJVlN4Ymx4SUIwUEJ2WkNuYUlhd2Q5YThNakRhWVIyUExDNDVXalZ5amJFbm9xUGxaUW5lWEtTRUhycTlpZGEwWEU?oc=5",
+      "summary": "昨夜今晨重要资讯（12月26日-12月27日） TradingView",
+      "published": "Sun, 27 Dec 2026 02:10:00 GMT"
     },
     {
-      "id": "4e50b129be7e",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer Comments URL: https://news.ycombinator.com/item?id=51069516 Points: 3 # Comments: 0",
-      "published": "Sun, 27 Dec 2026 02:28:47 +0000"
+      "id": "ee8c07bb234b",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "蔡磊发文称不愿被当成励志符号：靠同情和情怀的热度一定会散，必须用实干和数据说话 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vM3g0VVFOckhtdWwxMHE2WWxpNWJyaFFVaFllSndrXzFDMG5VZVN1TkJMeE90R2pmcmhSdVQtdXlXSEpmYzlPaE41WjM?oc=5",
+      "summary": "蔡磊发文称不愿被当成励志符号：靠同情和情怀的热度一定会散，必须用实干和数据说话 凤凰网",
+      "published": "Sat, 26 Dec 2026 11:50:50 GMT"
     },
     {
-      "id": "c7c937252538",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
-      "summary": "Article URL: https://github.com/Pinchloaf/compute-on-demand-mainnet Comments URL: https://news.ycombinator.com/item?id=51069464 Points: 3 # Comments: 0",
-      "published": "Sun, 27 Dec 2026 02:19:58 +0000"
+      "id": "bdf387f3bc5f",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "蔡磊发文称不愿被当成励志符号 - www.fsonline.com.cn",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSkZRTEFxYXhiNEExQzBXY2Q2cjkzaXpXYldpa3pSSmdXTXowU3dLdWZ3TnlPeDVlN0hDV2RGRmExVHVURFV6STBPUGFURXNPUjNvc3Rfc1FIdmpCME1WdGliSlBIempHZF9TWGU4d2hUbGozeXo5RWd5Y09VM1RjUWF3Z1VjazFx?oc=5",
+      "summary": "蔡磊发文称不愿被当成励志符号 www.fsonline.com.cn",
+      "published": "Sat, 26 Dec 2026 14:55:09 GMT"
     },
     {
-      "id": "e8613be0d49f",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Is by humans, for humans and about humans – statement of purpose",
-      "url": "https://sic.pm/about/purpose/",
-      "summary": "Article URL: https://sic.pm/about/purpose/ Comments URL: https://news.ycombinator.com/item?id=51069310 Points: 19 # Comments: 1",
-      "published": "Sun, 27 Dec 2026 01:59:18 +0000"
+      "id": "53a4fc9125ff",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "X平台向一般用户开放文章撰写权限，不再仅限付费会员 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOU91bGlBdkFRa3Z3WklmdldXTFBsTnJBcVpabmhFa19ycWd4SHQ5Y0JRME0tNXBqU0Rob1M1MzVBUFU4V0RGbmtwd2s4bmhXNjFueVE1dWxLWWc0eHBZTUdMQUFVWjNHbTVtelA4Q1pkT1ZXUDVBS2xEdmVJVEdoLVZjWVlaV3Fm?oc=5",
+      "summary": "X平台向一般用户开放文章撰写权限，不再仅限付费会员 搜狐网",
+      "published": "Fri, 25 Dec 2026 06:44:44 GMT"
     },
     {
-      "id": "3295a9b6b56a",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-      "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 53 # Comments: 21",
-      "published": "Sun, 27 Dec 2026 00:26:40 +0000"
+      "id": "9b88171d0435",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "X 平台向一般用户开放文章撰写权限，不再仅限付费会员 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54SUc1bUNjNzdtQllhZDF4alVhT3lwVFFSc2NBZV9vSXJfSG12Wld0dXdnVVJaV3pXZGJZRU5qdWpkT1BpYlNxbGZUSmg1YTd6eS1aaV93?oc=5",
+      "summary": "X 平台向一般用户开放文章撰写权限，不再仅限付费会员 QQ News",
+      "published": "Fri, 25 Dec 2026 06:45:05 GMT"
     },
     {
-      "id": "0409c28ad1b4",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "The Art of the Holzhausen",
-      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 39 # Comments: 8",
-      "published": "Sat, 26 Dec 2026 23:19:56 +0000"
+      "id": "c0c6d6e75259",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "分析师：比特币长期持有者活动强度创历史新高，大量转账或与钱包安全升级有关 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aFdhbnI1X0xWUFNNUEtoOS1QYWJpdVNTVmN6UFVLZTRMcmhLdVY4ZDhtSEh1WHJLTTBiMEV0Nk5IWktkTUpjMTBtcWw3akdoRUYxT1NucFBXVHEyNHdfbV9qaTJndw?oc=5",
+      "summary": "分析师：比特币长期持有者活动强度创历史新高，大量转账或与钱包安全升级有关 TradingView",
+      "published": "Sat, 26 Dec 2026 12:25:10 GMT"
     },
     {
-      "id": "33ad06c2ba0e",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Reflections on Gandhi (1949)",
-      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-      "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 41 # Comments: 21",
-      "published": "Sat, 26 Dec 2026 21:38:21 +0000"
+      "id": "9c0975c5cd3c",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "X平台向一般用户开放文章撰写权限，不再仅限付费会员 - 凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UbUdDU2JBaFlIYXBRemZYUEUwU3puel9wZlp2T2tyYjQ4ZGVjSklpSEIyb3dnVW0xODdPdWk5VEtWaEVfc0dxUWJKNkM?oc=5",
+      "summary": "X平台向一般用户开放文章撰写权限，不再仅限付费会员 凤凰网科技",
+      "published": "Fri, 25 Dec 2026 06:46:58 GMT"
     },
     {
-      "id": "52ba939ae8dd",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 132 # Comments: 28",
-      "published": "Sat, 26 Dec 2026 21:18:28 +0000"
+      "id": "ea83fdaacebf",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "分析：比特币突破两周收窄震荡区间，若持续站上5.1万美元或重回看涨趋势 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ieHFyUk9VcEx5QUdIcVFQS2ROVl9ncU5YWEVORHFYQXlMeEwwVkhQLWlLZENQVnN0SHVvWTlibnByYk1SM0IyZnF3VF9SNm1VRTFBQVhFYkljdDFMNF8zQXVocjVtTHM?oc=5",
+      "summary": "分析：比特币突破两周收窄震荡区间，若持续站上5.1万美元或重回看涨趋势 TradingView",
+      "published": "Sat, 26 Dec 2026 14:08:46 GMT"
     },
     {
-      "id": "aaa9b7f0264e",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 139 # Comments: 41",
-      "published": "Sat, 26 Dec 2026 20:44:20 +0000"
+      "id": "57ddafbf4125",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "彭博分析师：比特币下行势头正在增强，目前价格较50周均线低约35% - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qWS1ScElFUXNsOEZLOFBfUUc2WTZkN0dlV0Y3aThNeHpaN0NURFdCU0w0dWJJMVFVX0tIY3VBaUFFdTE4bVc4VTFUNlRMY0VzRXR0LUs3RC1teGNrV3ViMlFQVkNhbHM?oc=5",
+      "summary": "彭博分析师：比特币下行势头正在增强，目前价格较50周均线低约35% TradingView",
+      "published": "Sat, 26 Dec 2026 13:43:07 GMT"
     },
     {
-      "id": "2e25215114c0",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 18 # Comments: 0",
-      "published": "Sat, 26 Dec 2026 20:01:22 +0000"
+      "id": "cf9e28332ce8",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "分析师：比特币永续合约在美国交易时段录得14.7亿美元净买入 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4ckU0V29FSTdwRlJmMFo0WE44SjNPaUh3dDF0VzFseHNSeEJfcFFFYVQ1NW1hRE9saDBLV0RDSmlMcThENXg0eHFLUDZZQi1nTVM0RWgtbmJjU2FyV1NjdHBKSm5wUQ?oc=5",
+      "summary": "分析师：比特币永续合约在美国交易时段录得14.7亿美元净买入 TradingView",
+      "published": "Sat, 26 Dec 2026 12:12:24 GMT"
     },
     {
-      "id": "27646768d559",
-      "source": "Hacker News 热门",
-      "category": "ai_tech",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 154 # Comments: 75",
-      "published": "Sat, 26 Dec 2026 17:35:31 +0000"
+      "id": "77917d477d91",
+      "source": "X 中文圈热议",
+      "category": "x_hot",
+      "title": "数据：比特币全网算力降至1 ZH/s以下，本轮回撤超14% - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQaUhiNzJnOU8zRm9iRS16NzFubmIzNzRhQjZIeThlSjVZcVAtOXFFQllsemszYjl0amJSUHVlZ3NrU3dKd0ZmT01vakEyRmRueE9kZllITXlhQ0ZDV0lDQWI1cUZMQms?oc=5",
+      "summary": "数据：比特币全网算力降至1 ZH/s以下，本轮回撤超14% TradingView",
+      "published": "Sat, 26 Dec 2026 08:22:10 GMT"
     },
     {
-      "id": "ee41bc332c39",
+      "id": "3ab2d407268e",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "What is the singularity? AI leaders say it may have already begun - New Hampshire Union Leader",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWxMM1FjSE1YNzJWckJwYkkwREpobDh3anNoS1RkaW1xRU1CdlV2bHl4NFhXeUlSZXRjSU9OQXlid1NJTFlSamlSZEstX3V4ZjhYWi1RS1BVWGpSVFhUT1hqeFdacmVUWEpPWF81MUE0cHU3djRxV1o1cDBMYkVEeUpySTdJQ0dCbDdrV2FHZ0FhdmFtSTN1aTZacmU1MU1HSlkydkNRaFd2UUUzNm1TWHJmREtVb1JOWGxvRQ?oc=5",
+      "summary": "What is the singularity? AI leaders say it may have already begun New Hampshire Union Leader",
+      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "id": "a9d7de74c64c",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "OKX AI-Native 2027: CEO Says AI Replaced 99% of Coding - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ3g3RmQ2NG8yUXR1ZHlhalU1eVc2ZzRiR2J4YTBVTGljazR1M0hwQmRMSUVfeDFlR2tLQ3loRUVjQmVWYU5aQmhyZWNSQ3RUSlpxVWlIbFNrcGU0SGdYOGYwVjA1N1hTTEota1VLbGlWdlhZSm15LTFLMUNnZG0xbXlIeXNBOUE?oc=5",
+      "summary": "OKX AI-Native 2027: CEO Says AI Replaced 99% of Coding shattered.io",
+      "published": "Sun, 27 Dec 2026 08:32:43 GMT"
+    },
+    {
+      "id": "fa2988bea1f5",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Maldives’ Tourism Boss Tries to Placate Visitors After Order Banning Christmas Celebrations - Mediaite",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNXzZxUGhDeFU5dGdNbVRuTWtrZVZPRzh3R01Fd2ljTnRvMUFzR2JncEg3Q3pNMWlYMy1JZEZRX00xaWctNVpNZF9hNGwtLWlrSlZDSG9CRU1GVGZORWV1Vy1sVGY5TUlETmhnZjMyR0xUWWRCQkJZYkR2a3dxcV90WEw4TmtQS0RsVXk2WFI2QnVpS011TWN5ZkRjUjBFdDhWQWFiUWpxRVQ1b1RtVzJwVHVFUkI5c0JtS0dpRzlMRU16endiNVE?oc=5",
+      "summary": "Maldives’ Tourism Boss Tries to Placate Visitors After Order Banning Christmas Celebrations Mediaite",
+      "published": "Sat, 26 Dec 2026 20:18:00 GMT"
+    },
+    {
+      "id": "a752a65ca8c1",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Harvard researcher questions Anthropic's $100m biology project - Geo News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUExnSlBEdTdZX0NlNHVVMVMxQk9iWmNLUzYwd0NLUmNmS1ZVUC1iUGNaZjAybXJaQnhDcGxIb1dkbW4xakU3Y0Y5OERKS1RPQkN3RVJ4c1AtY2tWdWpUUkdjY1V3REdONmI4N0VIWGRaSGl4ekdZS3Y1N21IeldmOTdKUFI1ZzJYQ18tME1oMFNscy1XQ0x3dA?oc=5",
+      "summary": "Harvard researcher questions Anthropic's $100m biology project Geo News",
+      "published": "Sat, 26 Dec 2026 17:24:00 GMT"
+    },
+    {
+      "id": "f23d4bc9732a",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Tesla's Tap to Go lets FSD drivers pick their own Supercharger stall - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWY0WEp2N1k2WVE0b3lGUnZsejd0MmZvN3VCbDBRZVR3cjVCVUhIamhMR0pGZlhNc0Y1NEtUcWpFMlV5YjRSUDNoQnhVQkZTbnNkbnBIcW5HWHRQd0JMVVN3TEFveGlvb1hleWp3SVpldi1CQXI4Um9lTEhUSi11VzVkemR5RUxITlZzNHJySnhTQQ?oc=5",
+      "summary": "Tesla's Tap to Go lets FSD drivers pick their own Supercharger stall MLQ.ai",
+      "published": "Sun, 27 Dec 2026 08:48:45 GMT"
+    },
+    {
+      "id": "8cd3115774b8",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Serena Williams announces a surprising AI agent project away from tennis, what the 23-time Grand Slam cha - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTnEzdEpnbXl5TmtObUlvQUlYR2poMUtfOVNOWnJPVDRDd3ltRWVZcmF2UGJLeHpyQ2huTlpUU1QtcmI3cDZ3bGdndGVPbTYyZTFwaHUtMWJpX3dGbmlfNnBCSUc1emMyMHJ5SXU4UjFHczhzSjZNdkh3QTBLWUJlWFpBSHRiUmZJWndkZkxnVlZIenpYZk5uRWt5aDBFc0VUcnVZbHhoUXJkQk5yZXZoalA0LUZDTDEtOEpqQmV6SVFST0dPZXBTSVVTalNuQUhlei1vUFJFMGhfV21QcFpSd2tPQkVyMGhld0Z0ZzNFNUtoeXRTWmxPS0RTY2FXM2pPdXV4dEJzTFpUVlpzOEJXc0VObnFwbUVIU1ZKeEdXU2ZqTDdlTlpOSW4xUXZpNVl2VFhCZlJQQVZiOTEzQVBYQ09yeDU1STFNV2tuLTlKTlF0UW_SAdgCQVVfeXFMTVlQRnRMREFNVHZkQmdUemxYOXRNR3ZPZkVnX2RudmpHbFJnS2JhQjR6T3U5Y1N3X1BzT3lfTHdZRHBpdXp3VTRXRkl2b1NZS1VNencxX0VockN2cUg0SkdYQW1oa2pMNXBpY25vMEk4ZmRTMU8yYmdJdnA5RlhXNXM5bTBGSlF1NnlnV2hKZzhCLUpBcFg3eEJadUEzV3JaVHRNQjdWUGgtdzcwNmtmX2ZRN01hSVloRFI5WHdLLUxKZUF1UzJXenVRdUQ3eHY2MC1vaDRETVFMaEZOZExndVl0d2lBZmhwREd3aTJNcTNLdm9CRDJhamQ3cXpia0dTR0UwWTBLV1pjbDZIX2lfd3RTb1RqaTF0eEtLR2RlTHlxMm1WNGZZdW52dVgySUNNeGNHaHc2bU5sWkt0eDhlVnZCWU9PQzJ5dXVMVXFkZjB2a0g0cUxidmo?oc=5",
+      "summary": "Serena Williams announces a surprising AI agent project away from tennis, what the 23-time Grand Slam cha The Times of India",
+      "published": "Sat, 26 Dec 2026 22:30:00 GMT"
+    },
+    {
+      "id": "e276cc6fd29e",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Silicon Valley Is Seriously Debating Whether AI Should Rule Humanity - Gadget Review",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMmhVTVc0ZDJwbjZEcnl6SlNUVXR1dXlJS3BqcnpmU0JaVTcwSDRudzR1RFdfTHc3RFVobTd3SG5VbjVJSV9OS0ZDeW40VENPd0tYYXhlZkpFaV8tT1QwQ1F1Y0Q1WlhycWR3VExQOHhPU3lRMHU5aDU1V0t0MmxsOUUteXgxQ1VUZFdmNTFPX0I2c2d5NWtsRDFiM0tOdw?oc=5",
+      "summary": "Silicon Valley Is Seriously Debating Whether AI Should Rule Humanity Gadget Review",
+      "published": "Sat, 26 Dec 2026 15:44:26 GMT"
+    },
+    {
+      "id": "e3df450a0994",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Elon Musk Told Parents ‘Be Sure to Claim Accounts for Your Kids!’ as SpaceX Shares Land in Trump Accounts. The Stock Is Up 16% in a Month - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPc0dKeWRiY1ZRQVZtT3FuTktLdFNORzFmazlOeHlhTjcyenlubEJoM1VNdTBpVEM1bGFQbVJKTGU0eFBuNEdxNEFRTW1vNGp5dm03Z1RNbXJqUk1wOFR0MUZCUXFoWmRHenlublo0b1BCdTREZTBYWDNwTzN6Y1F1ZjZxWVktWlc2eWhUZEpySXI2YVlULXk0U0dhdHdCa0lnZ0lrQkRiSjQ4S1d2cERya0J1WVZnX3JwRUxjTmtaUGc2c19TNGNwNXlIWGQ1dnZFczVsQmNQR1lDdG9ydElOWXlfeTk2ckRfOGJPbDYyaDB1ZFVrVWZNbUFiN3N2ZTRIczJPZDZDSC14VHIyNHVZNFExMW42M2RvMk9xejhNSTFqbVE5YzUtSmpSUkZoMERkR3hYZmtxQnNSWmRKb0E?oc=5",
+      "summary": "Elon Musk Told Parents ‘Be Sure to Claim Accounts for Your Kids!’ as SpaceX Shares Land in Trump Accounts. The Stock Is Up 16% in a Month The Globe and Mail",
+      "published": "Sat, 26 Dec 2026 04:34:58 GMT"
+    },
+    {
+      "id": "7b78214bb763",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Musk Promises “at Least a Beta Version” of Grok 4.8 “Shortly After Christmas.” SpaceX’s Grok Deadline Just Slipped - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGlDaGp4MGJkNFFZRmRzMXc3WGV4Rlh2OHhraUdNc1I0TlJlMi1uYWhJN3VrSE93V0ZGcDVvZHloWXJsR0kzMzB3c3F4QUpXQnN2Z3NyejVGUFVLa1daazdJNU1iZmRPRlpaWWw1emtQQVRtUHJEQkQzNmFpNEpTVDFhZVNqXzBFX2o0OXpVVWRRZnpDMXh4dkx1YXZoelJkT1J3bm1pam9aUEtGVWFwTVNmaDRrODJyT25zcG56VktmQi1lQnB2Y2V5RUJ2dWc?oc=5",
+      "summary": "Musk Promises “at Least a Beta Version” of Grok 4.8 “Shortly After Christmas.” SpaceX’s Grok Deadline Just Slipped TIKR.com",
+      "published": "Sat, 26 Dec 2026 17:43:43 GMT"
+    },
+    {
+      "id": "0c80ea0d3a7c",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Iraqi Delegation In Tehran As Militia Claims Attack On Kuwait - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVgyd2lLVnZ5VjA0dlA2WktyVlpOZF9XWlRsQXdYQVBXYUtKQXpXUktIUzY5XzRncVJmZUlXLUVuNlA0NnhkeTdsNk9kYVlRZXhiMl84Zk8xcEthWGlBVTVfb29NT1pNdXlmOHc3YnBSMzRiRjdMajhzWmdTVTlUQzU4Uk8zd9IBiAFBVV95cUxOTTd6MEhQcEVUSnp0aUFsZDRnYTlHOUhGQVh6SGZpbWFpb25BT1FEVmdWSWxfZjVhWXJrSzQ2UE1BbGJ3dXBCcGJZU1hkM0h1ZEtEeWlIc3YwSzBZekdzeWFJdmFvdmNWdHl5UU5ndVdmNUNSMTJJNGF2LWtQbTZxdjdaZ2xJbGpU?oc=5",
+      "summary": "Iraqi Delegation In Tehran As Militia Claims Attack On Kuwait Radio Free Europe/Radio Liberty",
+      "published": "Sat, 26 Dec 2026 10:29:15 GMT"
+    },
+    {
+      "id": "0df16f191f11",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Musk says SpaceX cut a 3.6T-model training run from 6 months to 20 days - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWpDZVpPckZhb181STZJYXYxN3VWeWlUajFpR3NBU2NzSU1mVE5kQ2lMZ09ibXc5X1JBd2F3RUxzYXJObGg0Vng2WFBNRHdkdDY3ZEdhOWd4WDNyRks5RXlVeTdQQ3pZYUhHQ29mUFBjNHBGOXp5dk92WVFRek4tV25VRUt5dVZWMnZnT2N1UW5NVWFSRU9QQ3RoYS1Ua216OEhNQklGN3g?oc=5",
+      "summary": "Musk says SpaceX cut a 3.6T-model training run from 6 months to 20 days Dealroom",
+      "published": "Sat, 26 Dec 2026 10:43:36 GMT"
+    },
+    {
+      "id": "7d10f670423d",
+      "source": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "title": "Inside the bizarre virtual wedding of 17 OpenAI agents - Mashable SEA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTI3amRHLVZORjlzd0FpekVqb0N5Y2RXM1FtOFllMDZiQmo1WDJrUVU1VzB3dmV0V0x4WlJRT1ZZRWVxQlJaVUd6bWVFdzFiRmlhd2xMR3hQX0RRbGRXdlZ6bzJqSGZOMHRjQi1LM3F3M08xZ1NWZ2h3Nk55Y054VVNaUWQtMUNRYWlhZkpuV0Y4VF95?oc=5",
+      "summary": "Inside the bizarre virtual wedding of 17 OpenAI agents Mashable SEA",
+      "published": "Fri, 25 Dec 2026 16:54:36 GMT"
+    },
+    {
+      "id": "dc074e49030c",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Trump And Melania's Christmas Portrait Sparks Photoshop Claims After Users Spot Odd Details - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDFfOTJhSzFDeTB2eTRhQnBpOW9nTW1TdzRUc3hrRHJWZDBhRHNzYXVELVlReEgyRHV1TkpKcURJQlRiM3dzTnREX0ZGU2NCeHVwRmN2eEtsM3B2NHRjR1ltMC1ydjRVNUN6M0JpVWFKa1lWeExJNGFnN25TdjhMNW0tcmNidnhXd3lHa1JmZDh2NDlFU1A4emcwZU5Lb1BXQS1sVzVBcm1vSDVRRWMwVWdLODZyOUNrUXN6ZnBZS1lHSkZwS0x2U3Nn0gHSAUFVX3lxTE9NU2htU3U2c0sxVVhKMnJQTnpoelV1dnlId3VBaDVSQktNZW5rOS1wRmhMU2FvWXA1Q2lyV01EeDVUeHFPZzFOekRDMXZrRDd0a0hWLVEtcDcwNGxlNjU3QUsycjU1M3pydHU5ZmIteFBuQ01mMTg0YTZIT0s0WDZ3ZUVLSjVRTUhiU19RYWJfSFM3a1dWNHQta0d0NWl3WnViVk1jSTA2VGp4OUFWZ2dHZFVkenFKMlRNdlR4THlpM0ZfVGhhQ0ZNY1laVWllSFNvdw?oc=5",
+      "summary": "Trump And Melania's Christmas Portrait Sparks Photoshop Claims After Users Spot Odd Details NDTV",
+      "published": "Sun, 27 Dec 2026 08:36:28 GMT"
+    },
+    {
+      "id": "fef1360c6cc1",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Trump administration signals moves on Cuba; senators ally against it - upi",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNV9ieEl4RlVjZ1ZCWVI2WXNxd3c4TUdya3JnOGZuSzBCVnZ6dlp3Znk2MUptNFJfT29zcHc4cHBIZzQyZWplSGZGcWczdUgwQXVKeDVKMDZvTzdXWEZETG9uT3FBOFViaDZCSHZqNVlSSml3cng3MnZleTJQMFVIVW1heUNfRDlKUWdfazJlS0M3LTI40gGaAUFVX3lxTE1VV0JZNFJwTXZHQTNfMXpvcjBCejRKZkZsblNpYlE4cUlEbC1oTUlUbW5sYjhvZFFsWk8wSzJTTVc2Um5ZTGJoVlVORmtJMnNReEN3YUNzRXdlXzhNRWFxZm9JOElQSjlXVFNMT05wSzg3Q05xTkdlLWdQZlJJSllaZnNmMy1BY1RpMEluWHQxQjJ4TzhiR2Vzc2c?oc=5",
+      "summary": "Trump administration signals moves on Cuba; senators ally against it upi",
+      "published": "Sat, 26 Dec 2026 20:36:43 GMT"
+    },
+    {
+      "id": "29915a580a01",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "ProPublica Traces $366M to Trump-Linked Crypto Wallets - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG4xLWFxVUI2NTlLdE11bFByNjVwU2RsNVllT0tkYkY3Zld0U2RObHpYUlgyc0ZYbnRJSzlpNnNmREpjbTUtQTJjT1Q0MXBsc08yeXV6dE9Gc2Nha1dVdl9SbXhkUU5aUmNJaXNpOEJwREJleDlmbmJ3ekhSelFUOGh3WE1vTzJkWGEyVU9wczE1dnVPNkE?oc=5",
+      "summary": "ProPublica Traces $366M to Trump-Linked Crypto Wallets The Defiant",
+      "published": "Sun, 27 Dec 2026 01:18:18 GMT"
+    },
+    {
+      "id": "4e55d2d105a4",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Abdul El-Sayed Blasts Trump Over Cuba Sanctions, Military Threat - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSy1EZ3JjVWZpVWRXQWxkN3hPTWcwSTdhSXdfRW00RE5UWXBEck5ZY3JrMWpDZEFXMjl1SFVpYWtJeGFYTVYwc3VoSkM4LUp1YTZmUDMtcWRSdm1TbzlBTDBNeEJhMDRwRzBHXzF6c01BTnZSR0dWQm4zV2dLRXJqQmNvdVpRTUxUSmdSSW9BNE1iVFBTc2pEcUt6RGVkdw?oc=5",
+      "summary": "Abdul El-Sayed Blasts Trump Over Cuba Sanctions, Military Threat Newsweek",
+      "published": "Sat, 26 Dec 2026 18:02:00 GMT"
+    },
+    {
+      "id": "90c2aaa26477",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Donald Trump makes another threat to Iran during Christmas Q&A - Indy100",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYkJCZGdXeGcybkk5OTRBckJYOG9GblF3clV1bHUxZ3dOc3RrVlh4cW53TXo1Vkh6OTRsNEZqd0oyMzFlVzN1VnRlYm5RbFEyVmRoUi1rUEZuUm9hTTlVMXBfUUFWWC1DbkN1a0kwUDFtcXdGRFY3MHk5WFVtTDJQV0dHYw?oc=5",
+      "summary": "Donald Trump makes another threat to Iran during Christmas Q&A Indy100",
+      "published": "Sat, 26 Dec 2026 16:58:09 GMT"
+    },
+    {
+      "id": "00081e5d3d89",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Coinbase says hackers exploited bug to steal corporate cash - The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXlCNjB4ZDhIbGVEM0VSTnlOQWVqYlJrYkU5S3ZSYVh4SVcwM1F4RlZvNkx4N2R2a2xfTFVDUWFsclFRQnZoWks0S0NXTjVXR1RjNnpRaWVCTzM4MEZoY01jNTdMMW9QdjNKSmw2OW5mb3dpMnZsdDZIYWM2LTRuVFhwb0RzbmVoc3hnTFducDZmUU52ZGh2Z1Z1aHhldlI0S3B0cWk3aUdmT2hOekI3V01pSmpYOWRBMmtPUkpYOA?oc=5",
+      "summary": "Coinbase says hackers exploited bug to steal corporate cash The Business Times",
+      "published": "Sun, 27 Dec 2026 01:59:00 GMT"
+    },
+    {
+      "id": "fbed4cb4bb95",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUxxazlzbXdmZk5GS0VYa1VoYnhlQ0N2ZEItSkU5YVlTZU8wVzBkOVVaT3Q5eXN2R1NoU2w4YWpvVlZNdENNRkxWNWVDME5wQWFtdVFUT2pVWmZrRFh1NjV4aTJJcnIxdDdVX3BIajViMEIzNmZUcTRYVXRCZC1WNmhOM0ppUHdQZ0RnaGY0UndtU0lOUk9BekJ5WW5ZaU95NGZqbjZ3QVNmLXllZTh0bDVCMWpqb1ZEU1UxOURnYjBEd1BtTnUxTkozdFV2eHVwRzVrVjVJbWVqbGw3NzZVcjRoUjE5b2ltVkJvRjdoV2prNU91bzY5RXkwbmIzVWwz0gGGAkFVX3lxTE1iYzk4UHk1UjhFcExXaEZ4WUtmcTEtdmxMZVBXUEk3a1hUSHpxTms3c2wzQTJ3VlhrMTYxVExaZXR2UjBoR1Q2NURJMWstSmo4MFhUWmJnNFdrLTYxcDdMa29QbEIzenV5RGlmSkc3Ri0wR2NQVXpkejZOY213Qm9yb0F1aGFTY1JDd1RBVV90VG1GVW1KamdMblVDTG5kS0VReTFMTXBJVnd4Rl85dXRTVjhfTjRQeTlCNHV5cXBxZjgwU0tQZDZBSGk0R0ZZOEdxTTVHVXJMLXRlLXZ3WEUxcy1DWm4zSkVUeTU0QlVGSGg4OEVSUHllRnQ4RmNRZ05sMVgyTEE?oc=5",
+      "summary": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack The Economic Times",
+      "published": "Sun, 27 Dec 2026 01:04:15 GMT"
+    },
+    {
+      "id": "eec34e6828ba",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Lawmakers warn Trump administration against preemptive strike on Cuba - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWi1WMlhxWU1KV3ZQeDVtd2FJcjZINU1Nd1NVME91TFljNktlNmlGbldIamZnU29SUFJXRWtJMHQ1OWNvbDF3QVJNMHlER0Vqb3pZMmVXQWJ2dWxtcUM3OFZEaGRHNVN5cU9nMFlqNVFvQUJ3Q05ybDZMb3Z2TjJFWm82dDhmSW1TV1d2QzE5ZnRyRnZjNTBnVVEzZWo1S3J3a0VaVzNxbkFGcWhBWkhqUGo3X2pudzA2Wkc5TE5BZjlyNVpmNWc?oc=5",
+      "summary": "Lawmakers warn Trump administration against preemptive strike on Cuba The Washington Post",
+      "published": "Sat, 26 Dec 2026 17:00:45 GMT"
+    },
+    {
+      "id": "5783338b55d5",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Jesse Kelly Warns Trump Will Screw GOP With Cuba Takeover - Mediaite",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTUR6NzIyUXdEYmNpeFc4RTl6YzVKN0k1REhUVTNJMWJUeGpxMG92MWotQ2YwSndIamk1UzgwU1F1OFZIUkxrUVowM3ZMcnhXWE1TbmJwNkNscUpGVTlmVU9vbGVxTmdpMUFtT1VOSklRV1M3TmZ4WDNjWWNrbVpOb3M1YzFHTUxUaW5leFNRVjJSNWR1VUE1REp1U0JORVZ2WDZXd0xpTFZjZjRaNXAyU2RYc2JfdlBHZHM1bnBDZmE5WV9vY0gxM0ZXRTRWZHdGUnN2UWplMA?oc=5",
+      "summary": "Jesse Kelly Warns Trump Will Screw GOP With Cuba Takeover Mediaite",
+      "published": "Sat, 26 Dec 2026 21:18:00 GMT"
+    },
+    {
+      "id": "33a6a840182b",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Scott Bessent Says Trump Put US in Position to Replace Russian LNG in Europe: 'Energy Dominance' - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMXV0dlhqc3VHT2FoQXdsdWEzUTB0YS1yZW54eDVaMXN0NnZnNXg4VkRaYXZjOHRqMXJ6YWtCUW10VFdtTmJNcWZTeDU5LTR4azRvYUoyLVEyX2xkS0dnUVp3NVRBWnpqUTVXT2xDQmt1SllDRjBIbk01Rkh0N2QweU40Sk9iWFVVZ1Y1MUhJaEMwRDZPeFExVjBWSU4wR3A5dzhxSnRHajNzUkJtMDNKWTJyUm90Z0ZXeDJGcUFJQVN0czlaRzJIWFpSZnY3Si1zTVNSMW0yeGxRTklIbkhocUg0Mkg5SjA?oc=5",
+      "summary": "Scott Bessent Says Trump Put US in Position to Replace Russian LNG in Europe: 'Energy Dominance' TradingView",
+      "published": "Sun, 27 Dec 2026 06:33:00 GMT"
+    },
+    {
+      "id": "3271cfe52902",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Scaramucci Says 40 Years of Outsourcing, Inflation and Wage Anxiety Fueled Trump's Rise: 'Most People See It as a Rigged System' - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb0QzMmRzWWxZZzVWckVVdTFUZnl3eURoR0gxcGs3elNIZDJyRXgtVFJ0eHFwNlBzOXZxaXd5czRkV1pETXZzX2lnZmdxTms3NWVBZ2EyRlFwZVRta1VPeWc1c0VKY253VHR0Ymw3QWtqMkNwZnRMclhaekw4bWxkcWhhUWlBMUJGTEZzbFdMSlhtVHEzRTNEaWpuM09qY2xrenhuNF9iUVozV3lQZHl6RERXNnpFZ1h0eTRuQTYtUTNoSm9wTUxjcTUyTTdaTjRSSHlCN2ZhMS10ZHQ2VVJNaFpNQWpUWmd6NEFVYXNUZTJuaGRtRG5raC1PR2xrOFlySlRZWHBRVGp1czR2?oc=5",
+      "summary": "Scaramucci Says 40 Years of Outsourcing, Inflation and Wage Anxiety Fueled Trump's Rise: 'Most People See It as a Rigged System' NewsBreak: Local News & Alerts",
+      "published": "Sun, 27 Dec 2026 03:08:31 GMT"
+    },
+    {
+      "id": "27c7be42ae5c",
+      "source": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "title": "Coinbase confirms exploit - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9seVFMS0FqcTBIeDR1bkhRZHF5MkhOc3pBZVYwelFXelp4bnJZdTlQanBZbmN6VzVzRWpnM19HU0NLYzJ6MGpBREFuUkxmd2k4dGtmaTRGWEFKc3dncWVqc0pxN2VWZk1LZnprN2FRM3dUNE1ONjJIWklhN2FrM0k?oc=5",
+      "summary": "Coinbase confirms exploit Yahoo Finance Singapore",
+      "published": "Fri, 25 Dec 2026 17:38:39 GMT"
+    },
+    {
+      "id": "533cb5b8a479",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "奕境 X9 首批纯电版试驾车官宣到店：覆盖全国 55 城，标配华为乾崑智驾 ADS 5",
-      "url": "https://www.ithome.com/1/048/044.htm",
-      "summary": "IT之家 12 月 27 日消息，奕境汽车官方今日宣布， 奕境 X9 首批纯电版试驾车到店 ，覆盖全国 55 城、76 家门店。 奕境 X9 纯电版已于今年 11 月底在 2026 广州车展正式上市，限时优惠价 27.98 万元起。作为参照， 此前上市的增程版售价区间为 27.98 万至 35.98 万元 。 该车标配华为乾崑智驾 ADS 5（四激光雷达方案），搭配宁德时代千伏 5C 超充电池，是搭载华为乾崑技术的首个千伏纯电车型。 据IT之家 12 月 18 日报道， 奕境 X9 累计交付已突破 10,000 台 ，号称“连续两月霸榜 30-40 万…",
-      "published": "Sun, 27 Dec 2026 03:34:50 GMT"
+      "title": "Meta 内部 AI 重组计划曝光：拟部分团队缩编 60%，因 AI 未达预期叫停二轮裁员",
+      "url": "https://www.ithome.com/1/048/204.htm",
+      "summary": "IT之家 12 月 27 日消息，据路透社 12 月 26 日调查报道，美国科技公司 Meta 内部代号 Project OT （Organization Transformation，组织转型）的 AI 原生重组计划，曾拟定两波裁员与调岗方案。最激进情景下部分团队规模最多缩减 60%；在 5 月第一轮裁员开始前几小时，Meta CEO 马克・扎克伯格叫停了原定 11 月进行的第二轮规划。 据路透社查阅的内部文件、帖子、录音及对 20 余名知情人士的采访，OT 项目于 2026 年 1 月在扎克伯格位于夏威夷的年度领导层战略会议上酝酿。项目目标是由规模…",
+      "published": "Sun, 27 Dec 2026 09:15:14 GMT"
     },
     {
-      "id": "2f1ce9f0d9ad",
+      "id": "f546ba444f5d",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "谷歌 Antigravity 开放云端部署，所有用户可直接发布应用",
-      "url": "https://www.ithome.com/1/048/042.htm",
-      "summary": "IT之家 12 月 27 日消息，谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）今日在 X 平台发文称，所有 Antigravity 用户现可直接从 Google Cloud 远程代理部署应用， 无需本地配置云工具 。 IT之家查询官方文档获悉，符合条件的谷歌 AI Pro 或 Ultra 个人账号可免绑信用卡， 最多免费部署 10 个线上应用 。用户只需在对话中描述应用，系统就会自动配置 Cloud Run、Firestore、Google 登录，并生成可分享的 HTTPS 链接。当应用规模超出 Google Cloud…",
-      "published": "Sun, 27 Dec 2026 03:32:56 GMT"
+      "title": "气温 -10℃，我国首个“压缩空气 + 锂电池”组合式储能项目通过冬季满负荷循环验证",
+      "url": "https://www.ithome.com/1/048/203.htm",
+      "summary": "IT之家 12 月 27 日消息，国家电力投资集团有限公司宣布，近日，我国首个“压缩空气 + 锂电池”组合式网侧共享储能创新示范项目在低温条件下，在甘肃省定西市通渭县顺利完成压缩机满负荷充电、气库全压力稳定运行、空气透平满负荷并网发电的完整充放电循环。 据介绍，项目创新采用“压缩空气 + 锂电池”耦合方案，将 DCS（分散控制）系统、DEH（透平控制）系统、CCS（压缩机控制）系统 集成于同一软硬件平台 ，自主开发混合储能协调控制系统，兼顾长时储能容量优势与短时快速调节能力， 可有效服务西北风光新能源消纳与电网调峰保供 ，为高比例新能源地区储能电站建设…",
+      "published": "Sun, 27 Dec 2026 09:07:24 GMT"
     },
     {
-      "id": "191934074e3d",
+      "id": "e1ec1dd545a1",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "支持裸眼 3D、能跑上 30 帧：第三方开发者将《GTA：圣安地列斯》移植至任天堂 New 3DS 系列掌机",
-      "url": "https://www.ithome.com/1/048/041.htm",
-      "summary": "IT之家 12 月 27 日消息，开发者 haritos90 现已成功将 PC 版《GTA：圣安地列斯》移植到任天堂新 3DS 平台，支持 New Nintendo 3DS、New Nintendo 3DS XL 和 New Nintendo 2DS XL 掌机， 能够在相应机器上以至高 30 FPS 运行，并提供裸眼 3D 显示模式（开启后帧率为 20 FPS） 。 据介绍，相应项目基于 Almamu 的《GTA：圣安地列斯》现代 PC 适配版本开发，针对任天堂掌机的 ARM11 处理器和 GPU 进行了适配，重新实现了图形渲染、音频、资源加载及存档…",
-      "published": "Sun, 27 Dec 2026 03:31:25 GMT"
+      "title": "消息称微软 Win11 语音输入功能明年改版，界面更圆润简洁、支持人声隔离",
+      "url": "https://www.ithome.com/1/048/202.htm",
+      "summary": "IT之家 12 月 27 日消息，Windows 爆料人士 @phantomofearth 今日凌晨在 X 平台透露，微软计划于 2027 年对 Windows 11 内置的语音输入（Voice Typing）功能进行改版，涉及界面设计、提示音以及功能设置等多个方面。 根据其分享的截图，新版语音输入采用了更加圆润、简洁的设计风格，与新版 Windows 搜索界面类似。 在收起状态下，整个语音输入面板仅显示一个麦克风图标，展开后则会显示设置和关闭按钮。 微软还为开始和停止语音输入设计了新的提示音。 该爆料人士随后补充称，微软还计划将语音输入的相关设置迁移…",
+      "published": "Sun, 27 Dec 2026 09:07:15 GMT"
     },
     {
-      "id": "5c64c2ebeaab",
+      "id": "4fa6e9b4c033",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "比亚迪“12 纵 12 横”高速主干线闪充网络成型，李云飞透露闪充总用户量超 419 万人",
-      "url": "https://www.ithome.com/1/048/040.htm",
-      "summary": "IT之家 12 月 27 日消息，昨日午间， 比亚迪第 3000 座闪充高速站正式落成 ，目前已形成覆盖 294 条高速公路的规模。同时，闪充“百城千县”计划走进县域市场。 比亚迪集团-品牌及公关处总经理李云飞今日发文，公开了比亚迪闪充建设更多数据。据介绍， 比亚迪“12 纵 12 横”高速主干线闪充网络成型 。截至 12 月 25 日，已建成 31894 个闪充枪， 覆盖 356 座城市 ，294 条高速公路。 李云飞还透露， 比亚迪闪充总用户量超过 419 万人 。 据IT之家了解，从第 1 座闪充高速站到第 3000 座，比亚迪用时 9 个月，超…",
-      "published": "Sun, 27 Dec 2026 03:19:16 GMT"
+      "title": "26 年国补 31 日结束：苹果 Apple Watch S12 手表 46mm 版 2578 元",
+      "url": "https://www.ithome.com/1/048/201.htm",
+      "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 46mm 定价 3399 元，今日国补后仅需 2578 元： 京东 Apple Watch Series 12 GPS 款 46 毫米 国补后 2578 元 领 350 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采用更大面积的光学心率传感器，可实现全天每 5 秒一次的心率测量，其心率变异性（HRV）的测量频率较上一代提升最高 24 倍。 基于新的健康感测数据，Series 12 引入了“准备状态”评分功能，通…",
+      "published": "Sun, 27 Dec 2026 09:07:07 GMT"
     },
     {
-      "id": "15ff113780e9",
+      "id": "ba8c64ff2b39",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "Blackview 推出 Wave 3 小平板：7 英寸 90Hz 屏幕、紫光展锐 T610 处理器",
-      "url": "https://www.ithome.com/1/048/039.htm",
-      "summary": "IT之家 12 月 27 日消息，Blackview 近日在海外市场推出 Wave 3 小尺寸平板电脑，该产品定位入门，采用八核处理器、7 英寸屏幕。 据介绍，这款平板配备一块 7 英寸屏幕，分辨率为 1280*720，支持 90Hz 高刷。硬件方面， 该平板搭载紫光展锐 T610 处理器 ，仅能满足轻度使用需求。 同时，该平板拥有 4GB 内存和 32GB 存储空间，支持 microSD 卡扩容，配备 1300 万像素后置摄像头以及 500 万像素前置摄像头，以及 5000mAh 电池、3.5mm 耳机孔，支持双 SIM 卡、Wi-Fi 5 和蓝牙…",
-      "published": "Sun, 27 Dec 2026 03:17:05 GMT"
+      "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
+      "url": "https://www.ithome.com/1/048/200.htm",
+      "summary": "IT之家 12 月 27 日消息，据科技媒体《连线》（WIRED）美国当地时间 12 月 26 日报道， 随着 AI 工具大幅加快软件漏洞的挖掘速度，苹果、谷歌和微软在 2026 年均迎来了史上规模最大的软件补丁周期，手机操作系统的更新策略也正被迫调整。 报道统计的 2025 年与 2026 年修复漏洞数量及更新节奏对比显示： 平台 2025 年修复漏洞数 2026 年修复漏洞数 2026 年更新节奏 苹果 iOS 356 个 798 个 27 次含安全修复更新（2025 年为 20 次） 谷歌 Android 555 个 755 个 保持月度安全补丁…",
+      "published": "Sun, 27 Dec 2026 08:58:16 GMT"
     },
     {
-      "id": "5d8594b9fa4c",
+      "id": "9154f95b23af",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 自动化渗透测试框架攻击，改用纸笔处理部分工作",
-      "url": "https://www.ithome.com/1/048/038.htm",
-      "summary": "IT之家 12 月 27 日消息，美国佛罗里达州医疗机构 Orlando Health 确认，近期发生的业务系统中断源于一起由 AI 驱动的网络攻击工具 ARTEX 发起的攻击。为保护患者、员工及内部数据安全，该机构现已主动关闭了部分 IT 系统，目前正与网络安全专家合作遏制攻击并恢复服务，整个过程可能需要数天至数周。 尽管 IT 系统出现中断，Orlando Health 表示目前仍在正常提供患者医疗服务，其位于佛罗里达州的所有急诊室均保持开放。不过， 由于电子系统暂时无法使用，医护人员不得不改用纸笔处理部分医疗工作 。 公开信息显示，ARTEX 是…",
-      "published": "Sun, 27 Dec 2026 03:11:55 GMT"
+      "title": "贝尔金推出 10000mAh 半固态 60W 移动电源：2C+1A，到手价 435.1 元",
+      "url": "https://www.ithome.com/1/048/196.htm",
+      "summary": "IT之家 12 月 27 日消息，贝尔金推出 10000mAh 半固态 60W 快充移动电源，现已开售，标价 539 元，到手价 435.1 元。 这款产品提供曜岩黑、流光金双色可选，重量 220g，搭载 ATL 半固态电芯，已取得 新国标 3C 认证；支持 AVS、PD、PPS、UFCS 多种协议快充。 这款产品配备智能数字显示屏，可实时查看电量、充放电功率、电池健康状态、温度安全警告，屏幕亮度支持两档调节。 这款产品提供 1 个 USB-A + 2 个 USB-C 接口，单口最高 60W Max 输出（20V 3A），三口总输出最高 30W，USB…",
+      "published": "Sun, 27 Dec 2026 08:51:50 GMT"
     },
     {
-      "id": "17f8f5162e50",
+      "id": "2d4680d8cbdf",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
-      "url": "https://www.ithome.com/1/048/036.htm",
-      "summary": "IT之家 12 月 27 日消息，随着 AI 助手能够直接向用户提供问题答案，传统出版商担心越来越多读者将利用 AI 抓取信息，不再访问原始网站。而最新解封的法庭文件显示，Meta 部分员工此前已经意识到这一问题，并向公司发起警告。 综合外媒 The Verge 报道，当地时间 12 月 23 日，美国《企业家》杂志出版商 Entrepreneur Media 诉 Meta 侵犯版权一案中，一份未经删节的法律文件正式公开，此前被涂黑的约 4600 个单词得以披露。 参考文件，其中显示 Meta 内部员工曾警告公司， 称“Meta AI 正在将用户流量从…",
-      "published": "Sun, 27 Dec 2026 02:58:58 GMT"
+      "title": "美报告称“一心多用”让美国人一天过出 32 小时，科技产品与媒体使用超 13 小时",
+      "url": "https://www.ithome.com/1/048/189.htm",
+      "summary": "IT之家 12 月 27 日消息，据《华尔街日报》美国东部时间 12 月 26 日报道，美国咨询机构 Activate Consulting 在其最新发布的《2027 年科技与媒体展望》（Technology & Media Outlook 2027）年度报告中指出， 由于同时进行多项数字与日常活动（即“一心多用”），普通美国成年人每天累计进行的各类活动时长已相当于 32 小时 25 分钟。 根据报告，美国成年人每天的各项活动时长分布如下（存在大量重叠时段，且“工作”一项将工作日与非工作日取了平均）： 活动类别 日均时长 视频 5 小时 11 分钟 音…",
+      "published": "Sun, 27 Dec 2026 08:46:44 GMT"
     },
     {
-      "id": "c5d6c6524c8f",
+      "id": "6189463633f9",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "华为手机首款万级电池容量曝光，消息称 nova 17 超能版将搭载 11200mAh 电池",
-      "url": "https://www.ithome.com/1/048/035.htm",
-      "summary": "IT之家 12 月 27 日消息，华为 nova 17 系列及全场景新品发布会已官宣定档 2027 年 1 月 5 日 14:30 举行。 根据规划，华为届时将推出 nova 17 系列手机，目前 17 View 阔直板手机已确认。爆料显示，系列机型还包括 nova 17 超能版和 nova 17 标准版。 IT之家注意到，博主 @熊猫很禿然 今日发文爆料了系列新机的核心参数配置（电池容量和处理器型号）： nova17 超能版： 11200mAh 电池 + 麒麟 8020 nova 17 标准版：7200mAh 电池 + 麒麟 9010S nova17…",
-      "published": "Sun, 27 Dec 2026 02:49:12 GMT"
+      "title": "新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份",
+      "url": "https://www.ithome.com/1/048/187.htm",
+      "summary": "IT之家 12 月 27 日消息，据新加坡亚洲新闻台（CNA）当地时间 12 月 27 日报道，新加坡警察部队（SPF）与新加坡网络安全局（CSA）今日发布联合公告称， 近期波及新加坡多家机构的数据泄露事件涉及人工智能（AI）辅助工具的使用，其中包括代理式攻击框架（Agentic Offensive Frameworks，简称 AOFs）。 新加坡警方与网安局表示，这些工具据信是由位于海外的威胁行为者部署的， 警方目前已锁定了可能与部分攻击有关的涉案人员身份 ，并已向相关海外执法机构寻求协助，但因调查仍在进行中，现阶段暂无法披露更多细节。 官方在公告中…",
+      "published": "Sun, 27 Dec 2026 08:28:30 GMT"
     },
     {
-      "id": "c951ac359ce8",
+      "id": "c2e55da04a76",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "分析师预测索尼将为 PS6 主机提供补贴，将售价控制在合理水平",
-      "url": "https://www.ithome.com/1/048/034.htm",
-      "summary": "IT之家 12 月 27 日消息，据科技媒体 TweakTown 今天报道，Omdia 分析师詹姆斯 · 麦克沃特（James McWhirter）预测，索尼可能会为次世代主机 PS6 提供部分补贴，以吸引现有用户升级，降低新平台的入门门槛。 2027 年将至，索尼和微软都在密谋新主机的原型设计，第十代游戏主机日益临近。但从今年开始，内存和存储芯片开始大幅涨价，平均涨幅预计最高为 60%。索尼 CEO 十时裕树近期称已注意到相关价格上涨，并认同这一涨幅预估。 IT之家从原报道获悉，Omdia 分析师麦克沃特预计，索尼非常希望留住最活跃的玩家， 他们可能…",
-      "published": "Sun, 27 Dec 2026 02:46:52 GMT"
+      "title": "京沪高铁首次开行北京南至上海虹桥一站直达，明天起 1318 公里中途不停",
+      "url": "https://www.ithome.com/1/048/186.htm",
+      "summary": "IT之家 12 月 27 日消息，据“中国铁路”公众号，12 月 28 日 9 时 20 分 G14 次复兴号智能动车组将从上海虹桥站始发， 中途一站不停 ，直达北京南站，全程 4 小时 08 分，全长 1318 公里。 12 月 28 日零时起，全国铁路实施 2027 年一季度列车运行图， 京沪高铁将首次开行北京南至上海虹桥间一站直达列车 4 列 ，列车运行时间进一步压缩。 G14 次列车由中国铁路上海局集团有限公司上海客运段值乘。为提升旅客出行体验，上海客运段通过公开竞聘、择优选录，组建由 2 名列车长、14 名乘务员构成的“ 东方号 ”品牌班组。…",
+      "published": "Sun, 27 Dec 2026 08:28:16 GMT"
     },
     {
-      "id": "bd5f324a08e3",
+      "id": "c26eb258bf7a",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "盛色推出“S63Q”23.8 英寸显示器：2K 260Hz 超频 + 圆偏光技术，1101 元（国补后 919 元）",
-      "url": "https://www.ithome.com/1/048/033.htm",
-      "summary": "IT之家 12 月 27 日消息，盛色现已在京东上架型号为“S63Q”的 23.8 英寸显示器，该机为 2K 260Hz 规格，定价为 1101 元，部分地区国补后低至 919 元。 京东 盛色“S63Q”显示器 1101 元 领 80 元券 该机配备一块 2560x1440 分辨率 260Hz 超频（原生 240Hz）IPS 圆偏光面板，对比度 1000:1，亮度 400 尼特，覆盖 99% sRGB 色域。 该机支架支持升降 / 倾斜 / 旋转，显示器本体带有小夜灯设计，同时支持 VESA 壁挂，提供 2 个 HDMI、2 个 DP、1 个 3.5…",
-      "published": "Sun, 27 Dec 2026 02:33:14 GMT"
+      "title": "蔚来追尾碰撞预警及避让辅助功能将上车，后续还会拓展主动变道躲避追尾能力",
+      "url": "https://www.ithome.com/1/048/185.htm",
+      "summary": "IT之家 12 月 27 日消息，蔚来今日宣布，在 即将推送 的「Banyan 榕 4.0.0」「Cedar 雪松 2.0.0」「Cedar S 雪松 2.0.0」中， 「追尾碰撞预警及避让辅助」能力正式上车 。 当系统识别到后方存在追尾风险，且前方具备安全空间时，车辆会主动向前加速，尽可能避免追尾。 后续版本还将通过 OTA 拓展主动变道躲避追尾的能力 。 当车辆处于 0—100km/h 的速度范围内，只要系统识别到后方存在追尾风险、且前方具备安全空间，车辆就会在合适的时机主动向前加速，为后车争取制动距离。 官方表示，只有在确认前方行驶路径完全安全、…",
+      "published": "Sun, 27 Dec 2026 08:24:05 GMT"
     },
     {
-      "id": "342fd30376cb",
+      "id": "26a0653aba43",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-      "url": "https://www.ithome.com/1/048/031.htm",
-      "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据报道，此次攻击路径指向企业内部系统。支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统； 攻击者利用漏洞进入企业侧 ERP（企业资源计划） 、 OA （IT之家注：办公自动化）系统 ，修改系统代码并向银行下发划…",
-      "published": "Sun, 27 Dec 2026 02:28:07 GMT"
+      "title": "消息称三星电子发生数据泄露：1625 条员工联系方式外泄，涉事合作商被黑客入侵",
+      "url": "https://www.ithome.com/1/048/183.htm",
+      "summary": "IT之家 12 月 27 日消息，据韩国《韩民族日报》今日报道，三星电子发生数据泄露事件，涉及 DS（器件解决方案）部门外部合作商遭黑客入侵，外泄员工联系方式合计 1625 条 ，其中手机号 975 个、公司办公电话 642 个； 145 条手机号同时外泄姓名 。 报道援引个人信息保护委员会相关资料及三星电子事故申报书称， 黑客先攻陷合作商源代码仓库 ，窃取可接入三星系统的数字证书，通过账号认证系统后侵入内部文档共享平台，下载云端存储文件。 外泄行为持续约 53 小时 ，时间为 12 月 6 日至 8 日；三星电子于 12 月 9 日傍晚察觉异常，12…",
+      "published": "Sun, 27 Dec 2026 08:19:59 GMT"
     },
     {
-      "id": "7a592aca97e0",
+      "id": "7b0998fa854c",
       "source": "IT之家",
       "category": "ai_tech",
-      "title": "技嘉“G25F30T”24.5 英寸显示器发售：1080P 300Hz，699 元",
-      "url": "https://www.ithome.com/1/048/030.htm",
-      "summary": "IT之家 12 月 27 日消息，技嘉旗下“G25F30T”24.5 英寸显示器现已在京东发售，该机为 1080P 300Hz 规格，定价为 699 元。 京东 技嘉 G25F30T 显示器 699 元 直达链接 该机配备一块 1920x1080 分辨率 300Hz SuperSpeed IPS，GtG 响应速度 1ms，显示器亮度 300 尼特，静态对比度 1000:1，显示器支持 8-Bit 色彩，覆盖 120% sRGB 色域容积。 该机支架支持俯仰，显示器本体支持 VESA 100x100mm 壁挂，提供 2 个 HDMI 2.1、1 个 DP…",
-      "published": "Sun, 27 Dec 2026 02:20:58 GMT"
+      "title": "韩国延世大学再遭黑客入侵：银行账户及居民登记号等敏感信息泄露，距上次被黑仅两月",
+      "url": "https://www.ithome.com/1/048/182.htm",
+      "summary": "IT之家 12 月 27 日消息，据韩联社援引韩国延世大学通报今日报道，延世大学于韩国时间 12 月 24 日 10 时 51 分至 13 时 06 分（北京时间 12 月 24 日 09 时 51 分至 12 时 06 分）遭到外部人员非法访问 ，导致部分师生与教职员工的居民登记号、银行账号等个人信息泄露。 根据延世大学公布的情况，此次遭非法入侵的系统包括学校代表官方网站及延世门户网站（Yonsei Portal）。泄露的信息涵盖居民登记号、银行账号、学号及工号等 ID、韩文及英文姓名、出生日期、联系方式、电子邮箱、住址、基本学籍与在职信息以及兵役信…",
+      "published": "Sun, 27 Dec 2026 08:14:41 GMT"
     },
     {
       "id": "21143303f7cf",
@@ -448,15 +670,6 @@
       "published": "2026-12-24T07:34:55-05:00"
     },
     {
-      "id": "acaf7090397d",
-      "source": "CNBC 财经头条",
-      "category": "finance_crypto",
-      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-      "published": "Sat, 26 Dec 2026 06:00:01 GMT"
-    },
-    {
       "id": "44d80f7d886b",
       "source": "CNBC 财经头条",
       "category": "finance_crypto",
@@ -464,6 +677,24 @@
       "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
       "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
       "published": "Sat, 26 Dec 2026 21:04:40 GMT"
+    },
+    {
+      "id": "d412e9ec62f9",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+      "published": "Sun, 27 Dec 2026 06:00:01 GMT"
+    },
+    {
+      "id": "acaf7090397d",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "published": "Sat, 26 Dec 2026 06:00:01 GMT"
     },
     {
       "id": "92a2e259352e",
@@ -484,24 +715,6 @@
       "published": "Fri, 25 Dec 2026 00:22:25 GMT"
     },
     {
-      "id": "d0a34ffd5451",
-      "source": "CNBC 财经头条",
-      "category": "finance_crypto",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "published": "Thu, 24 Dec 2026 14:18:35 GMT"
-    },
-    {
-      "id": "8484b6f8fef5",
-      "source": "CNBC 财经头条",
-      "category": "finance_crypto",
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-      "published": "Fri, 25 Dec 2026 01:00:01 GMT"
-    },
-    {
       "id": "0f6139449979",
       "source": "CNBC 财经头条",
       "category": "finance_crypto",
@@ -518,6 +731,24 @@
       "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
       "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
       "published": "Thu, 24 Dec 2026 13:15:01 GMT"
+    },
+    {
+      "id": "d0a34ffd5451",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "published": "Thu, 24 Dec 2026 14:18:35 GMT"
+    },
+    {
+      "id": "8484b6f8fef5",
+      "source": "CNBC 财经头条",
+      "category": "finance_crypto",
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+      "published": "Fri, 25 Dec 2026 01:00:01 GMT"
     },
     {
       "id": "5aa2915b6261",
@@ -545,15 +776,6 @@
       "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
       "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
       "published": "Thu, 24 Dec 2026 13:43:10 GMT"
-    },
-    {
-      "id": "baf99879128f",
-      "source": "CNBC 财经头条",
-      "category": "finance_crypto",
-      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-      "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
-      "published": "Sat, 26 Dec 2026 14:06:01 GMT"
     },
     {
       "id": "67effad6fb7e",
@@ -664,6 +886,15 @@
       "published": "Wed, 23 Dec 2026 13:16:26 +0000"
     },
     {
+      "id": "b0bf2d74e878",
+      "source": "MarketWatch 财经",
+      "category": "finance_crypto",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "published": "Sun, 27 Dec 2026 06:27:00 GMT"
+    },
+    {
       "id": "bd2c00db5b1e",
       "source": "MarketWatch 财经",
       "category": "finance_crypto",
@@ -745,31 +976,31 @@
       "published": "Sat, 26 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "68f08d73476a",
-      "source": "MarketWatch 财经",
-      "category": "finance_crypto",
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-      "published": "Sat, 26 Dec 2026 17:56:00 GMT"
-    },
-    {
-      "id": "230ef53dd665",
+      "id": "eca5caf07e8a",
       "source": "BBC 国际新闻",
       "category": "world_hot",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "Sun, 27 Dec 2026 00:38:41 GMT"
+      "published": "Sun, 27 Dec 2026 06:48:17 GMT"
     },
     {
-      "id": "288643dd0658",
+      "id": "de113970da57",
       "source": "BBC 国际新闻",
       "category": "world_hot",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "published": "Sun, 27 Dec 2026 00:40:13 GMT"
+      "published": "Sun, 27 Dec 2026 09:13:58 GMT"
+    },
+    {
+      "id": "45c947f83d21",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "published": "Sun, 27 Dec 2026 08:33:11 GMT"
     },
     {
       "id": "d4d502285bdf",
@@ -790,22 +1021,22 @@
       "published": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
-      "id": "def24d231597",
+      "id": "226977d080ef",
       "source": "BBC 国际新闻",
       "category": "world_hot",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "published": "Sat, 26 Dec 2026 19:03:59 GMT"
-    },
-    {
-      "id": "fab21929a70d",
-      "source": "BBC 国际新闻",
-      "category": "world_hot",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "published": "Sat, 26 Dec 2026 23:03:13 GMT"
+      "published": "Sun, 27 Dec 2026 09:18:03 GMT"
+    },
+    {
+      "id": "97cbe1be3e10",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "published": "Sun, 27 Dec 2026 07:26:19 GMT"
     },
     {
       "id": "8c677eecc9d7",
@@ -815,6 +1046,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "published": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "id": "def24d231597",
+      "source": "BBC 国际新闻",
+      "category": "world_hot",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
       "id": "83b55881598e",
@@ -835,15 +1075,6 @@
       "published": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
-      "id": "af1c13a120b0",
-      "source": "BBC 国际新闻",
-      "category": "world_hot",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "published": "Sat, 26 Dec 2026 12:10:29 GMT"
-    },
-    {
       "id": "2c6eaa24af98",
       "source": "BBC 国际新闻",
       "category": "world_hot",
@@ -851,15 +1082,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "published": "Sat, 26 Dec 2026 05:10:00 GMT"
-    },
-    {
-      "id": "188b562c7d0b",
-      "source": "BBC 国际新闻",
-      "category": "world_hot",
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-      "published": "Sat, 26 Dec 2026 00:02:20 GMT"
     },
     {
       "id": "b51bf1aa20a3",
@@ -952,6 +1174,15 @@
       "published": "Wed, 09 Dec 2026 18:29:37 +0000"
     },
     {
+      "id": "d812b7c9e496",
+      "source": "少数派 sspai",
+      "category": "oss_ideas",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "url": "https://sspai.com/post/121442",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+      "published": "Sun, 27 Dec 2026 15:30:07 +0800"
+    },
+    {
       "id": "479bd95fdc4a",
       "source": "少数派 sspai",
       "category": "oss_ideas",
@@ -1033,15 +1264,6 @@
       "published": "Thu, 24 Dec 2026 08:33:12 +0800"
     },
     {
-      "id": "970b542813ae",
-      "source": "少数派 sspai",
-      "category": "oss_ideas",
-      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-      "url": "https://sspai.com/post/120381",
-      "summary": "目标就是用来实现的。计划就是用来完成的。 查看全文",
-      "published": "Wed, 23 Dec 2026 17:31:30 +0800"
-    },
-    {
       "id": "c2e7985ab317",
       "source": "阮一峰的网络日志",
       "category": "oss_ideas",
@@ -1069,5 +1291,11 @@
       "published": "2026-12-10T23:55:00Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Hacker News 热门",
+      "url": "https://hnrss.org/frontpage",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>"
+    }
+  ]
 }

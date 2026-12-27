@@ -6,6 +6,12 @@
   },
   "categories": [
     {
+      "id": "x_hot",
+      "name": "X 热点",
+      "emoji": "𝕏",
+      "color": "#0ea5e9"
+    },
+    {
       "id": "ai_tech",
       "name": "AI / 科技",
       "emoji": "🤖",
@@ -113,6 +119,27 @@
       "category": "oss_ideas",
       "type": "rss",
       "url": "https://sspai.com/feed",
+      "enabled": true
+    },
+    {
+      "name": "X 科技与 AI 官宣",
+      "category": "x_hot",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=(%22posted+on+X%22+OR+%22wrote+on+X%22+OR+%22announced+on+X%22)+(AI+OR+tech+OR+Nvidia+OR+Apple+OR+Google+OR+OpenAI+OR+Anthropic+OR+Meta+OR+Musk)+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "enabled": true
+    },
+    {
+      "name": "X 财经与币圈大事件",
+      "category": "x_hot",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=(Bitcoin+OR+crypto+OR+Ethereum+OR+SEC+OR+Fed+OR+Trump+OR+tariff)+(%22on+X%22+OR+%22posted+on+X%22+OR+%22said+on+X%22)+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "enabled": true
+    },
+    {
+      "name": "X 中文圈热议",
+      "category": "x_hot",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=(AI+OR+%E5%BC%80%E6%BA%90+OR+%E8%8B%B1%E4%BC%9F%E8%BE%BE+OR+OpenAI+OR+Anthropic+OR+%E5%B8%81%E5%9C%88+OR+%E6%AF%94%E7%89%B9%E5%B8%81)+(%22X%E5%B9%B3%E5%8F%B0%22+OR+%22%E6%8E%A8%E7%89%B9%22+OR+%22%E5%8F%91%E6%96%87%E7%A7%B0%22)+when:3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "enabled": true
     }
   ],
