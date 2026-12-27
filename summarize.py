@@ -51,7 +51,7 @@ def detect_provider(api_key: str) -> tuple[str, str]:
     if api_key.startswith("AIza"):
         return (
             base_url or "https://generativelanguage.googleapis.com/v1beta/openai",
-            model or "gemini-2.5-flash",
+            model or "gemini-3.5-flash-lite",
         )
     # 其余默认按 DeepSeek（国内便宜稳定）
     return (
