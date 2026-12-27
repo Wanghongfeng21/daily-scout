@@ -105,11 +105,7 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
 
         display_title = html.escape(zh_title or raw_title)
         display_summary = html.escape(zh_summary or raw_summary)
-        orig_html = (
-            f'<div class="orig-title">原文：{html.escape(raw_title)}</div>'
-            if zh_title and zh_title != raw_title
-            else ""
-        )
+        # 用户要求不看英文原文，卡片界面只显示干净中文内容（点标题仍可直达原网页）
         url = html.escape(it.get("url", "#"))
         source = html.escape(it.get("source", ""))
         published = html.escape(it.get("published", ""))
@@ -126,7 +122,6 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
               </div>
               <h3 class="card-title"><a href="{url}" target="_blank" rel="noopener noreferrer">{display_title}</a></h3>
               {sum_html}
-              {orig_html}
             </article>
             """
         )
