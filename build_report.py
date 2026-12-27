@@ -1,18 +1,19 @@
 """
-Daily Web & X Scout — 本地高颜值 HTML 早报生成器（纯 Python 标准库）
+Daily Web & X Scout — 纯中文简报式 HTML 早报生成器（纯 Python 标准库）
 
-用法：
-  python build_report.py                # 用最新一天的素材生成 reports/daily_YYYY-MM-DD.html
-  python build_report.py --date 2026-12-21
-  python build_report.py --open         # 生成后自动用浏览器打开
+设计理念（按用户要求）：
+  - 点进去直接就是干干净净的中文总结简报，不铺英文原文、标题不强制跳走打断阅读
+  - 顶部：今日总览 + 必看重点（中文大白话）
+  - 主体：按栏目分类整理的纯中文简报（支持按栏目筛选与关键词搜索）
+  - 底部：默认收起的「全部原始来源链接」，平时眼不见心不烦，需要核对出处再展开
 """
 
 from __future__ import annotations
 
 import argparse
-import datetime as dt
 import html
 import json
+import re
 import sys
 import webbrowser
 from pathlib import Path
@@ -36,38 +37,22 @@ def find_latest_raw() -> Path | None:
     return files[-1] if files else None
 
 
-def render_highlights_html(summary_data: dict[str, Any] | None) -> str:
-    if not summary_data or not summary_data.get("highlights"):
-        return """
-        <section class="callout">
-          <div class="callout-title">⚡ 自动更新版早报已就绪（当前为原文模式）</div>
-          <p>今天的最新动态已自动抓好。想每天早上自动变成<strong>全中文总结</strong>？只要把免费的 <strong>Gemini API Key</strong>（或 DeepSeek Key）填进 GitHub 仓库 Secrets（名称 <code>SCOUT_LLM_API_KEY</code>），云端就会每天自动翻译并精选中文卡片。</p>
-        </section>
-        """
-    cards = []
-    for h in summary_data["highlights"]:
-        tag = html.escape(h.get("category_label", "重点"))
-        title = html.escape(h.get("title", ""))
-        why = html.escape(h.get("summary", ""))
-        url = html.escape(h.get("url", "#"))
-        cards.append(
-            f"""
-            <article class="hl-card">
-              <span class="badge">{tag}</span>
-              <h3><a href="{url}" target="_blank" rel="noopener noreferrer">{title}</a></h3>
-              <p>{why}</p>
-            </article>
-            """
-        )
-    intro = html.escape(summary_data.get("intro", ""))
-    intro_html = f'<p class="hl-intro">{intro}</p>' if intro else ""
-    return f"""
-    <section class="hl-section">
-      <h2>✨ 今日必看精选（中文速览）</h2>
-      {intro_html}
-      <div class="hl-grid">{''.join(cards)}</div>
-    </section>
-    """
+def has_chinese(text: str) -> bool:
+    return bool(re.search(r"[\u4e00-\u9fff]", text or ""))
+
+
+def clean_zh_summary(text: str) -> str:
+    t = (text or "").strip()
+    if not t:
+        return ""
+    # 过滤掉纯英文摘要和 HN RSS 元信息，保持页面纯中文清爽
+    if t.startswith("Article URL:"):
+        return ""
+    if not has_chinese(t):
+        return ""
+    # 去掉过于冗长的中文导语前缀
+    t = re.sub(r"^IT之家\s*\d+\s*月\s*\d+\s*日消息，", "", t).strip()
+    return t
 
 
 def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = None) -> str:
@@ -76,76 +61,136 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
     stats = payload["stats"]
     categories = payload.get("categories", [])
     items = payload.get("items", [])
-    errors = payload.get("errors", [])
+
+    sm = summary_data or {}
+    intro = html.escape(sm.get("intro", "").strip())
+    highlights = sm.get("highlights", []) or []
+    items_zh = sm.get("items_zh", {}) or {}
 
     cat_map = {c["id"]: c for c in categories}
-    items_zh = (summary_data or {}).get("items_zh", {}) or {}
 
-    # 筛选按钮
-    filter_btns = [f'<button class="filter-btn active" data-cat="all">全部 ({len(items)})</button>']
-    for c in categories:
-        cnt = sum(1 for it in items if it["category"] == c["id"])
-        emoji = html.escape(c.get("emoji", ""))
-        name = html.escape(c["name"])
-        cid = html.escape(c["id"])
-        filter_btns.append(f'<button class="filter-btn" data-cat="{cid}">{emoji} {name} ({cnt})</button>')
+    # 1. 顶部总览 & 必看重点（无跳转链接，直接沉浸式阅读中文总结）
+    if highlights:
+        hl_cards = []
+        for idx, h in enumerate(highlights, start=1):
+            tag = html.escape(h.get("category_label", "重点"))
+            title = html.escape(h.get("title", ""))
+            why = html.escape(h.get("summary", ""))
+            hl_cards.append(
+                f"""
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">{idx}</span>
+                    <span class="badge">{tag}</span>
+                  </div>
+                  <h3>{title}</h3>
+                  <p>{why}</p>
+                </article>
+                """
+            )
+        intro_html = f'<p class="hl-intro">{intro}</p>' if intro else ""
+        highlights_html = f"""
+        <section class="hl-section">
+          <h2>✨ 今日必看总结（3 分钟读完）</h2>
+          {intro_html}
+          <div class="hl-grid">{''.join(hl_cards)}</div>
+        </section>
+        """
+    else:
+        highlights_html = """
+        <section class="callout">
+          <div class="callout-title">⚡ 自动总结生成中</div>
+          <p>今天的新闻素材已抓好，但尚未生成中文总结。确认 GitHub Secrets 中的 <code>SCOUT_LLM_API_KEY</code> 可用后，云端会在次日早上 08:00 自动出纯中文简报。</p>
+        </section>
+        """
 
-    # 资讯卡片（优先展示中文翻译与总结，原文放小字备查）
-    item_cards = []
+    # 2. 按栏目分组整理纯中文简报条目（不再显示英文原文，也不强制点去外站）
+    grouped: dict[str, list[dict[str, str]]] = {c["id"]: [] for c in categories}
+    source_links_html: list[str] = []
+
     for it in items:
-        c = cat_map.get(it["category"], {"name": it["category"], "emoji": "📰", "color": "#64748b"})
-        cid = html.escape(it["category"])
-        cname = html.escape(f"{c.get('emoji', '')} {c['name']}".strip())
-        color = html.escape(c.get("color", "#4f46e5"))
+        cid = it.get("category", "other")
         raw_title = it.get("title", "")
         raw_summary = it.get("summary", "")
         zh = items_zh.get(it.get("id", "")) or {}
         zh_title = (zh.get("title") or "").strip()
         zh_summary = (zh.get("summary") or "").strip()
 
-        display_title = html.escape(zh_title or raw_title)
-        display_summary = html.escape(zh_summary or raw_summary)
-        # 用户要求不看英文原文，卡片界面只显示干净中文内容（点标题仍可直达原网页）
-        url = html.escape(it.get("url", "#"))
-        source = html.escape(it.get("source", ""))
-        published = html.escape(it.get("published", ""))
-        pub_html = f'<span class="meta-dot">·</span><span>{published}</span>' if published else ""
-        sum_html = f'<p class="card-summary">{display_summary}</p>' if display_summary else ""
-        search_blob = html.escape((zh_title + " " + zh_summary + " " + raw_title + " " + source + " " + raw_summary).lower())
+        final_title = zh_title if zh_title else (raw_title if has_chinese(raw_title) else "")
+        final_summary = zh_summary if zh_summary else clean_zh_summary(raw_summary)
 
-        item_cards.append(
+        # 收集到默认折叠的「出处索引」里
+        link_label = html.escape(final_title or raw_title)
+        link_url = html.escape(it.get("url", "#"))
+        src_name = html.escape(it.get("source", ""))
+        source_links_html.append(
+            f'<li><a href="{link_url}" target="_blank" rel="noopener noreferrer">{link_label}</a> <span class="src-tag">— {src_name}</span></li>'
+        )
+
+        # 主页面只展示中文内容，彻底杜绝满屏英文
+        if not final_title:
+            continue
+
+        grouped.setdefault(cid, []).append(
+            {
+                "title": final_title,
+                "summary": final_summary,
+                "source": it.get("source", ""),
+            }
+        )
+
+    # 筛选按钮
+    total_zh = sum(len(v) for v in grouped.values())
+    filter_btns = [f'<button class="filter-btn active" data-cat="all">全部 ({total_zh})</button>']
+    for c in categories:
+        cnt = len(grouped.get(c["id"], []))
+        if cnt == 0:
+            continue
+        emoji = html.escape(c.get("emoji", ""))
+        name = html.escape(c["name"])
+        cid = html.escape(c["id"])
+        filter_btns.append(f'<button class="filter-btn" data-cat="{cid}">{emoji} {name} ({cnt})</button>')
+
+    # 分栏目简报块
+    sections_html = []
+    for c in categories:
+        cid = c["id"]
+        entries = grouped.get(cid, [])
+        if not entries:
+            continue
+        cname = html.escape(f"{c.get('emoji', '')} {c['name']}".strip())
+        color = html.escape(c.get("color", "#4f46e5"))
+        rows = []
+        for e in entries:
+            t_esc = html.escape(e["title"])
+            s_esc = html.escape(e["summary"])
+            src_esc = html.escape(e["source"])
+            search_blob = html.escape((e["title"] + " " + e["summary"] + " " + e["source"]).lower())
+            sum_p = f'<p class="brief-desc">{s_esc}</p>' if s_esc else ""
+            rows.append(
+                f"""
+                <div class="brief-item" data-search="{search_blob}">
+                  <div class="brief-title">{t_esc}</div>
+                  {sum_p}
+                  <div class="brief-src">来源：{src_esc}</div>
+                </div>
+                """
+            )
+        sections_html.append(
             f"""
-            <article class="card" data-cat="{cid}" data-search="{search_blob}">
-              <div class="card-top">
-                <span class="cat-pill" style="--accent: {color}">{cname}</span>
-                <span class="source-name">{source}{pub_html}</span>
-              </div>
-              <h3 class="card-title"><a href="{url}" target="_blank" rel="noopener noreferrer">{display_title}</a></h3>
-              {sum_html}
-            </article>
+            <section class="cat-section" data-cat="{html.escape(cid)}" style="--accent: {color}">
+              <h3 class="cat-heading"><span class="cat-dot"></span>{cname}<span class="cat-count">{len(entries)} 条</span></h3>
+              <div class="brief-list">{''.join(rows)}</div>
+            </section>
             """
         )
-
-    err_html = ""
-    if errors:
-        lis = "".join(
-            f"<li><strong>{html.escape(e['source'])}</strong>：{html.escape(e['error'])}</li>" for e in errors
-        )
-        err_html = f"""
-        <details class="err-box">
-          <summary>本次有 {len(errors)} 个信息源暂时没连上（点击展开）</summary>
-          <ul>{lis}</ul>
-        </details>
-        """
-
-    highlights_html = render_highlights_html(summary_data)
 
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>每日情报早报 · {date_str}</title>
+  <title>每日中文简报 · {date_str}</title>
   <style>
     :root {{
       --bg: #f6f7fb;
@@ -173,86 +218,82 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
     }}
     .wrap {{
-      max-width: 1120px;
+      max-width: 820px;
       margin: 0 auto;
-      padding: 28px 20px 64px;
+      padding: 24px 16px 64px;
     }}
-    header {{
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 16px;
-      margin-bottom: 24px;
-    }}
-    h1 {{
-      margin: 0;
-      font-size: 28px;
-      letter-spacing: -0.02em;
-    }}
-    .subtitle {{
-      margin: 6px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }}
-    .stats {{
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }}
-    .stat {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 8px 14px;
-      font-size: 13px;
-      box-shadow: var(--shadow);
-    }}
-    .stat strong {{ color: var(--accent); margin-right: 4px; }}
+    header {{ margin-bottom: 22px; }}
+    h1 {{ margin: 0; font-size: 27px; letter-spacing: -0.02em; }}
+    .subtitle {{ margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }}
     .callout {{
       background: var(--surface);
       border: 1px dashed var(--accent);
       border-radius: 16px;
-      padding: 16px 20px;
+      padding: 16px 18px;
       margin-bottom: 24px;
     }}
     .callout-title {{ font-weight: 700; margin-bottom: 6px; }}
     .callout p {{ margin: 0; font-size: 14px; color: var(--muted); }}
-    .callout code {{
-      background: rgba(79, 70, 229, 0.12);
-      color: var(--accent);
-      padding: 2px 6px;
-      border-radius: 6px;
-    }}
     .hl-section {{ margin-bottom: 28px; }}
     .hl-section h2 {{ font-size: 20px; margin: 0 0 8px; }}
-    .hl-intro {{ color: var(--muted); margin: 0 0 14px; font-size: 14px; }}
+    .hl-intro {{
+      color: var(--text);
+      opacity: 0.88;
+      margin: 0 0 16px;
+      font-size: 14.5px;
+      background: var(--surface);
+      border-left: 4px solid var(--accent);
+      padding: 12px 15px;
+      border-radius: 10px;
+    }}
     .hl-grid {{
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }}
     .hl-card {{
-      background: linear-gradient(135deg, rgba(79, 70, 229, 0.08), rgba(5, 150, 105, 0.05));
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 16px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
     }}
-    .hl-card h3 {{ margin: 8px 0 6px; font-size: 16px; line-height: 1.4; }}
-    .hl-card h3 a {{ color: var(--text); text-decoration: none; }}
-    .hl-card h3 a:hover {{ color: var(--accent); }}
-    .hl-card p {{ margin: 0; font-size: 13.5px; color: var(--muted); }}
-    .badge {{
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 2px 8px;
+    .hl-head {{
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }}
+    .hl-num {{
+      width: 22px;
+      height: 22px;
       border-radius: 999px;
       background: var(--accent);
       color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }}
+    .badge {{
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(79, 70, 229, 0.12);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }}
+    .hl-card h3 {{ margin: 0 0 6px; font-size: 16px; line-height: 1.45; }}
+    .hl-card p {{ margin: 0; font-size: 14px; color: var(--muted); }}
+    .divider-title {{
+      font-size: 18px;
+      margin: 30px 0 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
     }}
     .toolbar {{
       display: flex;
@@ -260,118 +301,91 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
       gap: 10px;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 18px;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      padding: 12px 0;
-      background: var(--bg);
+      margin-bottom: 16px;
+      padding: 8px 0;
     }}
-    .filters {{ display: flex; flex-wrap: wrap; gap: 8px; }}
+    .filters {{ display: flex; flex-wrap: wrap; gap: 7px; }}
     .filter-btn {{
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      padding: 7px 14px;
+      padding: 6px 12px;
       border-radius: 999px;
-      font-size: 13px;
+      font-size: 12.5px;
       cursor: pointer;
-      transition: all 0.15s ease;
     }}
-    .filter-btn:hover {{ border-color: var(--accent); }}
     .filter-btn.active {{
       background: var(--accent);
       color: #fff;
       border-color: var(--accent);
     }}
     #searchBox {{
-      padding: 8px 14px;
+      padding: 7px 13px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      min-width: 220px;
+      min-width: 190px;
       font-size: 13px;
       outline: none;
     }}
-    #searchBox:focus {{ border-color: var(--accent); }}
-    .grid {{
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-      gap: 14px;
+    .cat-section {{ margin-bottom: 24px; }}
+    .cat-section.hidden {{ display: none; }}
+    .cat-heading {{
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      margin: 0 0 10px;
     }}
-    .card {{
+    .cat-dot {{
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      display: inline-block;
+    }}
+    .cat-count {{
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+    }}
+    .brief-list {{
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 16px 18px;
+      overflow: hidden;
       box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      transition: transform 0.12s ease, border-color 0.12s ease;
     }}
-    .card:hover {{ transform: translateY(-2px); border-color: var(--accent); }}
-    .card.hidden {{ display: none; }}
-    .card-top {{
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-      font-size: 12px;
-      color: var(--muted);
+    .brief-item {{
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
     }}
-    .cat-pill {{
-      font-weight: 600;
-      color: var(--accent);
-      background: color-mix(in srgb, var(--accent) 12%, transparent);
-      padding: 2px 9px;
-      border-radius: 999px;
-      font-size: 12px;
-    }}
-    .source-name {{
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      max-width: 210px;
-    }}
-    .meta-dot {{ margin: 0 4px; }}
-    .card-title {{ margin: 0; font-size: 15.5px; line-height: 1.45; }}
-    .card-title a {{ color: var(--text); text-decoration: none; }}
-    .card-title a:hover {{ color: var(--accent); text-decoration: underline; }}
-    .card-summary {{
-      margin: 0;
-      font-size: 13.5px;
-      color: var(--muted);
-      display: -webkit-box;
-      -webkit-line-clamp: 4;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }}
-    .orig-title {{
-      font-size: 11.5px;
-      color: var(--muted);
-      opacity: 0.72;
-      line-height: 1.35;
-      margin-top: auto;
-      padding-top: 4px;
-      border-top: 1px dashed var(--border);
-    }}
-    .err-box {{
+    .brief-item:last-child {{ border-bottom: none; }}
+    .brief-item.hidden {{ display: none; }}
+    .brief-title {{ font-weight: 600; font-size: 14.5px; line-height: 1.45; }}
+    .brief-desc {{ margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }}
+    .brief-src {{ margin-top: 4px; font-size: 11.5px; color: var(--muted); opacity: 0.72; }}
+    .sources-fold {{
       margin-top: 28px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       padding: 12px 16px;
       font-size: 13px;
       color: var(--muted);
     }}
-    .err-box summary {{ cursor: pointer; font-weight: 600; }}
+    .sources-fold summary {{ cursor: pointer; font-weight: 600; }}
+    .sources-fold ul {{ margin: 10px 0 0; padding-left: 18px; }}
+    .sources-fold li {{ margin-bottom: 5px; line-height: 1.4; }}
+    .sources-fold a {{ color: var(--accent); text-decoration: none; }}
+    .sources-fold a:hover {{ text-decoration: underline; }}
+    .src-tag {{ opacity: 0.7; font-size: 12px; }}
     footer {{
-      margin-top: 32px;
+      margin-top: 28px;
       text-align: center;
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--muted);
     }}
   </style>
@@ -379,46 +393,51 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
 <body>
   <div class="wrap">
     <header>
-      <div>
-        <h1>📰 每日情报早报</h1>
-        <p class="subtitle">日期：{date_str} · 更新时间：{fetched_at}</p>
-      </div>
-      <div class="stats">
-        <div class="stat"><strong>{stats['sources_ok']}/{stats['sources_total']}</strong> 信息源连通</div>
-        <div class="stat"><strong>{stats['items_total']}</strong> 条今日动态</div>
-      </div>
+      <h1>📰 每日中文简报</h1>
+      <p class="subtitle">{date_str} · 更新于 {fetched_at} · 已浓缩 {stats['items_total']} 条动态</p>
     </header>
 
     {highlights_html}
 
+    <h2 class="divider-title">📋 分栏目中文速览</h2>
     <div class="toolbar">
       <div class="filters">{''.join(filter_btns)}</div>
-      <input id="searchBox" type="search" placeholder="输入关键词实时筛选…" />
+      <input id="searchBox" type="search" placeholder="搜索中文关键词…" />
     </div>
 
-    <main class="grid" id="cardsGrid">
-      {''.join(item_cards)}
+    <main id="briefContainer">
+      {''.join(sections_html)}
     </main>
 
-    {err_html}
+    <details class="sources-fold">
+      <summary>📎 展开核对原始出处链接（共 {len(source_links_html)} 条，默认收起）</summary>
+      <ul>{''.join(source_links_html)}</ul>
+    </details>
 
-    <footer>
-      由本地小助理 Daily Web &amp; X Scout 生成 · 所有数据仅保存在你的电脑里
-    </footer>
+    <footer>由 Daily Web &amp; X Scout 自动总结生成 · 读完就走，省时省心</footer>
   </div>
 
   <script>
     const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('#cardsGrid .card');
+    const sections = document.querySelectorAll('.cat-section');
     const searchBox = document.getElementById('searchBox');
     let currentCat = 'all';
 
     function applyFilter() {{
       const q = (searchBox.value || '').trim().toLowerCase();
-      cards.forEach(card => {{
-        const matchCat = currentCat === 'all' || card.dataset.cat === currentCat;
-        const matchQ = !q || (card.dataset.search || '').includes(q);
-        card.classList.toggle('hidden', !(matchCat && matchQ));
+      sections.forEach(sec => {{
+        const matchCat = currentCat === 'all' || sec.dataset.cat === currentCat;
+        if (!matchCat) {{
+          sec.classList.add('hidden');
+          return;
+        }}
+        let visibleCount = 0;
+        sec.querySelectorAll('.brief-item').forEach(item => {{
+          const matchQ = !q || (item.dataset.search || '').includes(q);
+          item.classList.toggle('hidden', !matchQ);
+          if (matchQ) visibleCount++;
+        }});
+        sec.classList.toggle('hidden', visibleCount === 0);
       }});
     }}
 
@@ -439,7 +458,7 @@ def build_html(payload: dict[str, Any], summary_data: dict[str, Any] | None = No
 
 def main() -> int:
     ensure_utf8_stdout()
-    parser = argparse.ArgumentParser(description="生成本地 HTML 早报")
+    parser = argparse.ArgumentParser(description="生成纯中文简报式 HTML 早报")
     parser.add_argument("--date", help="指定日期 YYYY-MM-DD（默认最新一天）")
     parser.add_argument("--open", action="store_true", help="生成后用默认浏览器打开")
     args = parser.parse_args()
@@ -461,7 +480,7 @@ def main() -> int:
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     out_path = REPORTS_DIR / f"daily_{payload['date']}.html"
     out_path.write_text(build_html(payload, summary_data), encoding="utf-8")
-    print(f"早报网页已生成：{out_path}")
+    print(f"纯中文简报已生成：{out_path}")
 
     if args.open:
         webbrowser.open(out_path.as_uri())
