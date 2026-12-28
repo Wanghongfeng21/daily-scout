@@ -47,47 +47,61 @@ def detect_provider(api_key: str) -> tuple[str, str]:
     if base_url and model:
         return base_url, model
 
-    # Google Gemini Key 常见前缀 AIza...
-    if api_key.startswith("AIza"):
+    # DeepSeek / OpenAI 常见前缀 sk-...
+    if api_key.startswith("sk-"):
         return (
-            base_url or "https://generativelanguage.googleapis.com/v1beta/openai",
-            model or "gemini-3.5-flash-lite",
+            base_url or "https://api.deepseek.com",
+            model or "deepseek-chat",
         )
-    # 其余默认按 DeepSeek（国内便宜稳定）
+    # 其余（兼容 Google AI Studio 旧版 AIza... 及新版 Gemini API Key 前缀）默认走 Gemini
     return (
-        base_url or "https://api.deepseek.com",
-        model or "deepseek-chat",
+        base_url or "https://generativelanguage.googleapis.com/v1beta/openai",
+        model or "gemini-3.5-flash-lite",
     )
 
 
 def call_chat_json(base_url: str, model: str, api_key: str, system_prompt: str, user_prompt: str) -> dict[str, Any]:
     url = base_url if base_url.endswith("/chat/completions") else f"{base_url}/chat/completions"
-    body = {
-        "model": model,
-        "temperature": 0.3,
-        "response_format": {"type": "json_object"},
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_prompt},
-        ],
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {api_key}",
-            "User-Agent": "DailyScout/1.0",
-        },
-        method="POST",
-    )
-    ctx = ssl.create_default_context()
-    with urllib.request.urlopen(req, timeout=90, context=ctx) as resp:
-        raw = json.loads(resp.read().decode("utf-8"))
-    content = raw["choices"][0]["message"]["content"].strip()
-    # 容错剥离 ```json ... ``` 包裹
-    content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.I).strip()
-    return json.loads(content)
+
+    def _send(use_json_mode: bool) -> dict[str, Any]:
+        body: dict[str, Any] = {
+            "model": model,
+            "temperature": 0.3,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+        }
+        if use_json_mode:
+            body["response_format"] = {"type": "json_object"}
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {api_key}",
+                "User-Agent": "DailyScout/1.0",
+            },
+            method="POST",
+        )
+        ctx = ssl.create_default_context()
+        with urllib.request.urlopen(req, timeout=90, context=ctx) as resp:
+            raw = json.loads(resp.read().decode("utf-8"))
+        content = raw["choices"][0]["message"]["content"].strip()
+        content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.I).strip()
+        return json.loads(content)
+
+    try:
+        return _send(True)
+    except urllib.error.HTTPError as exc:
+        err_body = ""
+        try:
+            err_body = exc.read().decode("utf-8", errors="replace")[:300]
+        except Exception:
+            pass
+        if exc.code == 400 and "response_format" in err_body.lower():
+            return _send(False)
+        raise RuntimeError(f"HTTP {exc.code}: {err_body}") from exc
 
 
 def has_chinese(text: str) -> bool:
@@ -149,7 +163,11 @@ def main() -> int:
         '{"intro": "用2句大白话概括今天全球大事焦点", "highlights": [{"category_label": "𝕏 X 热点", "title": "精炼吸睛中文标题", "summary": "2句大白话讲清发生了什么+为什么值得关注", "url": "必须原样复制对应原文URL"}]}\n\n'
         + "\n".join(digest_lines[:150])
     )
-    hl_result = call_chat_json(base_url, model, api_key, hl_sys, hl_user)
+    try:
+        hl_result = call_chat_json(base_url, model, api_key, hl_sys, hl_user)
+    except Exception as exc:
+        print(f"生成顶部中文精选失败（将继续尝试单条翻译或保留网页发布）：{exc}")
+        hl_result = {"intro": "", "highlights": []}
 
     # 第二步：把所有非中文条目分批翻成中文标题 + 一句话中文人话总结
     non_zh = [it for it in items if not has_chinese(it.get("title", ""))]
@@ -194,6 +212,9 @@ def main() -> int:
         "highlights": hl_result.get("highlights", []),
         "items_zh": items_zh,
     }
+    if not out_data["highlights"] and not out_data["items_zh"]:
+        print("本次自动中文总结未产出有效内容，已跳过写入 summary 文件（不覆盖原有数据）。")
+        return 0
     summary_path.write_text(json.dumps(out_data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"中文精选与翻译已保存：{summary_path}（精选 {len(out_data['highlights'])} 条，翻译 {len(items_zh)} 条）")
     return 0
