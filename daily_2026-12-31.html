@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>每日中文简报 · 2026-12-31</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #4f46e5;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --surface: #181b24;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #2a2f3d;
+        --accent: #818cf8;
+        --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    header { margin-bottom: 22px; }
+    h1 { margin: 0; font-size: 27px; letter-spacing: -0.02em; }
+    .subtitle { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
+    .callout {
+      background: var(--surface);
+      border: 1px dashed var(--accent);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+    }
+    .callout-title { font-weight: 700; margin-bottom: 6px; }
+    .callout p { margin: 0; font-size: 14px; color: var(--muted); }
+    .hl-section { margin-bottom: 28px; }
+    .hl-section h2 { font-size: 20px; margin: 0 0 8px; }
+    .hl-intro {
+      color: var(--text);
+      opacity: 0.88;
+      margin: 0 0 16px;
+      font-size: 14.5px;
+      background: var(--surface);
+      border-left: 4px solid var(--accent);
+      padding: 12px 15px;
+      border-radius: 10px;
+    }
+    .hl-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .hl-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+    }
+    .hl-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .hl-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(79, 70, 229, 0.12);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .hl-card h3 { margin: 0 0 6px; font-size: 16px; line-height: 1.45; }
+    .hl-card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .divider-title {
+      font-size: 18px;
+      margin: 30px 0 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      padding: 8px 0;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 7px; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    #searchBox {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      min-width: 190px;
+      font-size: 13px;
+      outline: none;
+    }
+    .cat-section { margin-bottom: 24px; }
+    .cat-section.hidden { display: none; }
+    .cat-heading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      margin: 0 0 10px;
+    }
+    .cat-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .cat-count {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .brief-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .brief-item {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brief-item:last-child { border-bottom: none; }
+    .brief-item.hidden { display: none; }
+    .brief-title { font-weight: 600; font-size: 14.5px; line-height: 1.45; }
+    .brief-desc { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .brief-src { margin-top: 4px; font-size: 11.5px; color: var(--muted); opacity: 0.72; }
+    .sources-fold {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .sources-fold summary { cursor: pointer; font-weight: 600; }
+    .sources-fold ul { margin: 10px 0 0; padding-left: 18px; }
+    .sources-fold li { margin-bottom: 5px; line-height: 1.4; }
+    .sources-fold a { color: var(--accent); text-decoration: none; }
+    .sources-fold a:hover { text-decoration: underline; }
+    .src-tag { opacity: 0.7; font-size: 12px; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+    <div style="position:sticky;top:0;z-index:99;background:rgba(15,17,23,0.92);backdrop-filter:blur(8px);padding:10px 16px;border-bottom:1px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+      <a href="./index.html" onclick="this.href='./index.html?t='+Date.now()" style="color:#a5b4fc;text-decoration:none;font-weight:600;font-size:14px;">← 返回全部早报</a>
+      <button type="button" onclick="location.replace(location.pathname+'?t='+Date.now())" style="background:rgba(129,140,248,0.18);color:#e0e7ff;border:1px solid rgba(129,140,248,0.45);border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600;cursor:pointer;">🔄 刷新</button>
+    </div>
+    
+  <div class="wrap">
+    <header>
+      <h1>📰 每日中文简报</h1>
+      <p class="subtitle">2026-12-31 · 更新于 2026-12-31 11:42:52 · 已浓缩 151 条动态</p>
+    </header>
+
+    
+        <section class="hl-section">
+          <h2>✨ 今日必看总结（3 分钟读完）</h2>
+          <p class="hl-intro">今天全球大事件聚焦于AI圈高管言论争议与安全漏洞频发，同时加密货币与国际局势持续震荡。各大科技巨头在安全、隐私及合规上面临严峻大考。</p>
+          <div class="hl-grid">
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">1</span>
+                    <span class="badge">𝕏 X 热点</span>
+                  </div>
+                  <h3>Coinbase高管开源中本聪比特币账本</h3>
+                  <p>Coinbase高管在链上开源了据称与中本聪相关的比特币活动账本，引发加密社区对早期BTC分布的大讨论。这有助于进一步厘清比特币历史，对理解加密货币的早期演进有重要价值。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">2</span>
+                    <span class="badge">𝕏 X 热点</span>
+                  </div>
+                  <h3>马斯克自曝SpaceX曾用Claude训练Grok</h3>
+                  <p>有报道称SpaceX员工曾秘密使用Anthropic的Claude模型训练Grok，引发行业围观。马斯克随后回应并确认了长期合作与相关风波，凸显了大模型厂商间既竞争又依赖的微妙关系。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">3</span>
+                    <span class="badge">🤖 AI / 科技</span>
+                  </div>
+                  <h3>摩尔线程发布MTT S180显卡</h3>
+                  <p>摩尔线程正式发布国产化千亿模型本地推理显卡MTT S180，拥有96GB显存并支持首款国产硬件光追。标志着国产算力在软硬件全链条打通上迈出了坚实的一大步。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">4</span>
+                    <span class="badge">🤖 AI / 科技</span>
+                  </div>
+                  <h3>FBI介入调查谷歌Gemini代码被盗案</h3>
+                  <p>黑客在圣诞节期间成功窃取了谷歌两款最新Gemini AI模型的底层代码，联邦调查局（FBI）已正式介入。这给高速狂奔的AI大模型行业敲响了极为严峻的网络安全警钟。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">5</span>
+                    <span class="badge">🤖 AI / 科技</span>
+                  </div>
+                  <h3>AI数据中心用电激增致老旧燃煤电厂暂缓退役</h3>
+                  <p>由于AI大模型数据中心对电力的巨大消耗，美国能源部动用紧急权力，下令原定退役的明尼苏达州老旧燃煤电厂“延迟退休”。这反映出AI产业爆发正在对现实世界的能源供给造成沉重压力。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">6</span>
+                    <span class="badge">📈 财经 / 币圈</span>
+                  </div>
+                  <h3>Coinbase证实圣诞节黑客攻击损失8750万美元</h3>
+                  <p>Coinbase官方确认其在圣诞节遭遇重大安全事件，因Solana存款软件存在漏洞被黑客潜伏多时并盗走巨资。这不仅暴露了头部交易所的防范短板，也引发了对加密资产安全的广泛担忧。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">7</span>
+                    <span class="badge">📈 财经 / 币圈</span>
+                  </div>
+                  <h3>Meta AI负责人亚历山大·王泄露音频引发众怒</h3>
+                  <p>Meta AI高管亚历山大·王在泄露音频中用词激烈地称人类“愚蠢”，并预言未来人类将彻底告别工作。该言论引发巨大舆论风暴后他已公开道歉，折射出部分硅谷精英对AI替代人类的极端傲慢。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">8</span>
+                    <span class="badge">🌍 社会热点</span>
+                  </div>
+                  <h3>美军对古巴发动军事打击引发全球震动</h3>
+                  <p>美国军事力量近期对古巴哈瓦那的造船厂等目标发动打击，古巴总统强硬表态绝不向帝国屈服。该事件导致地缘政治局势急剧升温，并对当地能源航运与国际关系造成强烈冲击。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">9</span>
+                    <span class="badge">🌍 社会热点</span>
+                  </div>
+                  <h3>Snapchat达成5亿美元儿童安全诉讼和解</h3>
+                  <p>Snapchat母公司同意支付高达5亿美元以达成美国儿童安全诉讼和解，并将为未成年人增设90分钟每日屏幕使用时间限制。此举标志着社交媒体平台在保护青少年身心健康上面临更严格的法律约束。</p>
+                </article>
+                
+                <article class="hl-card">
+                  <div class="hl-head">
+                    <span class="hl-num">10</span>
+                    <span class="badge">🧰 开源 / AI 玩法</span>
+                  </div>
+                  <h3>Anthropic客户端承认内置设备扫描模组</h3>
+                  <p>Anthropic被爆出在Claude Desktop客户端中内置了类似间谍软件的数据收集模组，甚至会扫描用户的杀毒软件运行情况。面对隐私反弹，其安全策略正遭到用户的信任危机大考。</p>
+                </article>
+                </div>
+        </section>
+        
+
+    <h2 class="divider-title">📋 分栏目中文速览</h2>
+    <div class="toolbar">
+      <div class="filters"><button class="filter-btn active" data-cat="all">全部 (121)</button><button class="filter-btn" data-cat="x_hot">𝕏 X 热点 (36)</button><button class="filter-btn" data-cat="ai_tech">🤖 AI / 科技 (18)</button><button class="filter-btn" data-cat="finance_crypto">📈 财经 / 币圈 (32)</button><button class="filter-btn" data-cat="world_hot">🌍 社会热点 (12)</button><button class="filter-btn" data-cat="oss_ideas">🧰 开源 / AI 玩法 (23)</button></div>
+      <input id="searchBox" type="search" placeholder="搜索中文关键词…" />
+    </div>
+
+    <main id="briefContainer">
+      
+            <section class="cat-section" data-cat="x_hot" style="--accent: #0ea5e9">
+              <h3 class="cat-heading"><span class="cat-dot"></span>𝕏 X 热点<span class="cat-count">36 条</span></h3>
+              <div class="brief-list">
+                <div class="brief-item" data-search="加密税务平台bitcoin.tax遭遇安全事件，用户账户及交易数据或已泄露 - tradingview 加密税务平台bitcoin.tax遭遇安全事件，用户账户及交易数据或已泄露 tradingview x 中文圈热议">
+                  <div class="brief-title">加密税务平台Bitcoin.Tax遭遇安全事件，用户账户及交易数据或已泄露 - TradingView</div>
+                  <p class="brief-desc">加密税务平台Bitcoin.Tax遭遇安全事件，用户账户及交易数据或已泄露 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="在美联储发表评论后，黄金支持者schiff称比特币为法币 - panews 在美联储发表评论后，黄金支持者schiff称比特币为法币 panews x 中文圈热议">
+                  <div class="brief-title">在美联储发表评论后，黄金支持者Schiff称比特币为法币 - PANews</div>
+                  <p class="brief-desc">在美联储发表评论后，黄金支持者Schiff称比特币为法币 PANews</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="x 平台在涉 27.7 万美元比特币机器人骗局诉讼中胜诉 - cryptorank x 平台在涉 27.7 万美元比特币机器人骗局诉讼中胜诉 cryptorank x 中文圈热议">
+                  <div class="brief-title">X 平台在涉 27.7 万美元比特币机器人骗局诉讼中胜诉 - CryptoRank</div>
+                  <p class="brief-desc">X 平台在涉 27.7 万美元比特币机器人骗局诉讼中胜诉 CryptoRank</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="《鬼灭之刃》ai同人电影遭索尼下架，x平台视频同步被禁 - 18183游戏网 《鬼灭之刃》ai同人电影遭索尼下架，x平台视频同步被禁 18183游戏网 x 中文圈热议">
+                  <div class="brief-title">《鬼灭之刃》AI同人电影遭索尼下架，X平台视频同步被禁 - 18183游戏网</div>
+                  <p class="brief-desc">《鬼灭之刃》AI同人电影遭索尼下架，X平台视频同步被禁 18183游戏网</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="coinbase高管开源中本聪比特币链上活动账本，称关联btc约111.67万枚 - tradingview coinbase高管开源中本聪比特币链上活动账本，称关联btc约111.67万枚 tradingview x 中文圈热议">
+                  <div class="brief-title">Coinbase高管开源中本聪比特币链上活动账本，称关联BTC约111.67万枚 - TradingView</div>
+                  <p class="brief-desc">Coinbase高管开源中本聪比特币链上活动账本，称关联BTC约111.67万枚 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="glassnode：比特币目前已深入周期底部区域，价格明显低于200周均线 - tradingview glassnode：比特币目前已深入周期底部区域，价格明显低于200周均线 tradingview x 中文圈热议">
+                  <div class="brief-title">Glassnode：比特币目前已深入周期底部区域，价格明显低于200周均线 - TradingView</div>
+                  <p class="brief-desc">Glassnode：比特币目前已深入周期底部区域，价格明显低于200周均线 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="分析师：比特币现货etf今年累计净流出13.35万枚btc，创最差年度表现 - tradingview 分析师：比特币现货etf今年累计净流出13.35万枚btc，创最差年度表现 tradingview x 中文圈热议">
+                  <div class="brief-title">分析师：比特币现货ETF今年累计净流出13.35万枚BTC，创最差年度表现 - TradingView</div>
+                  <p class="brief-desc">分析师：比特币现货ETF今年累计净流出13.35万枚BTC，创最差年度表现 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="数据：富达年内增持比特币财库公司strive股份71%至1224万股，现值1.44亿美元 - tradingview 数据：富达年内增持比特币财库公司strive股份71%至1224万股，现值1.44亿美元 tradingview x 中文圈热议">
+                  <div class="brief-title">数据：富达年内增持比特币财库公司Strive股份71%至1224万股，现值1.44亿美元 - TradingView</div>
+                  <p class="brief-desc">数据：富达年内增持比特币财库公司Strive股份71%至1224万股，现值1.44亿美元 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="分析师：比特币现货etf今年累计净流出13.35万枚btc，创最差年度表现 - tradingview 分析师：比特币现货etf今年累计净流出13.35万枚btc，创最差年度表现 tradingview x 中文圈热议">
+                  <div class="brief-title">分析师：比特币现货ETF今年累计净流出13.35万枚BTC，创最差年度表现 - TradingView</div>
+                  <p class="brief-desc">分析师：比特币现货ETF今年累计净流出13.35万枚BTC，创最差年度表现 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="新浪网· - 新浪网 新浪网· 新浪网 x 中文圈热议">
+                  <div class="brief-title">新浪网· - 新浪网</div>
+                  <p class="brief-desc">新浪网· 新浪网</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="glassnode：贝莱德比特币现货etf期权交易量已接近整个加密期权市场 - tradingview glassnode：贝莱德比特币现货etf期权交易量已接近整个加密期权市场 tradingview x 中文圈热议">
+                  <div class="brief-title">Glassnode：贝莱德比特币现货ETF期权交易量已接近整个加密期权市场 - TradingView</div>
+                  <p class="brief-desc">Glassnode：贝莱德比特币现货ETF期权交易量已接近整个加密期权市场 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="微软ai负责人：人类正面临有史以来最大的挑战，2027年最重要是确保超级智能的安全、对齐与可控 - tradingview 微软ai负责人：人类正面临有史以来最大的挑战，2027年最重要是确保超级智能的安全、对齐与可控 tradingview x 中文圈热议">
+                  <div class="brief-title">微软AI负责人：人类正面临有史以来最大的挑战，2027年最重要是确保超级智能的安全、对齐与可控 - TradingView</div>
+                  <p class="brief-desc">微软AI负责人：人类正面临有史以来最大的挑战，2027年最重要是确保超级智能的安全、对齐与可控 TradingView</p>
+                  <div class="brief-src">来源：X 中文圈热议</div>
+                </div>
+                
+                <div class="brief-item" data-search="anthropic 2024年末风波：阿莫代尔的年终宣言遭批，开发者苦日子将持续到2025 anthropic年底陷入舆论漩涡，其负责人的年终宣言被指毫无用处，开发者在2025年或将继续面临困境。 x 科技与 ai 官宣">
+                  <div class="brief-title">Anthropic 2024年末风波：阿莫代尔的年终宣言遭批，开发者苦日子将持续到2025</div>
+                  <p class="brief-desc">Anthropic年底陷入舆论漩涡，其负责人的年终宣言被指毫无用处，开发者在2025年或将继续面临困境。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="马斯克透露特斯拉与 anthropic 达成长期合作 在爆出 spacex 曾用 claude 训练 grok 的消息后，马斯克公开了特斯拉与 anthropic 的长期合作关系。 x 科技与 ai 官宣">
+                  <div class="brief-title">马斯克透露特斯拉与 Anthropic 达成长期合作</div>
+                  <p class="brief-desc">在爆出 SpaceX 曾用 Claude 训练 Grok 的消息后，马斯克公开了特斯拉与 Anthropic 的长期合作关系。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="消息称 spacex 曾使用 anthropic 的 ai 模型训练 grok 报道称 spacex 偷偷使用 anthropic 的 claude 模型来训练自家的 grok ai，引发关注。 x 科技与 ai 官宣">
+                  <div class="brief-title">消息称 SpaceX 曾使用 Anthropic 的 AI 模型训练 Grok</div>
+                  <p class="brief-desc">报道称 SpaceX 偷偷使用 Anthropic 的 Claude 模型来训练自家的 Grok AI，引发关注。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="马斯克称已投入超120万张 blackwell 芯片，英伟达今年股价大跌 马斯克透露旗下拥有超 120 万张运行中的 blackwell 芯片，英伟达今年股价则遭遇滑铁卢。 x 科技与 ai 官宣">
+                  <div class="brief-title">马斯克称已投入超120万张 Blackwell 芯片，英伟达今年股价大跌</div>
+                  <p class="brief-desc">马斯克透露旗下拥有超 120 万张运行中的 Blackwell 芯片，英伟达今年股价则遭遇滑铁卢。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="meta ai 负责人亚历山大·王的不当言论引发网络风暴 meta ai 负责人 alexandr wang 的挑衅性言论在网络上引发了巨大的争议和声讨。 x 科技与 ai 官宣">
+                  <div class="brief-title">Meta AI 负责人亚历山大·王的不当言论引发网络风暴</div>
+                  <p class="brief-desc">Meta AI 负责人 Alexandr Wang 的挑衅性言论在网络上引发了巨大的争议和声讨。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="马斯克在 cybercab 大规模推出之际回击 fsd 批评者 随着 cybercab 的大规模铺开，马斯克再度回击了特斯拉 fsd 的长期批评者丹·奥多德。 x 科技与 ai 官宣">
+                  <div class="brief-title">马斯克在 Cybercab 大规模推出之际回击 FSD 批评者</div>
+                  <p class="brief-desc">随着 Cybercab 的大规模铺开，马斯克再度回击了特斯拉 FSD 的长期批评者丹·奥多德。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="马斯克怒喷纽约时报：报道称其工程师涉嫌抄袭竞争对手 ai 针对纽约时报关于其工程师被抓包复制竞争对手 ai 的报道，马斯克愤怒开麦进行驳斥。 x 科技与 ai 官宣">
+                  <div class="brief-title">马斯克怒喷纽约时报：报道称其工程师涉嫌抄袭竞争对手 AI</div>
+                  <p class="brief-desc">针对纽约时报关于其工程师被抓包复制竞争对手 AI 的报道，马斯克愤怒开麦进行驳斥。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="“我切断了他们”：马斯克回应关于 claude 与 grok 的报道 马斯克发声回应了关于旗下公司使用 claude 训练 grok 的相关报道。 x 科技与 ai 官宣">
+                  <div class="brief-title">“我切断了他们”：马斯克回应关于 Claude 与 Grok 的报道</div>
+                  <p class="brief-desc">马斯克发声回应了关于旗下公司使用 Claude 训练 Grok 的相关报道。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="老牌杂货店在谷歌搜索苹果相关词条中依然名列前茅 labonne&#x27;s markets 杂货店在谷歌搜索“苹果”时依然能排到很好的位置。 x 科技与 ai 官宣">
+                  <div class="brief-title">老牌杂货店在谷歌搜索苹果相关词条中依然名列前茅</div>
+                  <p class="brief-desc">LaBonne&#x27;s Markets 杂货店在谷歌搜索“苹果”时依然能排到很好的位置。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="meta ai 负责人 alexandr wang 因泄露音频中称人类“愚蠢”而道歉 在流出的音频中称人类“愚蠢”并使用侮辱性词汇后，meta ai 负责人公开道歉。 x 科技与 ai 官宣">
+                  <div class="brief-title">Meta AI 负责人 Alexandr Wang 因泄露音频中称人类“愚蠢”而道歉</div>
+                  <p class="brief-desc">在流出的音频中称人类“愚蠢”并使用侮辱性词汇后，Meta AI 负责人公开道歉。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="应对年末黑客攻击浪潮，韩国各大银行收紧网络防御 面对年底频发的网络攻击，韩国金融机构纷纷升级并收紧了网络安全防御措施。 x 科技与 ai 官宣">
+                  <div class="brief-title">应对年末黑客攻击浪潮，韩国各大银行收紧网络防御</div>
+                  <p class="brief-desc">面对年底频发的网络攻击，韩国金融机构纷纷升级并收紧了网络安全防御措施。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="anthropic 呼吁全面升级 ai 安全：模型若能被盗，领先毫无意义 anthropic ceo 强调保护 ai 模型防盗的重要性，并呼吁行业进行彻底的安全整改。 x 科技与 ai 官宣">
+                  <div class="brief-title">Anthropic 呼吁全面升级 AI 安全：模型若能被盗，领先毫无意义</div>
+                  <p class="brief-desc">Anthropic CEO 强调保护 AI 模型防盗的重要性，并呼吁行业进行彻底的安全整改。</p>
+                  <div class="brief-src">来源：X 科技与 AI 官宣</div>
+                </div>
+                
+                <div class="brief-item" data-search="sportskeeda 撤回梅拉尼娅·特朗普“伴游”不实报道 在遭遇强烈抵制后，媒体 sportskeeda 删除了关于梅拉尼娅·特朗普的不实文章。 x 财经与币圈大事件">
+                  <div class="brief-title">Sportskeeda 撤回梅拉尼娅·特朗普“伴游”不实报道</div>
+                  <p class="brief-desc">在遭遇强烈抵制后，媒体 Sportskeeda 删除了关于梅拉尼娅·特朗普的不实文章。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="以太坊密码学家警告：比特币量子升级计划或遭曲线攻击 有以太坊密码学家指出，比特币未来的量子升级规划中可能存在潜在的安全漏洞。 x 财经与币圈大事件">
+                  <div class="brief-title">以太坊密码学家警告：比特币量子升级计划或遭曲线攻击</div>
+                  <p class="brief-desc">有以太坊密码学家指出，比特币未来的量子升级规划中可能存在潜在的安全漏洞。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="比特币一月迎来50%涨幅？分析师发现熟悉的技术形态 有加密分析师在图表中发现了历史相似形态，预测比特币可能在1月迎来大幅上涨。 x 财经与币圈大事件">
+                  <div class="brief-title">比特币一月迎来50%涨幅？分析师发现熟悉的技术形态</div>
+                  <p class="brief-desc">有加密分析师在图表中发现了历史相似形态，预测比特币可能在1月迎来大幅上涨。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="美国国会对美军打击古巴事件反应持续发酵 华盛顿政界对美国针对古巴的军事打击行动产生了持续且复杂的政治反应。 x 财经与币圈大事件">
+                  <div class="brief-title">美国国会对美军打击古巴事件反应持续发酵</div>
+                  <p class="brief-desc">华盛顿政界对美国针对古巴的军事打击行动产生了持续且复杂的政治反应。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="特朗普在古巴政策的“显而易见”问题上面对追问显露难色 面对关于古巴局势的尖锐提问，特朗普在回答时表现得有些吃力。 x 财经与币圈大事件">
+                  <div class="brief-title">特朗普在古巴政策的“显而易见”问题上面对追问显露难色</div>
+                  <p class="brief-desc">面对关于古巴局势的尖锐提问，特朗普在回答时表现得有些吃力。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="x 平台未经证实的传闻称中本聪曾用 ps3 挖比特币 社交平台上流传着一种未证实的新说法，称比特币创造者中本聪当年曾利用索尼 playstation 3 挖矿。 x 财经与币圈大事件">
+                  <div class="brief-title">X 平台未经证实的传闻称中本聪曾用 PS3 挖比特币</div>
+                  <p class="brief-desc">社交平台上流传着一种未证实的新说法，称比特币创造者中本聪当年曾利用索尼 PlayStation 3 挖矿。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="阿塞拜疆议会通过新法：禁止企业接受比特币支付 阿塞拜疆立法禁止当地企业接受比特币等加密货币支付，进一步收紧监管。 x 财经与币圈大事件">
+                  <div class="brief-title">阿塞拜疆议会通过新法：禁止企业接受比特币支付</div>
+                  <p class="brief-desc">阿塞拜疆立法禁止当地企业接受比特币等加密货币支付，进一步收紧监管。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="ai 驱动的加密货币曲线突破宣称引发关注 市场上出现了一些声称利用人工智能在加密货币交易中取得技术突破的说法。 x 财经与币圈大事件">
+                  <div class="brief-title">AI 驱动的加密货币曲线突破宣称引发关注</div>
+                  <p class="brief-desc">市场上出现了一些声称利用人工智能在加密货币交易中取得技术突破的说法。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="国际社会对特朗普宣布美军空袭古巴作出强烈反应 特朗普宣布对古巴实施军事打击后，世界各国和国际组织纷纷表态并高度关注。 x 财经与币圈大事件">
+                  <div class="brief-title">国际社会对特朗普宣布美军空袭古巴作出强烈反应</div>
+                  <p class="brief-desc">特朗普宣布对古巴实施军事打击后，世界各国和国际组织纷纷表态并高度关注。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="伊朗官员谴责美国袭击古巴，警告其构成“紧急威胁” 伊朗官方强烈谴责美军对古巴的军事行动，并警告此举严重威胁地区与全球和平。 x 财经与币圈大事件">
+                  <div class="brief-title">伊朗官员谴责美国袭击古巴，警告其构成“紧急威胁”</div>
+                  <p class="brief-desc">伊朗官方强烈谴责美军对古巴的军事行动，并警告此举严重威胁地区与全球和平。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="《洛杉矶时报》吐槽特朗普政策导致走私客生意惨淡 美媒报道称在特朗普的强力边境政策下，人类偷渡走私贩的“业务”受到了严重打击。 x 财经与币圈大事件">
+                  <div class="brief-title">《洛杉矶时报》吐槽特朗普政策导致走私客生意惨淡</div>
+                  <p class="brief-desc">美媒报道称在特朗普的强力边境政策下，人类偷渡走私贩的“业务”受到了严重打击。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                
+                <div class="brief-item" data-search="伊朗伊斯兰革命卫队：特朗普政府已彻底脱离现实 伊朗革命卫队公开批评美国现政府的对外决策，称其已经完全失去了理智。 x 财经与币圈大事件">
+                  <div class="brief-title">伊朗伊斯兰革命卫队：特朗普政府已彻底脱离现实</div>
+                  <p class="brief-desc">伊朗革命卫队公开批评美国现政府的对外决策，称其已经完全失去了理智。</p>
+                  <div class="brief-src">来源：X 财经与币圈大事件</div>
+                </div>
+                </div>
+            </section>
+            
+            <section class="cat-section" data-cat="ai_tech" style="--accent: #4f46e5">
+              <h3 class="cat-heading"><span class="cat-dot"></span>🤖 AI / 科技<span class="cat-count">18 条</span></h3>
+              <div class="brief-list">
+                <div class="brief-item" data-search="计算机，请帮个忙 一篇关于计算机交互或相关技术的探讨文章。 hacker news 热门">
+                  <div class="brief-title">计算机，请帮个忙</div>
+                  <p class="brief-desc">一篇关于计算机交互或相关技术的探讨文章。</p>
+                  <div class="brief-src">来源：Hacker News 热门</div>
+                </div>
+                
+                <div class="brief-item" data-search="anthropic 将间谍软件 umber finch 替换为了另一款：glistening summit anthropic 内部或其相关监控工具进行了更迭，用新软件替换了旧的同类工具。 hacker news 热门">
+                  <div class="brief-title">Anthropic 将间谍软件 Umber Finch 替换为了另一款：Glistening Summit</div>
+                  <p class="brief-desc">Anthropic 内部或其相关监控工具进行了更迭，用新软件替换了旧的同类工具。</p>
+                  <div class="brief-src">来源：Hacker News 热门</div>
+                </div>
+                
+                <div class="brief-item" data-search="如何在 steamos 上安装 anubis 一份针对 steamos 系统的软件安装与配置指南。 hacker news 热门">
+                  <div class="brief-title">如何在 SteamOS 上安装 Anubis</div>
+                  <p class="brief-desc">一份针对 SteamOS 系统的软件安装与配置指南。</p>
+                  <div class="brief-src">来源：Hacker News 热门</div>
+                </div>
+                
+                <div class="brief-item" data-search="美国国家标准与技术研究院（nist）：密码算法过渡指南 nist 发布了关于密码学算法更新与安全过渡的官方技术指导。 hacker news 热门">
+                  <div class="brief-title">美国国家标准与技术研究院（NIST）：密码算法过渡指南</div>
+                  <p class="brief-desc">NIST 发布了关于密码学算法更新与安全过渡的官方技术指导。</p>
+                  <div class="brief-src">来源：Hacker News 热门</div>
+                </div>
+                
+                <div class="brief-item" data-search="在索尼 playstation 2 上运行 windows nt 极客通过技术手段成功在经典的 ps2 游戏机上跑起了 windows nt 操作系统。 hacker news 热门">
+                  <div class="brief-title">在索尼 PlayStation 2 上运行 Windows NT</div>
+                  <p class="brief-desc">极客通过技术手段成功在经典的 PS2 游戏机上跑起了 Windows NT 操作系统。</p>
+                  <div class="brief-src">来源：Hacker News 热门</div>
+                </div>
+                
+                <div class="brief-item" data-search="当 ai 模型偏爱人类强烈拒绝的内容：开放域中的修正探讨 探讨了在开放式场景下，ai 模型生成的偏好有时会与人类的核心价值观相违背及修正方法。 hacker news 热门">
+                  <div class="brief-title">当 AI 模型偏爱人类强烈拒绝的内容：开放域中的修正探讨</div>
+                  <p class="brief-desc">探讨了在开放式场景下，AI 模型生成的偏好有时会与人类的核心价值观相违背及修正方法。</p>
+                  <div class="brief-src">来源：Hacker News 热门</div>
+                </div>
+                
+                <div class="brief-item" data-search="何志奇回忆比亚迪造跑车十七年：从 s8 到腾势 z，中间没什么捷径 29 日腾势 z 上市当晚，比亚迪股份有限公司执行副总裁何志奇在微博发长文，回忆了比亚迪长达十七年的造跑车之路。 根据介绍，比亚迪 2009 年推出了 国内首款硬顶敞篷轿跑 s8 ，“把当时海外品牌攥了很久的技术门槛，撬开了一个口子”。 据it之家了解，比亚迪 s8 于 2009 年 7 月中下旬上市，厂商指导价为 16.58-20.68 万。该车长宽高为 4490/2020/1405mm，轴距为 2520mm。采用完全回收的两段式折叠硬顶，只需 25 秒钟就能实现关闭或开启，开合采用电子控制、液压动力完成，只要按下中… it之家">
+                  <div class="brief-title">何志奇回忆比亚迪造跑车十七年：从 S8 到腾势 Z，中间没什么捷径</div>
+                  <p class="brief-desc">29 日腾势 Z 上市当晚，比亚迪股份有限公司执行副总裁何志奇在微博发长文，回忆了比亚迪长达十七年的造跑车之路。 根据介绍，比亚迪 2009 年推出了 国内首款硬顶敞篷轿跑 S8 ，“把当时海外品牌攥了很久的技术门槛，撬开了一个口子”。 据IT之家了解，比亚迪 S8 于 2009 年 7 月中下旬上市，厂商指导价为 16.58-20.68 万。该车长宽高为 4490/2020/1405mm，轴距为 2520mm。采用完全回收的两段式折叠硬顶，只需 25 秒钟就能实现关闭或开启，开合采用电子控制、液压动力完成，只要按下中…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究 据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究发布 2027 年人工智能十大趋势 。 it之家附 2027 年人工智能十大趋势主要内容如下： 算力结构分化 ：超大规模训练超集中与推理下沉并行，能源和基础设施约束日益凸显 高质量数据建设持续推进 ：数据体系从静态语料走向动态闭环，促进有效… it之家">
+                  <div class="brief-title">2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究</div>
+                  <p class="brief-desc">据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究发布 2027 年人工智能十大趋势 。 IT之家附 2027 年人工智能十大趋势主要内容如下： 算力结构分化 ：超大规模训练超集中与推理下沉并行，能源和基础设施约束日益凸显 高质量数据建设持续推进 ：数据体系从静态语料走向动态闭环，促进有效…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="曝某厂“中杯 / 大杯 / 大大杯”红色版明年春节前上线，网友猜测小米 18 系列 @数码闲聊站 今天（31 日）上午爆料称，某厂“中杯 / 大杯 / 大大杯”的 红色版机型 即将上线。 随后，该博主在评论区回复网友问时披露，新机将在 明年春节前 上线，此次推出的正是“新年色”。结合其爆料习惯，该系列机型预计为小米旗下；网友也猜测具体机型将分别对应 小米 18 / 小米 18 pro / 小米 18 pro max 。 值得一提的是，今年 11 月，小米 18 pro / pro max 手机在海外发布，提供了此前国内未发布的红色机身。更早之前的 9 月，小米 18 fold“中折叠”手机则带来了西野… it之家">
+                  <div class="brief-title">曝某厂“中杯 / 大杯 / 大大杯”红色版明年春节前上线，网友猜测小米 18 系列</div>
+                  <p class="brief-desc">@数码闲聊站 今天（31 日）上午爆料称，某厂“中杯 / 大杯 / 大大杯”的 红色版机型 即将上线。 随后，该博主在评论区回复网友问时披露，新机将在 明年春节前 上线，此次推出的正是“新年色”。结合其爆料习惯，该系列机型预计为小米旗下；网友也猜测具体机型将分别对应 小米 18 / 小米 18 Pro / 小米 18 Pro Max 。 值得一提的是，今年 11 月，小米 18 Pro / Pro Max 手机在海外发布，提供了此前国内未发布的红色机身。更早之前的 9 月，小米 18 Fold“中折叠”手机则带来了西野…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="红金贺新春：xbox 无线控制器 - 金焰之耀特别版国行预售，558 元 microsoft（微软）xbox 昨日宣布，xbox 无线控制器 - 金焰之耀特别版已启动预售。 这一农历新年纪念型号是 breaker 系列的第四款产品（前三款为冰霜之影、风暴之刃、琉璃之心），延续了系列的抽象迷彩风格， 面盖融合热烈鲜明的红色和闪耀的金属金色碎片 ， 搭配金色金属 d-pad 方向键和石榴红橡胶握把 。 xbox 无线控制器 - 金焰之耀特别版 国行售价 558 元人民币 （全球建议零售价 79.99 美元，现汇率约合 534 元人民币）， 将于 2027 年 1 月 26 日（农历腊月十九）开始… it之家">
+                  <div class="brief-title">红金贺新春：XBOX 无线控制器 - 金焰之耀特别版国行预售，558 元</div>
+                  <p class="brief-desc">Microsoft（微软）XBOX 昨日宣布，XBOX 无线控制器 - 金焰之耀特别版已启动预售。 这一农历新年纪念型号是 Breaker 系列的第四款产品（前三款为冰霜之影、风暴之刃、琉璃之心），延续了系列的抽象迷彩风格， 面盖融合热烈鲜明的红色和闪耀的金属金色碎片 ， 搭配金色金属 D-Pad 方向键和石榴红橡胶握把 。 XBOX 无线控制器 - 金焰之耀特别版 国行售价 558 元人民币 （全球建议零售价 79.99 美元，现汇率约合 534 元人民币）， 将于 2027 年 1 月 26 日（农历腊月十九）开始…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="rtx 4080/5080 实测：开源 linux 驱动跑出英伟达官方 60% 性能 科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 linux 平台上， 开源英伟达（nvidia）驱动已缩短性能差距，已达到官方约 60% 性能。 it之家援引博文介绍，与 amd、intel 的 mesa 驱动不同，英伟达的官方驱动是闭源的，无法直接并入 linux 内核。为此，社区推出了 nouveau 内核驱动和 nvk 开源 vulkan 驱动，希望替代闭源驱动栈。 本次测试显卡为 geforce rtx 4080（ada）和 geforce rtx 5080（black… it之家">
+                  <div class="brief-title">RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能</div>
+                  <p class="brief-desc">科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上， 开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官方约 60% 性能。 IT之家援引博文介绍，与 AMD、Intel 的 Mesa 驱动不同，英伟达的官方驱动是闭源的，无法直接并入 Linux 内核。为此，社区推出了 Nouveau 内核驱动和 NVK 开源 Vulkan 驱动，希望替代闭源驱动栈。 本次测试显卡为 GeForce RTX 4080（Ada）和 GeForce RTX 5080（Black…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利 富士通 (fujitsu) 社长时田隆仁近日接受《日本经济新闻》采访，他表示企业计划在自 2027 财年开始的五个财年内 向量子计算领域投资 3,000 亿日元 （it之家注：现汇率约合 123.25 亿元人民币） 。 富士通在直到 2035 财年的长期规划中向包含量子计算和人工智能的新兴增长领域编列了 3 万亿日元 （现汇率约合 1,232.49 亿元人民币） 的总体预算。而 2027~2031 财年的 3,000 亿日元量子计算投资预计将覆盖软硬件开发及人员培训。 时田隆仁称 日 本应在量子领域实现技术自主 ，保障… it之家">
+                  <div class="brief-title">富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利</div>
+                  <p class="brief-desc">富士通 (Fujitsu) 社长时田隆仁近日接受《日本经济新闻》采访，他表示企业计划在自 2027 财年开始的五个财年内 向量子计算领域投资 3,000 亿日元 （IT之家注：现汇率约合 123.25 亿元人民币） 。 富士通在直到 2035 财年的长期规划中向包含量子计算和人工智能的新兴增长领域编列了 3 万亿日元 （现汇率约合 1,232.49 亿元人民币） 的总体预算。而 2027~2031 财年的 3,000 亿日元量子计算投资预计将覆盖软硬件开发及人员培训。 时田隆仁称 日 本应在量子领域实现技术自主 ，保障…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="摩尔线程 mtt s180 发布：96gb 显存 + 首款国产硬件光追，支持千亿模型本地推理 12 月 29 日，摩尔线程在 2026 musa 开发者大会（mdc 2026）上，宣布全国产化“庐山”工程。摩尔线程称，这一工程已打通先进算力全链条国产化，覆盖芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群。 大会现场，摩尔线程创始人、董事长兼 ceo 张建中展示了基于“庐山”工程的国产晶圆。 会上，摩尔线程集中发布了十多款新品及解决方案，覆盖消费级显卡、专业卡、数据中心 gpu、超节点与智算集群： 消费级：mtt s180，首张国产光追卡，96gb 显存，支持千亿参数模型本地推理 专业卡：mtt x500，192gb 显… it之家">
+                  <div class="brief-title">摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理</div>
+                  <p class="brief-desc">12 月 29 日，摩尔线程在 2026 MUSA 开发者大会（MDC 2026）上，宣布全国产化“庐山”工程。摩尔线程称，这一工程已打通先进算力全链条国产化，覆盖芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群。 大会现场，摩尔线程创始人、董事长兼 CEO 张建中展示了基于“庐山”工程的国产晶圆。 会上，摩尔线程集中发布了十多款新品及解决方案，覆盖消费级显卡、专业卡、数据中心 GPU、超节点与智算集群： 消费级：MTT S180，首张国产光追卡，96GB 显存，支持千亿参数模型本地推理 专业卡：MTT X500，192GB 显…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="儿童手表不得设置开屏广告、不同品牌可互加好友，新国标明日起实施 据央视新闻报道，明天（2027 年 1 月 1 日）起，《 儿童手表安全技术要求 》将实施。 标准明确： 对增塑剂、多环芳烃、短链氯化石蜡等有害物质有明确限量要求；对电池安全、电磁辐射、表面接触温度、充电安全、阻燃性等指标作出规定， 要求儿童手表在充电时不可操作 。 儿童敏感信息的采集使用、告知及对外提供需取得监护人同意；针对 ai 技术，要求建立内容安全池， 基于人工审核后的固定知识库设置手表问答功能 ；不得预置影响儿童身心健康的游戏、小说等应用程序。 不得设置开屏广告，内置广告应设置显著关闭按钮 ；对具备指纹、人脸… it之家">
+                  <div class="brief-title">儿童手表不得设置开屏广告、不同品牌可互加好友，新国标明日起实施</div>
+                  <p class="brief-desc">据央视新闻报道，明天（2027 年 1 月 1 日）起，《 儿童手表安全技术要求 》将实施。 标准明确： 对增塑剂、多环芳烃、短链氯化石蜡等有害物质有明确限量要求；对电池安全、电磁辐射、表面接触温度、充电安全、阻燃性等指标作出规定， 要求儿童手表在充电时不可操作 。 儿童敏感信息的采集使用、告知及对外提供需取得监护人同意；针对 AI 技术，要求建立内容安全池， 基于人工审核后的固定知识库设置手表问答功能 ；不得预置影响儿童身心健康的游戏、小说等应用程序。 不得设置开屏广告，内置广告应设置显著关闭按钮 ；对具备指纹、人脸…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="高速电子收费车道配套新标准发布：细分 etc 与混合车道，明年 6 月 1 日起实施 市场监管总局（国家标准委）今日公布，《电子收费车道配套设施技术要求》国家标准（gb/t 28968—2026）将自 2027 年 6 月 1 日 起实施。 据官方介绍，此次更新主要体现在三个方面： 细化车道分类及设置 ：将电子收费车道划分为电子不停车收费（etc）专用车道与电子不停车收费、人工收费（etc / mtc）混合车道，明确车道设置位置、宽度与路面要求； 完善收费岛技术要求 ：新增收费岛宽度、高度指标，明确窄岛、模块化装配式收费岛等相关要求； 统一标志标线设置 ：规范收费站预告、etc 指引、收费天棚、岛头标志… it之家">
+                  <div class="brief-title">高速电子收费车道配套新标准发布：细分 ETC 与混合车道，明年 6 月 1 日起实施</div>
+                  <p class="brief-desc">市场监管总局（国家标准委）今日公布，《电子收费车道配套设施技术要求》国家标准（GB/T 28968—2026）将自 2027 年 6 月 1 日 起实施。 据官方介绍，此次更新主要体现在三个方面： 细化车道分类及设置 ：将电子收费车道划分为电子不停车收费（ETC）专用车道与电子不停车收费、人工收费（ETC / MTC）混合车道，明确车道设置位置、宽度与路面要求； 完善收费岛技术要求 ：新增收费岛宽度、高度指标，明确窄岛、模块化装配式收费岛等相关要求； 统一标志标线设置 ：规范收费站预告、ETC 指引、收费天棚、岛头标志…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="ai 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备 美国明尼苏达州谢尔科燃煤电厂的一台机组原定于当地时间 31 日永久退役，却因美国能源部动用紧急权力，不得不 继续待命至明年 3 月 31 日 ，随时准备发电。 据外媒 the next web 报道，ai 数据中心的迅速扩张，是美国能源部作出这一决定的原因之一。 光是在本月，美国共有 5 个州的 6 座燃煤电厂收到类似命令。 除谢尔科电厂外，印第安纳州有 2 座，科罗拉多州、田纳西州和华盛顿州各有 1 座。谷歌趋势数据显示，仅当地时间 30 日一天，美国民众搜索“电网紧急状态”的次数就超过 20 万次。 “紧急状态”在… it之家">
+                  <div class="brief-title">AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备</div>
+                  <p class="brief-desc">美国明尼苏达州谢尔科燃煤电厂的一台机组原定于当地时间 31 日永久退役，却因美国能源部动用紧急权力，不得不 继续待命至明年 3 月 31 日 ，随时准备发电。 据外媒 The Next Web 报道，AI 数据中心的迅速扩张，是美国能源部作出这一决定的原因之一。 光是在本月，美国共有 5 个州的 6 座燃煤电厂收到类似命令。 除谢尔科电厂外，印第安纳州有 2 座，科罗拉多州、田纳西州和华盛顿州各有 1 座。谷歌趋势数据显示，仅当地时间 30 日一天，美国民众搜索“电网紧急状态”的次数就超过 20 万次。 “紧急状态”在…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="微软聆听用户心声：如果只能改一处，你最希望 win11 怎么变？ 科技媒体 windows latest 今天（12 月 31 日）发布博文，报道称微软正通过“反馈中心”（feedback hub），向 windows 11 用户征集新一年的改进意见，询问用户最希望系统在哪方面得到优化。 在任务形式上，微软坦言本次改进意见征集“有点不寻常”。反馈中心的任务以往会附带一套详细的操作流程，引导用户逐步体验并测试某项功能。 而本次微软转换思路，不再布置测试步骤，而是邀请用户回到日常使用场景，想一想哪些问题最困扰自己、最希望得到解决，再把想法告诉微软。 微软在任务说明中写道：“ 如果你只能改… it之家">
+                  <div class="brief-title">微软聆听用户心声：如果只能改一处，你最希望 Win11 怎么变？</div>
+                  <p class="brief-desc">科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称微软正通过“反馈中心”（Feedback Hub），向 Windows 11 用户征集新一年的改进意见，询问用户最希望系统在哪方面得到优化。 在任务形式上，微软坦言本次改进意见征集“有点不寻常”。反馈中心的任务以往会附带一套详细的操作流程，引导用户逐步体验并测试某项功能。 而本次微软转换思路，不再布置测试步骤，而是邀请用户回到日常使用场景，想一想哪些问题最困扰自己、最希望得到解决，再把想法告诉微软。 微软在任务说明中写道：“ 如果你只能改…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                
+                <div class="brief-item" data-search="消息称领克计划明年推品牌首款换电车型，蔚来或提供服务 据第一财经今日报道，吉利汽车集团 12 月 30 日召开内部战略解析会，会上透露领克计划于 2027 年 推出品牌首款换电车型。 报道称，蔚来与吉利控股已于 2026 年 9 月达成充换电战略合作 ，由吉利方面开发面向 c 端的换电车型，蔚来能源提供换电服务。 it之家注意到，2026 年 9 月 28 日蔚来与吉利控股签署正式协议，双方将共建统一的 c 端换电技术和标准，吉利控股开发面向 c 端的换电车型，蔚来能源为其 c 端换电车型提供服务。同日披露的交易内容为：吉利控股以所持易易互联 100% 股权及 6.4 亿… it之家">
+                  <div class="brief-title">消息称领克计划明年推品牌首款换电车型，蔚来或提供服务</div>
+                  <p class="brief-desc">据第一财经今日报道，吉利汽车集团 12 月 30 日召开内部战略解析会，会上透露领克计划于 2027 年 推出品牌首款换电车型。 报道称，蔚来与吉利控股已于 2026 年 9 月达成充换电战略合作 ，由吉利方面开发面向 C 端的换电车型，蔚来能源提供换电服务。 IT之家注意到，2026 年 9 月 28 日蔚来与吉利控股签署正式协议，双方将共建统一的 C 端换电技术和标准，吉利控股开发面向 C 端的换电车型，蔚来能源为其 C 端换电车型提供服务。同日披露的交易内容为：吉利控股以所持易易互联 100% 股权及 6.4 亿…</p>
+                  <div class="brief-src">来源：IT之家</div>
+                </div>
+                </div>
+            </section>
+            
+            <section class="cat-section" data-cat="finance_crypto" style="--accent: #d97706">
+              <h3 class="cat-heading"><span class="cat-dot"></span>📈 财经 / 币圈<span class="cat-count">32 条</span></h3>
+              <div class="brief-list">
+                <div class="brief-item" data-search="2026年美国餐馆破产潮创新高 数据显示，受行业寒冬影响，2026年美国至少有790家餐厅申请破产，创下历史新高。 cnbc 财经头条">
+                  <div class="brief-title">2026年美国餐馆破产潮创新高</div>
+                  <p class="brief-desc">数据显示，受行业寒冬影响，2026年美国至少有790家餐厅申请破产，创下历史新高。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="亚洲小国斯里兰卡将率先迎客体验飞行出租车 中国自动驾驶飞行器企业亿航智能获得了斯里兰卡颁发的运行合格证，这也是其在中国以外地区获得的首次突破。 cnbc 财经头条">
+                  <div class="brief-title">亚洲小国斯里兰卡将率先迎客体验飞行出租车</div>
+                  <p class="brief-desc">中国自动驾驶飞行器企业亿航智能获得了斯里兰卡颁发的运行合格证，这也是其在中国以外地区获得的首次突破。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="谷歌承认gemini遭遇实质性黑客攻击但未透露细节 alphabet在向美国证监会披露gemini模型相关黑客事件时选择了合规申报，但未解释具体原因。 cnbc 财经头条">
+                  <div class="brief-title">谷歌承认Gemini遭遇实质性黑客攻击但未透露细节</div>
+                  <p class="brief-desc">Alphabet在向美国证监会披露Gemini模型相关黑客事件时选择了合规申报，但未解释具体原因。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="金价创2013年以来最大跌幅，印度黄金贷款行业面临风险 金价暴跌让今年押注印度黄金借贷需求的海外资本和机构面临潜在风险。 cnbc 财经头条">
+                  <div class="brief-title">金价创2013年以来最大跌幅，印度黄金贷款行业面临风险</div>
+                  <p class="brief-desc">金价暴跌让今年押注印度黄金借贷需求的海外资本和机构面临潜在风险。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="预测市场交易员对2027年美联储降息预期现分歧 交易员们对明年美联储具体会降息25、50还是75个基点的概率看法不一。 cnbc 财经头条">
+                  <div class="brief-title">预测市场交易员对2027年美联储降息预期现分歧</div>
+                  <p class="brief-desc">交易员们对明年美联储具体会降息25、50还是75个基点的概率看法不一。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="特朗普如何利用委内瑞拉石油向古巴施压 数据显示，除了3月份进口部分俄罗斯原油外，古巴今年的原油进口量大幅暴跌。 cnbc 财经头条">
+                  <div class="brief-title">特朗普如何利用委内瑞拉石油向古巴施压</div>
+                  <p class="brief-desc">数据显示，除了3月份进口部分俄罗斯原油外，古巴今年的原油进口量大幅暴跌。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="特朗普对古巴政策加码，令卢比奥在2028大选中面临考验 随着伊朗战争、gop中期选举失利及maga内部分裂，万斯在2028年大选民调中的领先优势有所缩小。 cnbc 财经头条">
+                  <div class="brief-title">特朗普对古巴政策加码，令卢比奥在2028大选中面临考验</div>
+                  <p class="brief-desc">随着伊朗战争、GOP中期选举失利及MAGA内部分裂，万斯在2028年大选民调中的领先优势有所缩小。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="法院重磅裁决叫停加密货币热门永续合约交易 纽约联邦法官下令暂停kalshi、coinbase等平台的单股永续合约审批，相关法律诉讼正在审理中。 cnbc 财经头条">
+                  <div class="brief-title">法院重磅裁决叫停加密货币热门永续合约交易</div>
+                  <p class="brief-desc">纽约联邦法官下令暂停Kalshi、Coinbase等平台的单股永续合约审批，相关法律诉讼正在审理中。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="claude桌面端曝隐私争议，anthropic安全形象受考验 anthropic未充分披露的桌面端测试被发现会收集设备数据，引发用户对其数据访问权限的质疑。 cnbc 财经头条">
+                  <div class="brief-title">Claude桌面端曝隐私争议，Anthropic安全形象受考验</div>
+                  <p class="brief-desc">Anthropic未充分披露的桌面端测试被发现会收集设备数据，引发用户对其数据访问权限的质疑。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="中国股市迎2022年以来最糟年份，2027前景展望 尽管中国在人工智能领域表现亮眼并提振了亚洲科技股，但整体a股市场正走向2022年以来的最差表现。 cnbc 财经头条">
+                  <div class="brief-title">中国股市迎2022年以来最糟年份，2027前景展望</div>
+                  <p class="brief-desc">尽管中国在人工智能领域表现亮眼并提振了亚洲科技股，但整体A股市场正走向2022年以来的最差表现。</p>
+                  <div class="brief-src">来源：CNBC 财经头条</div>
+                </div>
+                
+                <div class="brief-item" data-search="meta ai负责人因泄露音频中贬低人类言论致歉 亚历山大·王在音频中称人类“太蠢”，并描绘ai将取代创业者的未来，事后称其言论是故意具有挑衅性。 decrypt 币圈">
+                  <div class="brief-title">Meta AI负责人因泄露音频中贬低人类言论致歉</div>
+                  <p class="brief-desc">亚历山大·王在音频中称人类“太蠢”，并描绘AI将取代创业者的未来，事后称其言论是故意具有挑衅性。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="匿名github用户或借助claude攻克数学界顶级难题 一位麻省理工学院数学家对匿名提交的论文进行了8项检查，其中6项通过且无一失败，迹象表明其背后有claude的参与。 decrypt 币圈">
+                  <div class="brief-title">匿名GitHub用户或借助Claude攻克数学界顶级难题</div>
+                  <p class="brief-desc">一位麻省理工学院数学家对匿名提交的论文进行了8项检查，其中6项通过且无一失败，迹象表明其背后有Claude的参与。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="马斯克工程师被抓包用claude训练grok，spacex股价承压 因不满员工私自使用claude训练模型，anthropic投诉后spacex切断了员工访问权限，特斯拉也短暂封禁。 decrypt 币圈">
+                  <div class="brief-title">马斯克工程师被抓包用Claude训练Grok，SpaceX股价承压</div>
+                  <p class="brief-desc">因不满员工私自使用Claude训练模型，Anthropic投诉后SpaceX切断了员工访问权限，特斯拉也短暂封禁。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="21shares将关闭旗下狗狗币、以太坊和索拉纳etf 由于市场需求冷淡，这家瑞士发行方将在2月上旬清算推出不到一年的多款加密货币etp产品。 decrypt 币圈">
+                  <div class="brief-title">21Shares将关闭旗下狗狗币、以太坊和索拉纳ETF</div>
+                  <p class="brief-desc">由于市场需求冷淡，这家瑞士发行方将在2月上旬清算推出不到一年的多款加密货币ETP产品。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="coinbase确认圣诞节黑客事件损失8750万美元，系软件漏洞所致 coinbase承认攻击者利用其索拉纳（solana）存款软件中的漏洞成功盗取了资金。 decrypt 币圈">
+                  <div class="brief-title">Coinbase确认圣诞节黑客事件损失8750万美元，系软件漏洞所致</div>
+                  <p class="brief-desc">Coinbase承认攻击者利用其索拉纳（Solana）存款软件中的漏洞成功盗取了资金。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="2026年加密etf盘点：华尔街建新门，投资者忙逃离 传统金融巨头纷纷推出新加密基金，但比特币现货etf大概率将迎来问世后的首个年度净流出。 decrypt 币圈">
+                  <div class="brief-title">2026年加密ETF盘点：华尔街建新门，投资者忙逃离</div>
+                  <p class="brief-desc">传统金融巨头纷纷推出新加密基金，但比特币现货ETF大概率将迎来问世后的首个年度净流出。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="分析称coinbase黑客蓄谋19个月盗走8700万美元 数据分析机构追踪发现，圣诞节攻击事件背后涉及340次测试操作和至少57个相关账户。 decrypt 币圈">
+                  <div class="brief-title">分析称Coinbase黑客蓄谋19个月盗走8700万美元</div>
+                  <p class="brief-desc">数据分析机构追踪发现，圣诞节攻击事件背后涉及340次测试操作和至少57个相关账户。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="fbi介入调查谷歌最强ai模型代码被盗事件 谷歌证实黑客在圣诞节期间窃取了gemini部分代码，但未透露是否泄露了能够独立重建模型的权重数据。 decrypt 币圈">
+                  <div class="brief-title">FBI介入调查谷歌最强AI模型代码被盗事件</div>
+                  <p class="brief-desc">谷歌证实黑客在圣诞节期间窃取了Gemini部分代码，但未透露是否泄露了能够独立重建模型的权重数据。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="法官裁定cftc越权批准股票永续合约，叫停相关交易 法官裁定cftc无权批准无到期日的单股期货，该类产品应属sec监管的证券基础互换产品。 decrypt 币圈">
+                  <div class="brief-title">法官裁定CFTC越权批准股票永续合约，叫停相关交易</div>
+                  <p class="brief-desc">法官裁定CFTC无权批准无到期日的单股期货，该类产品应属SEC监管的证券基础互换产品。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="哈萨克斯坦推出“战略挖矿”项目，收益上交国家 根据哈萨克斯坦新政，建设无补贴数据中心的投资者需将所挖比特币的10%上交给国家。 decrypt 币圈">
+                  <div class="brief-title">哈萨克斯坦推出“战略挖矿”项目，收益上交国家</div>
+                  <p class="brief-desc">根据哈萨克斯坦新政，建设无补贴数据中心的投资者需将所挖比特币的10%上交给国家。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="八分之一的英国人愿意让ai代理在不询问的情况下自主交易 英国金融行为监管局调查显示，部分英国消费者愿意将投资决策交由ai代理，但多数人对潜在损失缺乏保护认知。 decrypt 币圈">
+                  <div class="brief-title">八分之一的英国人愿意让AI代理在不询问的情况下自主交易</div>
+                  <p class="brief-desc">英国金融行为监管局调查显示，部分英国消费者愿意将投资决策交由AI代理，但多数人对潜在损失缺乏保护认知。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="anthropic承认claude桌面端“间谍软件”行为同样波及手机 anthropic详细列出了桌面端收集的数据类型，但未说明手机端究竟检查了多少设备以及上传了什么数据。 decrypt 币圈">
+                  <div class="brief-title">Anthropic承认Claude桌面端“间谍软件”行为同样波及手机</div>
+                  <p class="brief-desc">Anthropic详细列出了桌面端收集的数据类型，但未说明手机端究竟检查了多少设备以及上传了什么数据。</p>
+                  <div class="brief-src">来源：Decrypt 币圈</div>
+                </div>
+                
+                <div class="brief-item" data-search="已故兄弟将70%遗产留给慈善机构，家人该如何撤销？ 面对患有精神疾病的兄弟留下的遗嘱遗产分配，亲属在法律和情感上面临两难困境。 marketwatch 财经">
+                  <div class="brief-title">已故兄弟将70%遗产留给慈善机构，家人该如何撤销？</div>
+                  <p class="brief-desc">面对患有精神疾病的兄弟留下的遗嘱遗产分配，亲属在法律和情感上面临两难困境。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="兄弟收留了父亲，却要求将姐妹赶出老宅怎么办？ 家族房产纠纷中，照顾父亲的兄弟下达了搬迁最后期限，让其他家庭成员感到无所适从。 marketwatch 财经">
+                  <div class="brief-title">兄弟收留了父亲，却要求将姐妹赶出老宅怎么办？</div>
+                  <p class="brief-desc">家族房产纠纷中，照顾父亲的兄弟下达了搬迁最后期限，让其他家庭成员感到无所适从。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="62岁丈夫想提前退休去日本，妻子觉得自私该阻止吗？ 面对丈夫迫不及待的退休游玩计划，仍在工作的妻子在心理上感到难以平衡。 marketwatch 财经">
+                  <div class="brief-title">62岁丈夫想提前退休去日本，妻子觉得自私该阻止吗？</div>
+                  <p class="brief-desc">面对丈夫迫不及待的退休游玩计划，仍在工作的妻子在心理上感到难以平衡。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="开云集团ceo言论凸显奢侈品行业正逐渐迷失方向 古奇母公司开云集团高管的言论表明，奢侈品行业似乎正在失去对核心财富阶层需求的敏锐度。 marketwatch 财经">
+                  <div class="brief-title">开云集团CEO言论凸显奢侈品行业正逐渐迷失方向</div>
+                  <p class="brief-desc">古奇母公司开云集团高管的言论表明，奢侈品行业似乎正在失去对核心财富阶层需求的敏锐度。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="网络安全股或在2027年再度飙升，ai相关漏洞只是冰山一角 由于网络威胁加速蔓延，相关网安巨头股价在今年大幅飙升后，明年有望继续走强。 marketwatch 财经">
+                  <div class="brief-title">网络安全股或在2027年再度飙升，AI相关漏洞只是冰山一角</div>
+                  <p class="brief-desc">由于网络威胁加速蔓延，相关网安巨头股价在今年大幅飙升后，明年有望继续走强。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="美股今年未跌但估值相对变便宜了，切勿盲目乐观 尽管今年市场录得不错涨幅，但复杂的宏观环境意味着投资者仍需保持警惕。 marketwatch 财经">
+                  <div class="brief-title">美股今年未跌但估值相对变便宜了，切勿盲目乐观</div>
+                  <p class="brief-desc">尽管今年市场录得不错涨幅，但复杂的宏观环境意味着投资者仍需保持警惕。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="66岁仅靠社保和500美元存款，毫无财务安全网该怎么办？ 步入晚年却面临极度匮乏的储蓄与保障，折射出部分底层老年的真实生存困境。 marketwatch 财经">
+                  <div class="brief-title">66岁仅靠社保和500美元存款，毫无财务安全网该怎么办？</div>
+                  <p class="brief-desc">步入晚年却面临极度匮乏的储蓄与保障，折射出部分底层老年的真实生存困境。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="分析师预计palantir国防业务持续深化，明年五角大楼ai收入将翻倍 得益于战场ai管理系统业务的高速增长，palantir明年的相关营收有望突破20亿美元。 marketwatch 财经">
+                  <div class="brief-title">分析师预计Palantir国防业务持续深化，明年五角大楼AI收入将翻倍</div>
+                  <p class="brief-desc">得益于战场AI管理系统业务的高速增长，Palantir明年的相关营收有望突破20亿美元。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="69岁全职工作者负债14.6万美元：如何绝地求生？ 这位69岁老人虽然有房产净值和土地，但身负巨债，面临艰难的财务困境。 marketwatch 财经">
+                  <div class="brief-title">69岁全职工作者负债14.6万美元：如何绝地求生？</div>
+                  <p class="brief-desc">这位69岁老人虽然有房产净值和土地，但身负巨债，面临艰难的财务困境。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                
+                <div class="brief-item" data-search="因通胀反弹，美联储官员暗示2027年可能更激进加息 面对顽固的美国通胀，美联储官员在12月初发出信号，考虑采取更激进的加息手段。 marketwatch 财经">
+                  <div class="brief-title">因通胀反弹，美联储官员暗示2027年可能更激进加息</div>
+                  <p class="brief-desc">面对顽固的美国通胀，美联储官员在12月初发出信号，考虑采取更激进的加息手段。</p>
+                  <div class="brief-src">来源：MarketWatch 财经</div>
+                </div>
+                </div>
+            </section>
+            
+            <section class="cat-section" data-cat="world_hot" style="--accent: #dc2626">
+              <h3 class="cat-heading"><span class="cat-dot"></span>🌍 社会热点<span class="cat-count">12 条</span></h3>
+              <div class="brief-list">
+                <div class="brief-item" data-search="俄乌第二次48小时停火协议正式生效 继双方致命打击后，跨年临时停火协议将持续至1月1日晚。 bbc 国际新闻">
+                  <div class="brief-title">俄乌第二次48小时停火协议正式生效</div>
+                  <p class="brief-desc">继双方致命打击后，跨年临时停火协议将持续至1月1日晚。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="古巴总统：绝不在帝国面前跪下 在美军对哈瓦那造船厂发动袭击两天后，古巴总统发表了强硬的抵抗言论。 bbc 国际新闻">
+                  <div class="brief-title">古巴总统：绝不在帝国面前跪下</div>
+                  <p class="brief-desc">在美军对哈瓦那造船厂发动袭击两天后，古巴总统发表了强硬的抵抗言论。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="分析：万斯与卢比奥在古巴袭击后小心应对2028大选 两位潜在总统候选人需要在特朗普的政治遗产与愤怒的共和党基础选民之间寻找平衡。 bbc 国际新闻">
+                  <div class="brief-title">分析：万斯与卢比奥在古巴袭击后小心应对2028大选</div>
+                  <p class="brief-desc">两位潜在总统候选人需要在特朗普的政治遗产与愤怒的共和党基础选民之间寻找平衡。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="澳洲零售巨头woolworths称遭黑客攻击损失6.47亿美元 由于黑客入侵系统，该零售巨头被迫在本月早些时候关闭了官方网站。 bbc 国际新闻">
+                  <div class="brief-title">澳洲零售巨头Woolworths称遭黑客攻击损失6.47亿美元</div>
+                  <p class="brief-desc">由于黑客入侵系统，该零售巨头被迫在本月早些时候关闭了官方网站。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="古驰母公司老板因将大客户比作“奶牛”引发争议后道歉 集团向媒体表示，相关言论并不代表讨论的实质或精神。 bbc 国际新闻">
+                  <div class="brief-title">古驰母公司老板因将大客户比作“奶牛”引发争议后道歉</div>
+                  <p class="brief-desc">集团向媒体表示，相关言论并不代表讨论的实质或精神。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="snapchat母公司同意支付高达5亿美元达成美国儿童安全和解 该公司承诺在部分美国州向青少年推出每日屏幕使用时间限制等保护功能。 bbc 国际新闻">
+                  <div class="brief-title">Snapchat母公司同意支付高达5亿美元达成美国儿童安全和解</div>
+                  <p class="brief-desc">该公司承诺在部分美国州向青少年推出每日屏幕使用时间限制等保护功能。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="“咬人俱乐部”：一个你绝不想加入的鲨鱼袭击幸存者互助会 dave pearson在15年前因难以走出心理创伤，创立了这个特殊的幸存者互助组织。 bbc 国际新闻">
+                  <div class="brief-title">“咬人俱乐部”：一个你绝不想加入的鲨鱼袭击幸存者互助会</div>
+                  <p class="brief-desc">Dave Pearson在15年前因难以走出心理创伤，创立了这个特殊的幸存者互助组织。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="主教称莫桑比克有30多名基督徒遭斩首 当地最新发生的袭击事件引发了世界各国的强烈谴责。 bbc 国际新闻">
+                  <div class="brief-title">主教称莫桑比克有30多名基督徒遭斩首</div>
+                  <p class="brief-desc">当地最新发生的袭击事件引发了世界各国的强烈谴责。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="风暴肆虐，加州玫瑰游行137年来首次被迫推迟 这是该知名新年花车游行在其137年历史中首次因天气原因叫停。 bbc 国际新闻">
+                  <div class="brief-title">风暴肆虐，加州玫瑰游行137年来首次被迫推迟</div>
+                  <p class="brief-desc">这是该知名新年花车游行在其137年历史中首次因天气原因叫停。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="meta ai负责人因泄露音频中使用粗口并称人类“愚蠢”而道歉 亚历山大·王（alexandr wang）就言论道歉，并称其言论被“断章取义”。 bbc 国际新闻">
+                  <div class="brief-title">Meta AI负责人因泄露音频中使用粗口并称人类“愚蠢”而道歉</div>
+                  <p class="brief-desc">亚历山大·王（Alexandr Wang）就言论道歉，并称其言论被“断章取义”。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="韩国70年来首次迎来没有海外收养的年底 自20世纪50年代以来，韩国已将约17万名儿童送往海外收养。 bbc 国际新闻">
+                  <div class="brief-title">韩国70年来首次迎来没有海外收养的年底</div>
+                  <p class="brief-desc">自20世纪50年代以来，韩国已将约17万名儿童送往海外收养。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                
+                <div class="brief-item" data-search="德国建筑倒塌致8人死亡，警方正调查一居民 死者包括一名7岁儿童，警方正对疑似显示事发前建筑内有亮光的视频展开调查。 bbc 国际新闻">
+                  <div class="brief-title">德国建筑倒塌致8人死亡，警方正调查一居民</div>
+                  <p class="brief-desc">死者包括一名7岁儿童，警方正对疑似显示事发前建筑内有亮光的视频展开调查。</p>
+                  <div class="brief-src">来源：BBC 国际新闻</div>
+                </div>
+                </div>
+            </section>
+            
+            <section class="cat-section" data-cat="oss_ideas" style="--accent: #059669">
+              <h3 class="cat-heading"><span class="cat-dot"></span>🧰 开源 / AI 玩法<span class="cat-count">23 条</span></h3>
+              <div class="brief-list">
+                <div class="brief-item" data-search="编码代理、自动化与git底层：2026年热门博客文章回顾 当多个编程ai代理在同一代码库中工作时，如何隔离更改、审查工作并避免冲突成了热门话题。 github blog">
+                  <div class="brief-title">编码代理、自动化与Git底层：2026年热门博客文章回顾</div>
+                  <p class="brief-desc">当多个编程AI代理在同一代码库中工作时，如何隔离更改、审查工作并避免冲突成了热门话题。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="niels provos谈bcrypt、蜜罐、ai代理及对故障的想象 探讨了ai模型发现openbsd严重漏洞后，安全专家如何看待系统出错的各种可能性。 github blog">
+                  <div class="brief-title">Niels Provos谈bcrypt、蜜罐、AI代理及对故障的想象</div>
+                  <p class="brief-desc">探讨了AI模型发现OpenBSD严重漏洞后，安全专家如何看待系统出错的各种可能性。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="重构github的dns：构建更简单、更具韧性的技术栈 github优化了内部dns解析、权威服务器及记录同步系统，让排查根源问题变得更简单。 github blog">
+                  <div class="brief-title">重构GitHub的DNS：构建更简单、更具韧性的技术栈</div>
+                  <p class="brief-desc">GitHub优化了内部DNS解析、权威服务器及记录同步系统，让排查根源问题变得更简单。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="如果你的数据分析代理能够在请求之间不断学习会怎样？ 通过构建带有上下文层的copilot分析代理，帮助团队更好地自助获取数据和业务洞察。 github blog">
+                  <div class="brief-title">如果你的数据分析代理能够在请求之间不断学习会怎样？</div>
+                  <p class="brief-desc">通过构建带有上下文层的Copilot分析代理，帮助团队更好地自助获取数据和业务洞察。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="git 2.98 版本亮点速递 开源git项目正式发布git 2.98版本，包含大量非合并提交和众多贡献者的辛勤成果。 github blog">
+                  <div class="brief-title">Git 2.98 版本亮点速递</div>
+                  <p class="brief-desc">开源Git项目正式发布Git 2.98版本，包含大量非合并提交和众多贡献者的辛勤成果。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="github员工每天都在用的copilot实用技能 揭秘github员工如何利用copilot技能高效处理文档更新和重复性代码片段任务。 github blog">
+                  <div class="brief-title">GitHub员工每天都在用的Copilot实用技能</div>
+                  <p class="brief-desc">揭秘GitHub员工如何利用Copilot技能高效处理文档更新和重复性代码片段任务。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="在代码扫描中添加自定义codeql查询 介绍如何在github默认的代码漏洞静态分析工具codeql中，针对特殊需求配置自定义查询。 github blog">
+                  <div class="brief-title">在代码扫描中添加自定义CodeQL查询</div>
+                  <p class="brief-desc">介绍如何在GitHub默认的代码漏洞静态分析工具CodeQL中，针对特殊需求配置自定义查询。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="github copilot fusion如何选择模型及其他热门问答 回顾github copilot day活动，开发者和构建者们共同探讨了copilot的最新进展与模型选择逻辑。 github blog">
+                  <div class="brief-title">GitHub Copilot Fusion如何选择模型及其他热门问答</div>
+                  <p class="brief-desc">回顾GitHub Copilot Day活动，开发者和构建者们共同探讨了Copilot的最新进展与模型选择逻辑。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="如何利用评估（evals）让github copilot发挥更大效用 通过评估测试来验证copilot处理重复任务和不同输入时，技能和模型是否能做到万无一失。 github blog">
+                  <div class="brief-title">如何利用评估（evals）让GitHub Copilot发挥更大效用</div>
+                  <p class="brief-desc">通过评估测试来验证Copilot处理重复任务和不同输入时，技能和模型是否能做到万无一失。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="github copilot fusion如何为编程代理任务节省能源 微软ai for good实验室分析显示，copilot fusion在终端基准测试中展现出极高的能效优势。 github blog">
+                  <div class="brief-title">GitHub Copilot Fusion如何为编程代理任务节省能源</div>
+                  <p class="brief-desc">微软AI for Good实验室分析显示，Copilot Fusion在终端基准测试中展现出极高的能效优势。</p>
+                  <div class="brief-src">来源：GitHub Blog</div>
+                </div>
+                
+                <div class="brief-item" data-search="派早报：阿里巴巴推出 qwen 系列新款模型等 deepin 27 正式版发布、pixel 系列将移除 ai 拍摄指导功能等。 查看全文 少数派 sspai">
+                  <div class="brief-title">派早报：阿里巴巴推出 Qwen 系列新款模型等</div>
+                  <p class="brief-desc">deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道 matrix首页推荐matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文 少数派 sspai">
+                  <div class="brief-title">抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道</div>
+                  <p class="brief-desc">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="看什么·特别篇 | 为你的 2026 年度最佳颁个奖 分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 查看全文 少数派 sspai">
+                  <div class="brief-title">看什么·特别篇 | 为你的 2026 年度最佳颁个奖</div>
+                  <p class="brief-desc">分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="《明日公园·少数派播客》特辑已经上线，欢迎订阅 少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。 查看全文 少数派 sspai">
+                  <div class="brief-title">《明日公园·少数派播客》特辑已经上线，欢迎订阅</div>
+                  <p class="brief-desc">少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="app+1 | typingve：用 vim 或 emacs 的方式全局移动光标 你可以像 vim 一样切换模式后操作操作光标，像 emacs 一样直接使用组合键快速移动。 查看全文 少数派 sspai">
+                  <div class="brief-title">App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标</div>
+                  <p class="brief-desc">你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="派早报：摩尔线程发布 mtt s180 显卡等多款新品、2027 年两新政策公布等 腾讯推出个人 ai 助手小元，腾势 z 纯电跑车正式上市等。 查看全文 少数派 sspai">
+                  <div class="brief-title">派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等</div>
+                  <p class="brief-desc">腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="社区速递 172｜徕卡 q2 monochrom、国行 apple 智能与派友 ai 账单 除了首页时间流和侧栏的精选展位，少数派matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文 少数派 sspai">
+                  <div class="brief-title">社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</div>
+                  <p class="brief-desc">除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="对话 inftylab：一个「设计师团队」的产品哲学 和 inftylab 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文 少数派 sspai">
+                  <div class="brief-title">对话 INFTYLAB：一个「设计师团队」的产品哲学</div>
+                  <p class="brief-desc">和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="app+1｜lightlog：把信息和日志放进手机，给热爱胶片摄影的你 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 app。 查看全文 少数派 sspai">
+                  <div class="brief-title">App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你</div>
+                  <p class="brief-desc">我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="派早报：anthropic 被发现在 claude 客户端中内置设备扫描模组等 少数派的近期动态给apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸pico现货上架少数派。前往购买你可能错过的文章一日一技|用bettertouchto ... 查看全文 少数派 sspai">
+                  <div class="brief-title">派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</div>
+                  <p class="brief-desc">少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文</p>
+                  <div class="brief-src">来源：少数派 sspai</div>
+                </div>
+                
+                <div class="brief-item" data-search="科技爱好者周刊（第 425 期）：数学末日 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为&quot;墙墙猫公园&quot;，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做&quot; 数学末日 &quot;的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚， 46… 阮一峰的网络日志">
+                  <div class="brief-title">科技爱好者周刊（第 425 期）：数学末日</div>
+                  <p class="brief-desc">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为&quot;墙墙猫公园&quot;，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做&quot; 数学末日 &quot;的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚， 46…</p>
+                  <div class="brief-src">来源：阮一峰的网络日志</div>
+                </div>
+                
+                <div class="brief-item" data-search="科技爱好者周刊（第 424 期）：awesome 仓库不再 awesome 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） awesome 仓库不再 awesome 大家知道，github 上面有一类特殊仓库，叫做&quot;awesome xxx&quot;，比如 awesome java、awesome python、awesome ru… 阮一峰的网络日志">
+                  <div class="brief-title">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</div>
+                  <p class="brief-desc">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Ru…</p>
+                  <div class="brief-src">来源：阮一峰的网络日志</div>
+                </div>
+                
+                <div class="brief-item" data-search="科技爱好者周刊（第 423 期）：密码学发生了什么事 这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，ai 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的… 阮一峰的网络日志">
+                  <div class="brief-title">科技爱好者周刊（第 423 期）：密码学发生了什么事</div>
+                  <p class="brief-desc">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的…</p>
+                  <div class="brief-src">来源：阮一峰的网络日志</div>
+                </div>
+                </div>
+            </section>
+            
+    </main>
+
+    <details class="sources-fold">
+      <summary>📎 展开核对原始出处链接（共 151 条，默认收起）</summary>
+      <ul><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE41M3l4X0NROFFiTGNIVWo2Tk40TzRRSTlXSDlNTVZVYVU4U08xTGNyMkt2c0VIbFlGR2ZUMHJuVWxKa0pJSGpEVFROYzNWTW1UZjZHRW5TY3BMUzhhVGpKcmQtSC1aZw?oc=5" target="_blank" rel="noopener noreferrer">加密税务平台Bitcoin.Tax遭遇安全事件，用户账户及交易数据或已泄露 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVLWVTZTdwOV9aWGczbl9McFNLVDgwY2piS3c1bE5Ga3hBUEJaNTFiWFQ4R0dDRnJoWjhEWExLRUZ0dEZXcFVtNlN6eUs2NUd2aWcxY1c4ZG5YUzg?oc=5" target="_blank" rel="noopener noreferrer">在美联储发表评论后，黄金支持者Schiff称比特币为法币 - PANews</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xNkRjMldLSlhiZXV5ekE1X25kZ3F6VUdBSF8zeU1mbTJnWVRFT2VnblpUMWNpTENRX05IdXdTaXhscmYyN3c2NVMyR1d1cTZCUURSa0lKUFA?oc=5" target="_blank" rel="noopener noreferrer">X 平台在涉 27.7 万美元比特币机器人骗局诉讼中胜诉 - CryptoRank</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rOHFFLUQtSGpELUIyX0dyYjFHU1l6ZEIwek5ScWJIb1V3VkN4YUlFSU5GcEZyenQtS29WWXRKS2FLa04zaTNqRlpITHY5SUNmU25qcFBBcmVHUVU?oc=5" target="_blank" rel="noopener noreferrer">《鬼灭之刃》AI同人电影遭索尼下架，X平台视频同步被禁 - 18183游戏网</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oRkNLSW1fV2hCSlZvXzU4WGhSV1M2ZzB5dFZhQ0Nlb3FGdE1yeDNrQnRmRFhiZWNaVlpMY2M0SHZJUEZ1ZmxTeGx5c2xzdmZxSlFYRGpNOURoQ0ZRZmJYTUx5aHB1Zw?oc=5" target="_blank" rel="noopener noreferrer">Coinbase高管开源中本聪比特币链上活动账本，称关联BTC约111.67万枚 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVQTdyTGZrUVNmbzFoMXJYei1KcnZhLTZ0ZThSdktLX1VnV0xLcWxPaVUxMEhxRkItVUpoc3NsOWJObUxQR2xyUkdwUXJWWlNSSlVZdGRSeXBFRjVIOExCZzJxbnNFZw?oc=5" target="_blank" rel="noopener noreferrer">Glassnode：比特币目前已深入周期底部区域，价格明显低于200周均线 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJT2RsampvTS1XSkVwa0JjVXVEdm0zcUo1dm1hRW1Ka2FQMFJocy11dGI2Q2Jkb09kS1A1d24ySmR1MUttanZuWTEtSUtQSklibFMyTDZ0Vk5HbHZMR3QtNUtlUkwzQQ?oc=5" target="_blank" rel="noopener noreferrer">分析师：比特币现货ETF今年累计净流出13.35万枚BTC，创最差年度表现 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pZjMxM1pqMjZ4SjNyX281czlhNEJBY3N6UDVaRXI0aDRwTUY5OFQzNUxoZ1lrem5EeklTVUJBS0NJckdWY3RETTg3RUs0VUg1Z0VGaUlxNUlxYXNvTHJYZnp3cWtMUQ?oc=5" target="_blank" rel="noopener noreferrer">数据：富达年内增持比特币财库公司Strive股份71%至1224万股，现值1.44亿美元 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5laGpBYnFEUTBGVU54N1NrUnduUndRTTkzU2hIVDJyeGJESmRIVnREcEdkMUlRd3FhdzBRWlJoZVk1cmpHeGkxbzRLZWdVRWhDQS13V1dyS1pzenRwV19RMnNPd0JjN1U?oc=5" target="_blank" rel="noopener noreferrer">分析师：比特币现货ETF今年累计净流出13.35万枚BTC，创最差年度表现 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YODBuVFNYUjNHWEZhMjI4V3NVajJ0N25TeS1pMVpSa2hjQ0paeHNKSjd0QkV0ODlBRGczUEJRdUx6YXp5cVZ1bk5oRjAwZGl0T3JQLWV6YnVaUVE3TlkxVDJpOA?oc=5" target="_blank" rel="noopener noreferrer">新浪网· - 新浪网</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mT0Q0bUM2VnlhR29xcXVVRzhnMEwwQ25LZ0dRbkF5T05iT00tOXhuMzhzRlZxN00zVjdOc29TS0pzZlhqR2I4XzZQYkZsOFEtM1RNNERqamhYWG5NM25ub2NLTkZUQQ?oc=5" target="_blank" rel="noopener noreferrer">Glassnode：贝莱德比特币现货ETF期权交易量已接近整个加密期权市场 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcmdiWlhuWl9fM3RMaW13VVVzOG12cmd0U0tOR19lY3MxVkNFbDdPUjltTE9qUmEyeXJGdFVtQmJxZHY1QUR2a1R0UzJQOW9iaTh5bWFOdmN2bGFhSWNlNmxWMFlMYXEzMlE?oc=5" target="_blank" rel="noopener noreferrer">微软AI负责人：人类正面临有史以来最大的挑战，2027年最重要是确保超级智能的安全、对齐与可控 - TradingView</a> <span class="src-tag">— X 中文圈热议</span></li><li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wcF9GSkFIYnBFMHU5aFJhOU5rRkZYWjdERVhLRGFVQUF0OGxtVW5EcEVwT1BzUmpWWTNkZ01pQXhxdmgzbUctSURhb0ZVMkNzUzk0?oc=5" target="_blank" rel="noopener noreferrer">Anthropic 2024年末风波：阿莫代尔的年终宣言遭批，开发者苦日子将持续到2025</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWd1UUhGY2E5R3Y5WlhtN01VQzVzTEYxZ2tqZXNyZ0gzQnJIV3dmcE12b0ZNakpnZWthREhiSXJjUHQzWWFXQVhucU9rcTZTNld5emNSOGxSMl9KZVU1R1ZFLWNnQks0T19KcmdEQ0pVY2JTb2xCZ1FzNVJWUHFMNzlwT3lTWVlGVkwzMF9Eci11alp6ZDI0SUo2aHF2dmdmRFphdmtlQkptQk1BaE9ucTI3VWhSUUJOeVNTQzNWVnJsTF9VSHRuZFFR?oc=5" target="_blank" rel="noopener noreferrer">马斯克透露特斯拉与 Anthropic 达成长期合作</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5" target="_blank" rel="noopener noreferrer">消息称 SpaceX 曾使用 Anthropic 的 AI 模型训练 Grok</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMiugJBVV95cUxOdHl4MHhWUG5UZ2FDY1VaeklYbThDaTBOMXBFb2lYcGJvY2NreU8xaEdLQWpTRHZFZUFWaEp3MzRYcGRVTTlWaHU3VkxmdzF2ZE1mVU5Tb1FSaVVmNUpRcVNXSVlCRnV6dVIzQVN0cGdSYk1JRy1VaHBtTFdSNVJ0YkFCeEpuTUoxdExyTlE2ZFBtY1dqdlgyMU5mNHFTT0NCMFRqV19ia3U3WEhwUGEyWFJ1WnkzZGpieDZXLW5qMVhaWEZJZjNuNFRVSTR6Qm1VRk1IdUMyYlBjYWNObGhOWEl5OUdIdDlwUnVqSWdoUkw2THNSR0ZnRWJIMU15cmtsSmNYcl9OclJqZ1J5YXhOYVl2ekhFNUFpRlZBYjdZakdXZ1J0dVVGOHdGN0ROYnBXcGR0TmNkaldQUQ?oc=5" target="_blank" rel="noopener noreferrer">马斯克称已投入超120万张 Blackwell 芯片，英伟达今年股价大跌</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I3M0U0WUlSQjNwNS1iZjVQUzBJdzJDUl9wdFQ3M05xTlQwd2JtS18yV3lqbDFiRmlGbEMwVEc0d0pkb1U3UVp3aWZUNHpvMm15YzhpODNCUjh3a3Bzb0lyMWtIenVodTBZUzN3ZExEbW5pT19tQnVHS0ZPdFh1bnhha0tMU0pBVlY4RGhNUE1RRHBFdXhuLWpyX2Ztdw?oc=5" target="_blank" rel="noopener noreferrer">Meta AI 负责人亚历山大·王的不当言论引发网络风暴</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1NORURweU9YYUFvbzVOTEF1aHkzY3Y5THBiaTYwU0FHNThGNzZ0WThzME0ya0FBTWlKc05ISGpOeTIyNWh6Q2o3bHhTaElTeE1sUFJsSVhaSWZjZnNmVG9vWjZFSm10UGJZQzBmcTZySFVzb0gxZk1WVWdybHEwcGxTQzVvUE91SmRxY0xWeEN4RGVpNVlWQzExVWc1cDlmQ0xmbktVbw?oc=5" target="_blank" rel="noopener noreferrer">马斯克在 Cybercab 大规模推出之际回击 FSD 批评者</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX3hRMDFWdml4b25JMWpkSzVZM2dyQ2VxRWpHUnM5NklGV3FxOXlPS1ZmbWh4cFJwaVFWSTNaNkdHb1k5SC1Wak5Ka3RidEtYd1g2YmZxazE2SkZRYW8yOHpfRTFWbVpLN0xKVUZYaGNJZnVGbEN5LUl4ZzQyR1B0WFJkYzV1UjlOa2pvSWJ1STBhMVZNUXVrZ1o4b2FiaVpBWmMwY3QtTFh1SVNXc0M3aU5XVFVVTlR6dU5JQTdyemdRNWdtQXlMWk9OWWdCZV96ejdfM0xkekdfZw?oc=5" target="_blank" rel="noopener noreferrer">马斯克怒喷纽约时报：报道称其工程师涉嫌抄袭竞争对手 AI</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmpSOEV5bm1JT19qSkMwMkpqTVVGYkx4ZWVFVFZ5UGRKa3pOX1NfNGl3WGlZR0hqajlTamhfaHBLcHhZYjd6OTBVdmNfbUxFUS1uUzU1RmN1NUZrTjFJaml0MlBRSTR0aVNHTVhpMVRsT1Zxbm1UejktUkl4LVMzUllpbnUxWFV4cFE?oc=5" target="_blank" rel="noopener noreferrer">“我切断了他们”：马斯克回应关于 Claude 与 Grok 的报道</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0yT0tlSVNkNXhxX1E1Ukl2bl8xcFgxcExTVnNNVTZfajBNOG44ZVowbWxzSlJZbDRrNmJubXdWWjZHcERsMVF5c0dDVDZXN0tUMUROeG9HQVJSRTFUQkxONVNiMTJSVDFrb25LVVR5UHlURlRLT0lJbmo2TzNBMU0?oc=5" target="_blank" rel="noopener noreferrer">老牌杂货店在谷歌搜索苹果相关词条中依然名列前茅</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOd25Fd19BdG1ldTZVSFEwcjkzQmQ0eV8xSU9yYkRiQUlhZzNwTUFGemZkZFpaU0VNeFh1Y0hEQWhFU09yVXF4djFSS0VIWHY5YzBMdGJaN0g0RGtCeTlRX3duYXlHMlFjbFZDandsSlNZMThNS2Y4ZGhha3ZjZDNwMnl4LV9FZ1k4MlVXanlUeW9yWV9iZ1NtRGRodnFUN3J4Tl9XcVIwSQ?oc=5" target="_blank" rel="noopener noreferrer">Meta AI 负责人 Alexandr Wang 因泄露音频中称人类“愚蠢”而道歉</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2M4c2N6dzlCM3BpVldrOVVfRUk0ZWVfT1c0VldVOWFSbGtEbldfQ3VXRjJxeUJTWUNYT1lKMm9JMmFLY0F0dzczVWpyR3Vza21LOUFUSmJTd21iQlkzOWx3azhvWDhXenVVYkhEMnI2ZWQ2X1UxeEx1aXpuLWVIQ2JURzNKQi1CckFBSnE5WTd4NmFveGwtQ2hMckFnZ3Z2RnFEMTFTaUlNQdIBqgFBVV95cUxNd2M4c2N6dzlCM3BpVldrOVVfRUk0ZWVfT1c0VldVOWFSbGtEbldfQ3VXRjJxeUJTWUNYT1lKMm9JMmFLY0F0dzczVWpyR3Vza21LOUFUSmJTd21iQlkzOWx3azhvWDhXenVVYkhEMnI2ZWQ2X1UxeEx1aXpuLWVIQ2JURzNKQi1CckFBSnE5WTd4NmFveGwtQ2hMckFnZ3Z2RnFEMTFTaUlNQQ?oc=5" target="_blank" rel="noopener noreferrer">应对年末黑客攻击浪潮，韩国各大银行收紧网络防御</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMTVPRkR2ZmktX21FT1o5MXc3Z0lsYWtpUE9yZm40amdfVmUzcnF0Y1J5eHdVbG5QRFhuSnY5TTNaVVlMYm40NktaeE5fcjVXU1dzTXJqYlZoMnRTd0pydmdwTjdnNkd1N19qQXJGX2tqT3NJZ0J1Vk5YMDd6a05zRENfbEYzejNNdmQ5dU9tM1plTXNRTjJ1VWp2Y0RmUDdtQXlmY3Fhd0Fnbm9selF1WmlYQWM3ejFTVHFTcUJUWjF4V1RHa19UREZXeGxJNDBsT3RtZ3dia2VyS2pKZWhzOUFTMG1UdFRHRkJZVm4wNVN6RldxVFHSAfYBQVVfeXFMTTE1T0ZEdmZpLV9tRU9aOTF3N2dJbGFraVBPcmZuNGpnX1ZlM3JxdGNSeXh3VWxuUERYbkp2OU0zWlVZTGJuNDZLWnhOX3I1V1NXc01yamJWaDJ0U3dKcnZncE43ZzZHdTdfakFyRl9rak9zSWdCdVZOWDA3emtOc0RDX2xGM3ozTXZkOXVPbTNaZU1zUU4ydVVqdmNEZlA3bUF5ZmNxYXdBZ25vbHpRdVppWEFjN3oxU1RxU3FCVFoxeFdUR2tfVERGV3hsSTQwbE90bWd3YmtlcktqSmVoczlBUzBtVHRUR0ZCWVZuMDVTekZXcVRR?oc=5" target="_blank" rel="noopener noreferrer">Anthropic 呼吁全面升级 AI 安全：模型若能被盗，领先毫无意义</a> <span class="src-tag">— X 科技与 AI 官宣</span></li><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQWG1ma1JacnpPR3pHRXU4NVk1NnlkYjd6M2lBOGNBb3RpWXNxa1lhWElxbmhhV1piTTgwVnJrU2g0Unc2dDN0Z1FHQ3FRZmJqVTVFS0d4U3g2Y1N6eVJVc2NleC1SVFZ5ZGxac1BjV1Y1bzI1NXcxT3lVdHhCQ1VLS2RITktfTl9RcEd0NjhIZWR0c2prQ2dN?oc=5" target="_blank" rel="noopener noreferrer">Sportskeeda 撤回梅拉尼娅·特朗普“伴游”不实报道</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzJDN0UtVUV5RmFybVVDR2g1N3A0OW1qV3R4X1ZfR3c4MzVZSEViNlU4Z2ZQcktIRFlQWjNIMjF5eUNtVUtRNXNSM2FHYUdYeHFodXNaSm5FYWNEUVIyWGxhcFFEY0pMU2xLMzZodEdHa2lhd1ZGT0Ztd2c0LWp3TnZPZVdXbmVmQWRSbmZUMmRfN3FzNmdEZFBrNTBDVndmbnkxNGMzcUxYN3Zy?oc=5" target="_blank" rel="noopener noreferrer">以太坊密码学家警告：比特币量子升级计划或遭曲线攻击</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE15cG1ISUZxOWV4WHhTdnZXazdqb1dmVTZTdFJ2eU5TYjVLMS15SGd1S2RaYTBibXlZRzBuNU12U0FWZjNnWDF1MGZvWG9XcVRKbWY3YmZzeGM?oc=5" target="_blank" rel="noopener noreferrer">比特币一月迎来50%涨幅？分析师发现熟悉的技术形态</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0Zmem8wcmtKbThLTDh4anl2MTNyUFRnRXp1V0hJc0ptc2I1NGc3T09WbGlTX0U2dzBjUWlqN3hOS3hzVVowNDJxRGtpYXlEdlhOdFhMd0hqZW5zNGNBWGdQMW9aZjJMUE1iS2FRV1h1SGNBUFdQbHZrV0JSMVBzNzNwZ0FaZzBmb1pIZWZJOUs2RGpJdGEybWtMSHZDYjZYQWfSAaQBQVVfeXFMTmFwR3NDdVpfRm9VaDVzT040RDBqM3gxVjdiZXlfZEF5WGpXejJrSEZrR1lXVnVFTFdwTi1HVWdNQ05IRkhvSDhpY3hxazNLSzR4aWk2X215Vk1Vc3F4Nk13cUJldGFmcWVJOVpVSjFKYk9uOG1mVDlBc1pKak5KMXlKTC01Y0lpdnlxQzFtRmducDRWblEtZGlZYmI4SG9kYXZ5UEM?oc=5" target="_blank" rel="noopener noreferrer">美国国会对美军打击古巴事件反应持续发酵</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5qUmt1ZlItdHNoNVVWR1BITXNmNnQ2blZzTlJScllwZnpWaWJhSG5yUDdUUG94dkRpdm5CajVZSF9YdWkwbk8yMnpkcHZkWUM4d2ZzZE9LaXBQXzNRSU9PMWRVVUNlYnlwVndUaV9Wd2lxWWNLSHRN?oc=5" target="_blank" rel="noopener noreferrer">特朗普在古巴政策的“显而易见”问题上面对追问显露难色</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOc09zOFhidjl0R091UjVPYlduaFRvQUMxVXI1SmRnckJ3Y2RGNm1HSVZWZ1JtWUxOa2Y1OVVSVWFOLU1NYVg3OFptTERkMVU0VmFXNFo0RlN4NG4wQ3NBY291b0E2X2FvQmRra09aSDNndjNmZnpCbEs4VzU3cWktMk8yR3R3ci1KTElES2VxQQ?oc=5" target="_blank" rel="noopener noreferrer">X 平台未经证实的传闻称中本聪曾用 PS3 挖比特币</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGNDTDVDNGxOcjhjaGs1b2ZZVVNZZHN6M090OFhwRXV6QU94eVVINjNUdTBtQVczQzZsRTA2NjdSa1lnTHEtSW1XSnJ3WWtlQjBEVHNBRjZqeDI0aXlPcVdOUERmejRBZkZHbjBzTlZmWGJRS2VRSGFYYzE0clpjdHU5cmRBQlZ5WElqQlA5Y01DY0lOblhNVWJCQnpuR0VCMDVTWk9NYXFQMzZ6OVE0LXkzS3JDOWRBTEg5cGVlZXV2bkhmYW1vcjdfM3BsUEtXUUxQUElSa1lITXBDRXRR?oc=5" target="_blank" rel="noopener noreferrer">阿塞拜疆议会通过新法：禁止企业接受比特币支付</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOMW5SLWdzelRrU3RxZTRyZnRIRUFJMWU0d0wzQVpNSVdTd19QbUxvOTBGQ3pxZ1d2WjF2STRSSFBzWlNmU0djOFhxOGFCTHBhNEJLb1FXaG83LTZ6Tzh4cHVaVHEza1JiM3VBSXJPdEluaHFjT3lRNVhFc3lUQnhydjFOUkxERTRHaHRaZy1faGFQQQ?oc=5" target="_blank" rel="noopener noreferrer">AI 驱动的加密货币曲线突破宣称引发关注</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjkwYkJDWlRVaE1CSUM5cDZtQzVyaFc2WTNFV2hSOEo0d04zajBYbFhvWDdlNjd2eUlPWmh0YV9EZUxVLTNLaGswcEFYTGJodUF4Z1pybWhhanYwZ25RaGVfR0dFSkEyaU00TkxyY0F1X01JXzk1RTNMRFc0N1JQZVhRaXBBUFhUUXliVkVCOUFuQ20tNFJoRVV3?oc=5" target="_blank" rel="noopener noreferrer">国际社会对特朗普宣布美军空袭古巴作出强烈反应</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0lKZnhJcVpJRUJrTl9jQzNzTFpxU3BGc2h6YVVtR1Yxc0VRVHpxZE9Iclp5YThMaUZaWmpEWnNRWEVhbFNwck5mSjJTNVhHUnNvUWFUNmtZaXpOOWE0MkVhUFBoNEJqa2dkMnAwaEdhVmptOHBNdnRSTzJUWmZSeVpjWUxWZjlQQTk3RVNGSy0wUU9MX0U4eFp4ME40NE14UGFId09jOUtZbW5MUlFLTXdOR1fSAboBQVVfeXFMUEw0akdFNXEzQ0llVmdqUnJwWnN1aXdHbXdWaXQ2T05IMjI0bi1qS18wYXNWTVpUWmVhQkNDU0o5RDFmX0NGeDF1TXE1RTlVMFpsMWM3T0pVN01BRFVMMHNYZW1val9PZ3RBS2xjZmZDVTg4TlFyd1lnSk54Mi1rOWJSSnFPWTdxZGpTTXl5V0lyS25QWkxGUEJpZ2FnWUFERmx1cEVORFA4LXk4ODJBVGY3OVhDOXN5RVFR?oc=5" target="_blank" rel="noopener noreferrer">伊朗官员谴责美国袭击古巴，警告其构成“紧急威胁”</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDZ0VGhrUnp6TE9WdzQxM1RpRk1UbTN3M2s3N1QtS3V0MWJTR3dfWllRVlZNTGhockdIYXJNZzhmc0QxMzBNeGJiajN2cXVVZEU4MUVuTHB1VDFZQU4zSnhNUm1tUWZtT1JfNHk0a1ZMZHNnV2hBbS1RcnNCTjRvWHJCSU1OQlZvNk5rS3JFZWExemZDNmhsQm1Pam9KSm5OSUxFNUFB?oc=5" target="_blank" rel="noopener noreferrer">《洛杉矶时报》吐槽特朗普政策导致走私客生意惨淡</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBSNmU2NmtrbEx5OWQ5OTctbS1WRTMzelRuMmNNMkRVc3dDMzh5ZHl1UjVGcTl4UEktc0RQXzZsTlBhdGJhY2U5TTUydGp1RU93WWJNcnQ5RTJrM0ZQcTI3aGhSb1hoOVN3aDYwNjZ1WjZ3YndTRmROeTRKNENzSjQ?oc=5" target="_blank" rel="noopener noreferrer">伊朗伊斯兰革命卫队：特朗普政府已彻底脱离现实</a> <span class="src-tag">— X 财经与币圈大事件</span></li><li><a href="https://computerplease.dev/" target="_blank" rel="noopener noreferrer">计算机，请帮个忙</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/" target="_blank" rel="noopener noreferrer">Anthropic 将间谍软件 Umber Finch 替换为了另一款：Glistening Summit</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://xeiaso.net/blog/2026/anubis-steam-deck/" target="_blank" rel="noopener noreferrer">如何在 SteamOS 上安装 Anubis</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" rel="noopener noreferrer">美国国家标准与技术研究院（NIST）：密码算法过渡指南</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://rgsilva.com/blog/ps2-nt/" target="_blank" rel="noopener noreferrer">在索尼 PlayStation 2 上运行 Windows NT</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://arxiv.org/abs/2612.40127" target="_blank" rel="noopener noreferrer">当 AI 模型偏爱人类强烈拒绝的内容：开放域中的修正探讨</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html" target="_blank" rel="noopener noreferrer">BBB(3, 3) &gt; 10 ↑↑↑ 3</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html" target="_blank" rel="noopener noreferrer">RSS is the modern web at a more sensible pace</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://www.tgk.dev/" target="_blank" rel="noopener noreferrer">Terminal Graphics Kit</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://twitter.com/Scott_Helme/status/2138230239595503641" target="_blank" rel="noopener noreferrer">Card skimmer hiding inside an icon as an invisible 1px image</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline" target="_blank" rel="noopener noreferrer">IBM ends U.S. visa sponsorship for most positions in its consulting division</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://chuck.is/usb-c/" target="_blank" rel="noopener noreferrer">Down the USB-C rabbit hole</a> <span class="src-tag">— Hacker News 热门</span></li><li><a href="https://www.ithome.com/1/050/181.htm" target="_blank" rel="noopener noreferrer">何志奇回忆比亚迪造跑车十七年：从 S8 到腾势 Z，中间没什么捷径</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/180.htm" target="_blank" rel="noopener noreferrer">2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/178.htm" target="_blank" rel="noopener noreferrer">曝某厂“中杯 / 大杯 / 大大杯”红色版明年春节前上线，网友猜测小米 18 系列</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/177.htm" target="_blank" rel="noopener noreferrer">红金贺新春：XBOX 无线控制器 - 金焰之耀特别版国行预售，558 元</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/175.htm" target="_blank" rel="noopener noreferrer">RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/174.htm" target="_blank" rel="noopener noreferrer">富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/170.htm" target="_blank" rel="noopener noreferrer">摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/161.htm" target="_blank" rel="noopener noreferrer">儿童手表不得设置开屏广告、不同品牌可互加好友，新国标明日起实施</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/156.htm" target="_blank" rel="noopener noreferrer">高速电子收费车道配套新标准发布：细分 ETC 与混合车道，明年 6 月 1 日起实施</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/154.htm" target="_blank" rel="noopener noreferrer">AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/152.htm" target="_blank" rel="noopener noreferrer">微软聆听用户心声：如果只能改一处，你最希望 Win11 怎么变？</a> <span class="src-tag">— IT之家</span></li><li><a href="https://www.ithome.com/1/050/151.htm" target="_blank" rel="noopener noreferrer">消息称领克计划明年推品牌首款换电车型，蔚来或提供服务</a> <span class="src-tag">— IT之家</span></li><li><a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/" target="_blank" rel="noopener noreferrer">How to get the AI pop-ups in your Google Docs to go away</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener noreferrer">Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/" target="_blank" rel="noopener noreferrer">We dug, we pestered, we published: our favorite scoops of 2026</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">XPeng CEO says humanoid robots could become more profitable than its cars</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer">Nvidia’s biggest startup bets since 2023, from AI labs to robots</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" target="_blank" rel="noopener noreferrer">AI will get cheaper to use, and pricier to build, in 2027</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/" target="_blank" rel="noopener noreferrer">AI’s gift to workers in 2027 could be more security holes to patch</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" target="_blank" rel="noopener noreferrer">Can a word-guessing game keep AI under control?</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/" target="_blank" rel="noopener noreferrer">When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener noreferrer">Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">Google says it’s adding guardrails to prevent Gemini from weakening cryptography</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener noreferrer">Asia-Pacific ends 2026 on high cyber alert</a> <span class="src-tag">— TechCrunch AI</span></li><li><a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay" target="_blank" rel="noopener noreferrer">The EPA won’t pull the plug on its online archive just yet</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law" target="_blank" rel="noopener noreferrer">Trump signs ban on prediction market gambling involving war and death</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement" target="_blank" rel="noopener noreferrer">Snapchat will add a 90-minute time limit for teens as part of child safety settlement</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener noreferrer">Google’s Gemini AI code breach is being investigated by the FBI</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on" target="_blank" rel="noopener noreferrer">SwitchBot’s new AI Art Frame made me rethink color E Ink</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" target="_blank" rel="noopener noreferrer">Nvidia funded an explosion of AI companies — now it might leave them hanging</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic" target="_blank" rel="noopener noreferrer">The year AI hacked it all</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature" target="_blank" rel="noopener noreferrer">Google pulls yet another Pixel AI feature that it hyped at launch</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs" target="_blank" rel="noopener noreferrer">Trump’s strikes on Cuba put key energy shipping routes at risk</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" target="_blank" rel="noopener noreferrer">Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</a> <span class="src-tag">— The Verge 科技</span></li><li><a href="https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html" target="_blank" rel="noopener noreferrer">Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html" target="_blank" rel="noopener noreferrer">China&#x27;s factory activity contracts for a third straight month</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html" target="_blank" rel="noopener noreferrer">2026年美国餐馆破产潮创新高</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html" target="_blank" rel="noopener noreferrer">亚洲小国斯里兰卡将率先迎客体验飞行出租车</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html" target="_blank" rel="noopener noreferrer">谷歌承认Gemini遭遇实质性黑客攻击但未透露细节</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html" target="_blank" rel="noopener noreferrer">金价创2013年以来最大跌幅，印度黄金贷款行业面临风险</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html" target="_blank" rel="noopener noreferrer">预测市场交易员对2027年美联储降息预期现分歧</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html" target="_blank" rel="noopener noreferrer">特朗普如何利用委内瑞拉石油向古巴施压</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html" target="_blank" rel="noopener noreferrer">特朗普对古巴政策加码，令卢比奥在2028大选中面临考验</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html" target="_blank" rel="noopener noreferrer">法院重磅裁决叫停加密货币热门永续合约交易</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html" target="_blank" rel="noopener noreferrer">Claude桌面端曝隐私争议，Anthropic安全形象受考验</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html" target="_blank" rel="noopener noreferrer">中国股市迎2022年以来最糟年份，2027前景展望</a> <span class="src-tag">— CNBC 财经头条</span></li><li><a href="https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals" target="_blank" rel="noopener noreferrer">Meta AI负责人因泄露音频中贬低人类言论致歉</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude" target="_blank" rel="noopener noreferrer">匿名GitHub用户或借助Claude攻克数学界顶级难题</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok" target="_blank" rel="noopener noreferrer">马斯克工程师被抓包用Claude训练Grok，SpaceX股价承压</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs" target="_blank" rel="noopener noreferrer">21Shares将关闭旗下狗狗币、以太坊和索拉纳ETF</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug" target="_blank" rel="noopener noreferrer">Coinbase确认圣诞节黑客事件损失8750万美元，系软件漏洞所致</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits" target="_blank" rel="noopener noreferrer">2026年加密ETF盘点：华尔街建新门，投资者忙逃离</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss" target="_blank" rel="noopener noreferrer">分析称Coinbase黑客蓄谋19个月盗走8700万美元</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model" target="_blank" rel="noopener noreferrer">FBI介入调查谷歌最强AI模型代码被盗事件</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase" target="_blank" rel="noopener noreferrer">法官裁定CFTC越权批准股票永续合约，叫停相关交易</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve" target="_blank" rel="noopener noreferrer">哈萨克斯坦推出“战略挖矿”项目，收益上交国家</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade" target="_blank" rel="noopener noreferrer">八分之一的英国人愿意让AI代理在不询问的情况下自主交易</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too" target="_blank" rel="noopener noreferrer">Anthropic承认Claude桌面端“间谍软件”行为同样波及手机</a> <span class="src-tag">— Decrypt 币圈</span></li><li><a href="https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">已故兄弟将70%遗产留给慈善机构，家人该如何撤销？</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">兄弟收留了父亲，却要求将姐妹赶出老宅怎么办？</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">62岁丈夫想提前退休去日本，妻子觉得自私该阻止吗？</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">开云集团CEO言论凸显奢侈品行业正逐渐迷失方向</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">网络安全股或在2027年再度飙升，AI相关漏洞只是冰山一角</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">美股今年未跌但估值相对变便宜了，切勿盲目乐观</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">66岁仅靠社保和500美元存款，毫无财务安全网该怎么办？</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">分析师预计Palantir国防业务持续深化，明年五角大楼AI收入将翻倍</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">69岁全职工作者负债14.6万美元：如何绝地求生？</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">因通胀反弹，美联储官员暗示2027年可能更激进加息</a> <span class="src-tag">— MarketWatch 财经</span></li><li><a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">俄乌第二次48小时停火协议正式生效</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">古巴总统：绝不在帝国面前跪下</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">分析：万斯与卢比奥在古巴袭击后小心应对2028大选</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">澳洲零售巨头Woolworths称遭黑客攻击损失6.47亿美元</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">古驰母公司老板因将大客户比作“奶牛”引发争议后道歉</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Snapchat母公司同意支付高达5亿美元达成美国儿童安全和解</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">“咬人俱乐部”：一个你绝不想加入的鲨鱼袭击幸存者互助会</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">主教称莫桑比克有30多名基督徒遭斩首</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">风暴肆虐，加州玫瑰游行137年来首次被迫推迟</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Meta AI负责人因泄露音频中使用粗口并称人类“愚蠢”而道歉</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">韩国70年来首次迎来没有海外收养的年底</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">德国建筑倒塌致8人死亡，警方正调查一居民</a> <span class="src-tag">— BBC 国际新闻</span></li><li><a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/" target="_blank" rel="noopener noreferrer">编码代理、自动化与Git底层：2026年热门博客文章回顾</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/" target="_blank" rel="noopener noreferrer">Niels Provos谈bcrypt、蜜罐、AI代理及对故障的想象</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/" target="_blank" rel="noopener noreferrer">重构GitHub的DNS：构建更简单、更具韧性的技术栈</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" target="_blank" rel="noopener noreferrer">如果你的数据分析代理能够在请求之间不断学习会怎样？</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/" target="_blank" rel="noopener noreferrer">Git 2.98 版本亮点速递</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/" target="_blank" rel="noopener noreferrer">GitHub员工每天都在用的Copilot实用技能</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/" target="_blank" rel="noopener noreferrer">在代码扫描中添加自定义CodeQL查询</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank" rel="noopener noreferrer">GitHub Copilot Fusion如何选择模型及其他热门问答</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" target="_blank" rel="noopener noreferrer">如何利用评估（evals）让GitHub Copilot发挥更大效用</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" target="_blank" rel="noopener noreferrer">GitHub Copilot Fusion如何为编程代理任务节省能源</a> <span class="src-tag">— GitHub Blog</span></li><li><a href="https://sspai.com/post/121983" target="_blank" rel="noopener noreferrer">派早报：阿里巴巴推出 Qwen 系列新款模型等</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121517" target="_blank" rel="noopener noreferrer">抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121770" target="_blank" rel="noopener noreferrer">看什么·特别篇 | 为你的 2026 年度最佳颁个奖</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121876" target="_blank" rel="noopener noreferrer">《明日公园·少数派播客》特辑已经上线，欢迎订阅</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121562" target="_blank" rel="noopener noreferrer">App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121914" target="_blank" rel="noopener noreferrer">派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121846" target="_blank" rel="noopener noreferrer">社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121807" target="_blank" rel="noopener noreferrer">对话 INFTYLAB：一个「设计师团队」的产品哲学</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/120982" target="_blank" rel="noopener noreferrer">App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="https://sspai.com/post/121835" target="_blank" rel="noopener noreferrer">派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</a> <span class="src-tag">— 少数派 sspai</span></li><li><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html" target="_blank" rel="noopener noreferrer">科技爱好者周刊（第 425 期）：数学末日</a> <span class="src-tag">— 阮一峰的网络日志</span></li><li><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html" target="_blank" rel="noopener noreferrer">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</a> <span class="src-tag">— 阮一峰的网络日志</span></li><li><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html" target="_blank" rel="noopener noreferrer">科技爱好者周刊（第 423 期）：密码学发生了什么事</a> <span class="src-tag">— 阮一峰的网络日志</span></li></ul>
+    </details>
+
+    <footer>由 Daily Web &amp; X Scout 自动总结生成 · 读完就走，省时省心</footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const sections = document.querySelectorAll('.cat-section');
+    const searchBox = document.getElementById('searchBox');
+    let currentCat = 'all';
+
+    function applyFilter() {
+      const q = (searchBox.value || '').trim().toLowerCase();
+      sections.forEach(sec => {
+        const matchCat = currentCat === 'all' || sec.dataset.cat === currentCat;
+        if (!matchCat) {
+          sec.classList.add('hidden');
+          return;
+        }
+        let visibleCount = 0;
+        sec.querySelectorAll('.brief-item').forEach(item => {
+          const matchQ = !q || (item.dataset.search || '').includes(q);
+          item.classList.toggle('hidden', !matchQ);
+          if (matchQ) visibleCount++;
+        });
+        sec.classList.toggle('hidden', visibleCount === 0);
+      });
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCat = btn.dataset.cat;
+        applyFilter();
+      });
+    });
+    searchBox.addEventListener('input', applyFilter);
+  </script>
+</body>
+</html>
